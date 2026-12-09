@@ -282,5 +282,76 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
 </body>
 </html>
 '''
+# Email signup: only built when site.json has signup.endpoint (WIRE CRM, double opt-in).
+SU = D.get('signup') or {}
+if SU.get('endpoint'):
+    css = """/* signup */
+.signup{padding:80px 0 10px}
+.sbox{position:relative;max-width:640px;margin:0 auto;padding:clamp(28px,5vw,48px);border-radius:28px;text-align:center;background:radial-gradient(120% 90% at 50% 0,rgba(62,107,255,.28),rgba(62,107,255,0) 60%),rgba(255,255,255,.035);border:1px solid rgba(62,107,255,.3);overflow:hidden}
+.sbox h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:8px}.sbox > p{color:var(--sub);margin:0 0 24px}
+.sform{max-width:440px;margin:0 auto;text-align:left}
+.sform .fields{display:grid;gap:10px;margin-bottom:16px}
+.sform input[type=email],.sform input[type=text]{width:100%;height:52px;padding:0 16px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(7,9,15,.6);color:var(--ink);font:400 17px var(--sans)}
+.sform input::placeholder{color:var(--dim)}
+.sform input[type=email]:focus,.sform input[type=text]:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(62,107,255,.25)}
+.sform .check{display:flex;gap:12px;align-items:flex-start;margin:0 0 6px;padding:6px 0;min-height:44px;font-size:15px;line-height:1.45;color:var(--sub);cursor:pointer}
+.sform .check input{width:20px;height:20px;margin:1px 0 0;flex:none;accent-color:var(--blue)}
+.sform button{width:100%;margin-top:10px;border:0;cursor:pointer;font-family:inherit}
+.sform button[disabled]{opacity:.6;cursor:default}
+.sform .msg{min-height:1.4em;margin:14px 0 0;text-align:center;font-size:15px;color:var(--ink)}
+.sform .msg.err{color:#ff8a80}
+.sform .fine{margin:6px 0 0;text-align:center;font-size:13px;color:var(--dim)}.sform .fine a{color:var(--sub);text-decoration:underline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}"""
+    html = """<section class="signup" id="signup" aria-labelledby="signup-h"><div class="wrap"><div class="sbox reveal">
+  <h2 id="signup-h">Pick what's next.</h2>
+  <p>One email a week. Vote on the next episode.</p>
+  <form class="sform" id="bn-signup" novalidate>
+    <div class="fields">
+      <label class="sr" for="bn-email">Email</label>
+      <input id="bn-email" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="Email">
+      <label class="sr" for="bn-name">First name (optional)</label>
+      <input id="bn-name" type="text" name="first_name" autocomplete="given-name" maxlength="60" placeholder="First name (optional)">
+    </div>
+    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <label class="check"><input type="checkbox" name="consent" required> <span>Yes, send me The Behind Network weekly email. I can unsubscribe at any time.</span></label>
+    <label class="check"><input type="checkbox" name="age_ok" required> <span>I am 13 or older.</span></label>
+    <button class="btn p" type="submit">Join</button>
+    <p class="msg" id="bn-msg" role="status" aria-live="polite"></p>
+    <p class="fine">We'll email you a link to confirm. <a href="/privacy.html">Privacy Policy</a></p>
+  </form>
+</div></div></section>"""
+    js = """
+  // Email signup: posts to the WIRE CRM Behind Network endpoint (double opt-in).
+  var form = document.getElementById('bn-signup');
+  if (form) {
+    var ENDPOINT = '""" + SU['endpoint'] + """';
+    var msg = document.getElementById('bn-msg'), btn = form.querySelector('button');
+    var say = function(t, bad){ msg.textContent = t; msg.className = bad ? 'msg err' : 'msg'; };
+    var clear = function(){ if (msg.className === 'msg err') say(''); };
+    form.addEventListener('input', clear); form.addEventListener('change', clear);
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var email = form.email.value.trim();
+      if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)) { say('Please enter a valid email address.', true); form.email.focus(); return; }
+      if (!form.consent.checked) { say('Please tick the box to say yes to the weekly email.', true); return; }
+      if (!form.age_ok.checked) { say('Please confirm you are 13 or older.', true); return; }
+      var body = { email: email, first_name: form.first_name.value.trim(), website: form.website.value, consent: true, age_ok: true, page: location.pathname };
+      btn.disabled = true; btn.textContent = 'Joining...'; say('');
+      fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+        .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { ok: r.ok, j: j }; }); })
+        .then(function(x){
+          if (x.ok) { say(x.j.message || 'Thanks. Check your email to confirm.'); form.reset(); }
+          else { say(x.j.message || 'That did not work. Please try again.', true); }
+        })
+        .catch(function(){ say('Something went wrong. Please try again.', true); })
+        .then(function(){ btn.disabled = false; btn.textContent = 'Join'; });
+    });
+  }
+"""
+    page = page.replace('/*SIGNUP-CSS*/', css).replace('<!--SIGNUP-->', html)
+    i = page.rfind('})();')
+    page = page[:i] + js + page[i:]
+
 open(OUT, 'w').write(page)
 print('wrote', OUT, len(page), 'bytes')
