@@ -2,26 +2,440 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Behind Network</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Behind Network | The real story behind what you just watched</title>
+<meta name="description" content="Short animated explainers on the science behind sci-fi and the history behind the films. About five minutes each, with sources under every video. Watch on YouTube at @BehindNetworkTV.">
+<link rel="canonical" href="https://behindnetworktv.com/">
+<meta name="theme-color" content="#04112f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Behind Network">
+<meta property="og:title" content="The Behind Network">
+<meta property="og:description" content="What was real in the movie you just watched? Short animated explainers on the science behind sci-fi and the history behind the films.">
+<meta property="og:url" content="https://behindnetworktv.com/">
+<meta property="og:image" content="https://behindnetworktv.com/assets/img/og-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BehindNetworkTV">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/icon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/league-gothic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"The Behind Network","url":"https://behindnetworktv.com/","logo":"https://behindnetworktv.com/assets/img/icon-512.png","email":"behindnetworktv@gmail.com","sameAs":["https://www.youtube.com/@BehindNetworkTV","https://www.instagram.com/behindnetworktv","https://www.tiktok.com/@behindnetworktv","https://www.facebook.com/BehindNetworkTV","https://x.com/BehindNetworkTV","https://www.threads.com/@behindnetworktv"]}
+</script>
 <style>
-body{margin:0;background:#0b1020;color:#e8e6df;font:17px/1.6 Georgia,serif}
-main{max-width:640px;margin:0 auto;padding:64px 24px}
-h1{font-size:34px;margin:0 0 8px;letter-spacing:.5px}
-.gold{color:#d4a64a}
-a{color:#d4a64a}
-footer{margin-top:48px;font-size:14px;color:#9a98a0}
+@font-face{font-family:"League Gothic";src:url(/assets/fonts/league-gothic-400-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Instrument Serif";font-style:italic;src:url(/assets/fonts/instrument-serif-400-italic.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Archivo;font-weight:800;src:url(/assets/fonts/archivo-800-normal.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Archivo;font-weight:500;src:url(/assets/fonts/archivo-500-normal.woff2) format("woff2");font-display:swap}
+:root{
+  --bg:#04112f;--bg2:#071a45;--panel:#0b2157;--line:rgba(255,255,255,.12);
+  --ink:#f4f2ec;--soft:#b9c1da;--dim:#8792b3;
+  --red:#d23a44;--gold:#e2b45a;--blue:#3b5fd0;
+  --sci:#b07cff;--his:#e9a24b;
+  --max:1180px;--r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 Archivo,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;border-radius:8px;z-index:99}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(4,17,47,.82);backdrop-filter:saturate(140%) blur(12px);-webkit-backdrop-filter:saturate(140%) blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:50%}
+.brand span{font:800 15px/1 Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.brand b{color:var(--gold);font-weight:800}
+.nav{display:none;gap:22px}
+.nav a{text-decoration:none;color:var(--soft);font-size:15px}
+.nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font:800 14px/1 Archivo,sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:#e04a54}
+.btn-ghost{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid rgba(255,255,255,.22)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.btn svg{width:18px;height:18px;flex:none}
+.top .btn{min-height:38px;padding:0 14px;font-size:12px}
+@media (min-width:820px){.nav{display:flex}}
+
+/* hero */
+.hero{position:relative;background:#16296a}
+.hero picture img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media (min-width:700px){.hero picture img{aspect-ratio:16/9;max-height:78vh;object-position:50% 55%}}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:0;height:40%;background:linear-gradient(to bottom,rgba(4,17,47,0),var(--bg));pointer-events:none}
+.intro{position:relative;z-index:2;margin-top:-56px;text-align:center}
+@media (min-width:700px){.intro{margin-top:-120px}}
+.kicker{font:800 12px/1.2 Archivo,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+h1{font:400 clamp(46px,11vw,104px)/.9 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.005em;margin:0 auto 16px;max-width:15ch}
+.lede{font-size:clamp(17px,2.3vw,20px);color:var(--soft);max-width:640px;margin:0 auto 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.launch{display:none;margin:22px auto 0;max-width:max-content;padding:9px 16px;border:1px solid rgba(226,180,90,.45);background:rgba(226,180,90,.1);color:#f3d79c;border-radius:999px;font-size:14px}
+.prelaunch .launch{display:block}
+
+/* sections */
+section.block{padding:76px 0 8px;scroll-margin-top:40px}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:28px}
+h2{font:400 clamp(40px,7vw,64px)/.92 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin:0}
+.head p{margin:0;color:var(--soft);max-width:520px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+
+/* episodes */
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media (min-width:640px){.grid{grid-template-columns:repeat(2,1fr)}.ep:first-child{grid-column:1/-1}}
+@media (min-width:1000px){.grid{grid-template-columns:repeat(6,1fr)}.ep{grid-column:span 2}.ep:nth-child(1),.ep:nth-child(2){grid-column:span 3}}
+.ep{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.player{position:relative;aspect-ratio:16/9;background:#000;display:block;width:100%;border:0;padding:0;cursor:pointer;color:#fff;text-decoration:none}
+.player img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease,filter .3s}
+.player:hover img{transform:scale(1.025);filter:brightness(1.06)}
+.player:before{content:"";position:absolute;inset:0;background:rgba(4,17,47,.35) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='38' fill='%23d23a44'/%3E%3Cpath d='M32 25v30l24-15z' fill='%23fff'/%3E%3C/svg%3E") center/76px no-repeat;opacity:0;transition:opacity .25s;z-index:1}
+.player:hover:before,.player:focus-visible:before{opacity:1}
+.prelaunch .player:before{display:none}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tag{font:800 11px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.tag.sci{color:var(--sci)}.tag.his{color:var(--his)}
+.ep h3{font:400 30px/1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:2px 0 0}
+.ep .q{font-size:22px;line-height:1.15;color:#fff;margin:0}
+.ep p{margin:0;color:var(--soft);font-size:15.5px}
+.ep .more{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.ep .more .btn{min-height:42px;font-size:13px}
+.prelaunch .ep .watch{background:rgba(226,180,90,.14);color:#f3d79c;border:1px solid rgba(226,180,90,.45)}
+.prelaunch .ep .watch svg{display:none}
+.ep .yt{color:var(--gold);text-decoration:none;font-weight:800;font-size:14px}
+.ep .yt:hover{text-decoration:underline}
+
+/* series */
+.series{display:grid;gap:18px}
+@media (min-width:860px){.series{grid-template-columns:1fr 1fr}}
+.s{position:relative;border-radius:var(--r);padding:30px 26px 28px;border:1px solid var(--line);overflow:hidden}
+.s.sci{background:radial-gradient(120% 90% at 100% 0%,rgba(176,124,255,.28),rgba(176,124,255,0) 60%),linear-gradient(160deg,#160f3d,#0a1440)}
+.s.his{background:radial-gradient(120% 90% at 100% 0%,rgba(233,162,75,.26),rgba(233,162,75,0) 60%),linear-gradient(160deg,#2a1608,#16112a)}
+.s h3{font:400 clamp(38px,6vw,52px)/.92 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;margin:8px 0 12px}
+.s p{color:var(--soft);margin:0 0 14px}
+.s ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:8px}
+.s li{padding-left:22px;position:relative;color:var(--ink)}
+.s li:before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55}
+.s.sci li:before{background:var(--sci);opacity:1}.s.his li:before{background:var(--his);opacity:1}
+.verdicts{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 20px}
+.verdicts span{font:800 11px/1 Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:rgba(233,162,75,.14);color:#f6c98d;border:1px solid rgba(233,162,75,.3)}
+
+/* about */
+.about{display:grid;gap:28px;align-items:start}
+@media (min-width:900px){.about{grid-template-columns:1.1fr .9fr;gap:56px}}
+.about .big{font-size:clamp(26px,3.6vw,36px);line-height:1.2;margin:0 0 18px}
+.about p{color:var(--soft);margin:0 0 14px}
+.facts{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.facts li{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.facts b{display:block;font:400 30px/1 "League Gothic","Arial Narrow",sans-serif;text-transform:uppercase;color:var(--gold);margin-bottom:4px;letter-spacing:.02em}
+.facts span{color:var(--soft);font-size:15.5px}
+
+/* follow */
+.follow{background:linear-gradient(160deg,#18307a,#0b1d52);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:34px 24px;text-align:center}
+.follow h2{margin-bottom:10px}
+.follow p{color:#d3daf0;max-width:560px;margin:0 auto 22px}
+.socials{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:22px 0 0;padding:0;list-style:none}
+.socials a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.24);text-decoration:none;font-size:15px;background:rgba(255,255,255,.05)}
+.socials a:hover{background:rgba(255,255,255,.14)}
+.socials small{color:var(--dim);margin-left:6px;font-size:13px}
+@media (max-width:599px){.socials{display:grid;grid-template-columns:1fr 1fr}.socials a{justify-content:center;width:100%}.socials small{display:none}}
+.note{font-size:14px;color:var(--dim);margin:18px auto 0!important}
+
+/* contact */
+.contact{display:grid;gap:18px}
+@media (min-width:860px){.contact{grid-template-columns:1fr 1fr}}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card h3{font:800 13px/1.35 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
+.card p{margin:0 0 12px;color:var(--soft)}
+.mail{font-size:clamp(18px,2.6vw,22px);color:var(--ink);font-weight:800;text-decoration:none;border-bottom:2px solid var(--red);word-break:break-all}
+.mail:hover{color:#fff;border-color:var(--gold)}
+
+/* footer */
+footer{margin-top:84px;border-top:1px solid var(--line);padding:34px 0 48px;color:var(--dim);font-size:14px}
+footer .wrap{display:grid;gap:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px 18px}
+footer a{color:var(--soft);text-decoration:none}
+footer a:hover{color:var(--ink);text-decoration:underline}
+footer p{margin:0}
 </style>
 </head>
 <body>
-<main>
-<h1>The <span class="gold">Behind</span> Network</h1>
-<p>Animated explainers about what is real behind the stories on screen.</p>
-<p><strong>The Science Behind the Sci-fi</strong> looks at the science in science fiction films, TV and anime.<br>
-<strong>The History Behind the Films</strong> looks at the real history behind films.</p>
-<p>Watch on YouTube: <a href="https://www.youtube.com/@BehindNetworkTV">youtube.com/@BehindNetworkTV</a></p>
-<p>Also on <a href="https://www.instagram.com/behindnetworktv">Instagram</a>, <a href="https://www.facebook.com/BehindNetworkTV">Facebook</a>, <a href="https://x.com/BehindNetworkTV">X</a>, <a href="https://www.threads.com/@behindnetworktv">Threads</a> and <a href="https://www.tiktok.com/@behindnetworktv">TikTok</a>.</p>
-<footer><a href="privacy.html">Privacy policy</a></footer>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="The Behind Network, home">
+      <img src="/assets/img/avatar-160.webp" width="36" height="36" alt="">
+      <span>The <b>Behind</b> Network</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#episodes">Episodes</a>
+      <a href="#series">Series</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-red" href="https://www.youtube.com/@BehindNetworkTV?sub_confirmation=1" rel="noopener">Subscribe</a>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <picture>
+      <source media="(max-width:699px)" srcset="/assets/img/hero-m-960.webp" type="image/webp">
+      <source srcset="/assets/img/hero-1280.webp 1280w, /assets/img/hero-1920.webp 1920w, /assets/img/hero-2560.webp 2560w" sizes="100vw" type="image/webp">
+      <img src="/assets/img/hero-1920.jpg" width="1920" height="1080" alt="The Behind Network logo: the word BEHIND in big white letters, with a small usher holding open a door in the letter I" fetchpriority="high">
+    </picture>
+  </div>
+
+  <div class="intro wrap">
+    <p class="kicker">Animated explainers on YouTube</p>
+    <h1>The real story behind what you just watched</h1>
+    <p class="lede">Short animated episodes on the science behind sci-fi and the history behind the films. About five minutes each, written for anyone who just finished the movie and wants to know what was real.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="#episodes">Watch the first five</a>
+      <a class="btn btn-ghost" href="https://www.youtube.com/@BehindNetworkTV?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a>
+    </div>
+    <p class="launch" id="launch-note">The first five episodes premiere today, December 9, at 3:00 PM Eastern.</p>
+  </div>
+
+  <section class="block" id="episodes" aria-labelledby="ep-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="ep-h">Start here</h2>
+        <p>The first five episodes. Press play to watch right here, or open any of them on YouTube.</p>
+      </div>
+      <div class="grid">
+
+        <article class="ep">
+          <a class="player" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8" data-id="Vv8wf-Deen8" data-title="Titanic: What Really Happened vs the Movie">
+            <picture><source srcset="/assets/img/titanic-640.webp 640w, /assets/img/titanic-1280.webp 1280w" sizes="(min-width:1000px) 560px, (min-width:640px) 100vw, 100vw" type="image/webp"><img src="/assets/img/titanic-1280.jpg" width="1280" height="720" alt="Titanic episode poster: the ship tilting into the sea under the stars"></picture>
+          </a>
+          <div class="body">
+            <span class="tag his">The History Behind</span>
+            <h3>Titanic: What Really Happened vs the Movie</h3>
+            <p>The ship really did tear in two. Jack and Rose did not exist. And the officer the film shows shooting passengers? The evidence never named him.</p>
+            <p class="more"><a class="btn btn-red watch" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8" data-play="Vv8wf-Deen8"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg><span class="pl">Play</span></a> <a class="yt" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8" rel="noopener">Open on YouTube</a></p>
+          </div>
+        </article>
+
+        <article class="ep">
+          <a class="player" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8" data-id="nn-YX86dUV8" data-title="Gladiator: What Really Happened vs the Movie">
+            <picture><source srcset="/assets/img/gladiator-640.webp 640w, /assets/img/gladiator-1280.webp 1280w" sizes="(min-width:1000px) 560px, (min-width:640px) 50vw, 100vw" type="image/webp"><img src="/assets/img/gladiator-1280.jpg" width="1280" height="720" alt="Gladiator episode poster: a kneeling fighter in a packed Roman arena" loading="lazy"></picture>
+          </a>
+          <div class="body">
+            <span class="tag his">The History Behind</span>
+            <h3>Gladiator: What Really Happened vs the Movie</h3>
+            <p>The emperor of Rome really did fight as a gladiator, and a senator in the stands wrote it all down. But the real Commodus did not die in the arena.</p>
+            <p class="more"><a class="btn btn-red watch" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8" data-play="nn-YX86dUV8"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg><span class="pl">Play</span></a> <a class="yt" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8" rel="noopener">Open on YouTube</a></p>
+          </div>
+        </article>
+
+        <article class="ep">
+          <a class="player" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0" data-id="9A-tP-lc5-0" data-title="Interstellar: Could One Hour Really Cost Seven Years? The Real Physics">
+            <picture><source srcset="/assets/img/interstellar-640.webp 640w, /assets/img/interstellar-1280.webp 1280w" sizes="(min-width:1000px) 370px, (min-width:640px) 50vw, 100vw" type="image/webp"><img src="/assets/img/interstellar-1280.jpg" width="1280" height="720" alt="Interstellar episode poster: a glowing black hole over a lone figure" loading="lazy"></picture>
+          </a>
+          <div class="body">
+            <span class="tag sci">The Science Behind</span>
+            <h3>Interstellar: Could One Hour Really Cost Seven Years?</h3>
+            <p>Three hours on one planet. Twenty three years gone. That is not movie magic. It is real physics, pushed to its limit.</p>
+            <p class="more"><a class="btn btn-red watch" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0" data-play="9A-tP-lc5-0"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg><span class="pl">Play</span></a> <a class="yt" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0" rel="noopener">Open on YouTube</a></p>
+          </div>
+        </article>
+
+        <article class="ep">
+          <a class="player" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I" data-id="Zqnihybfc1I" data-title="Dune: Could Arrakis Really Exist? Stillsuits, Sandworms and Real Science">
+            <picture><source srcset="/assets/img/dune-640.webp 640w, /assets/img/dune-1280.webp 1280w" sizes="(min-width:1000px) 370px, (min-width:640px) 50vw, 100vw" type="image/webp"><img src="/assets/img/dune-1280.jpg" width="1280" height="720" alt="Dune episode poster: a cloaked figure alone on bright desert sand" loading="lazy"></picture>
+          </a>
+          <div class="body">
+            <span class="tag sci">The Science Behind</span>
+            <h3>Dune: Could Arrakis Really Exist?</h3>
+            <p>A suit that recycles your sweat. A worm that swallows a mining machine whole. Arrakis is invented, but most of the science under it is not.</p>
+            <p class="more"><a class="btn btn-red watch" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I" data-play="Zqnihybfc1I"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg><span class="pl">Play</span></a> <a class="yt" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I" rel="noopener">Open on YouTube</a></p>
+          </div>
+        </article>
+
+        <article class="ep">
+          <a class="player" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU" data-id="UDpBFniqbkU" data-title="Avengers: Doomsday and the Multiverse: Could Universes Really Collide?">
+            <picture><source srcset="/assets/img/avengers-doomsday-640.webp 640w, /assets/img/avengers-doomsday-1280.webp 1280w" sizes="(min-width:1000px) 370px, (min-width:640px) 50vw, 100vw" type="image/webp"><img src="/assets/img/avengers-doomsday-1280.jpg" width="1280" height="720" alt="Avengers: Doomsday episode poster: a line of hero silhouettes against a burning sky" loading="lazy"></picture>
+          </a>
+          <div class="body">
+            <span class="tag sci">The Science Behind</span>
+            <h3>Avengers: Doomsday and the Multiverse</h3>
+            <p>A heist through time. Three Spider-Men in one room. Two universes wiping each other out. Physicists have published real papers on ideas like all three.</p>
+            <p class="more"><a class="btn btn-red watch" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU" data-play="UDpBFniqbkU"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg><span class="pl">Play</span></a> <a class="yt" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU" rel="noopener">Open on YouTube</a></p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="series" aria-labelledby="series-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="series-h">Two series</h2>
+        <p>More than a hundred finished episodes, rolling out on YouTube. Each one ends with a clear ruling, and the sources are listed under every video.</p>
+      </div>
+      <div class="series">
+        <article class="s sci">
+          <span class="tag sci">Series one</span>
+          <h3>The Science Behind the Sci-fi</h3>
+          <p>The real science inside science fiction films, TV and anime. Could it happen, how close are we, and where did the writers bend the rules?</p>
+          <ul>
+            <li>What you saw on screen, in plain words</li>
+            <li>The real science, from the papers and the people who did it</li>
+            <li>How the filmmakers got it on screen</li>
+            <li>Three rulings at the end</li>
+          </ul>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@BehindNetworkTV/playlists" rel="noopener">Watch the series</a>
+        </article>
+        <article class="s his">
+          <span class="tag his">Series two</span>
+          <h3>The History Behind the Films</h3>
+          <p>The real history behind the films. What happened, what the record says, and what the movie changed to tell the story.</p>
+          <ul>
+            <li>What you watched, then what really happened</li>
+            <li>What the record says, from the people who were there</li>
+            <li>How the film was made</li>
+            <li>Every claim gets a verdict</li>
+          </ul>
+          <div class="verdicts" aria-label="The verdicts">
+            <span>True</span><span>Mostly true</span><span>Compressed</span><span>Composite</span><span>Invented</span><span>Disputed</span>
+          </div>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@BehindNetworkTV/playlists" rel="noopener">Watch the series</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="about" aria-labelledby="about-h">
+    <div class="wrap about">
+      <div>
+        <h2 id="about-h">About</h2>
+        <p class="big serif">You just watched the movie. Now you want to know what was real.</p>
+        <p>The Behind Network makes short animated explainers for that moment. One film per episode, about five minutes, no filler. We tell you what the film showed, what really happened or what the science really says, and how the filmmakers made their choices.</p>
+        <p>Every frame is original animation made for the episode. No clips, stills or posters from the films are used. Every episode is researched and fact checked, and the sources are listed under each video on YouTube.</p>
+        <p>Spot something we got wrong? Tell us. Corrections get pinned on the video.</p>
+      </div>
+      <ul class="facts">
+        <li><b>About five minutes</b><span>Each episode is short enough to watch right after the credits roll.</span></li>
+        <li><b>Original animation</b><span>Every scene is built for the episode. Nothing is taken from the film.</span></li>
+        <li><b>Sources listed</b><span>Books, papers, inquiries and interviews, linked under every video.</span></li>
+        <li><b>Free on YouTube</b><span>Every episode is free to watch. No paywall, no signup.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="follow-h">
+    <div class="wrap">
+      <div class="follow">
+        <h2 id="follow-h">Never miss an episode</h2>
+        <p>Subscribe on YouTube and turn on notifications to get each new episode first. Short clips go out everywhere else.</p>
+        <a class="btn btn-red" href="https://www.youtube.com/@BehindNetworkTV?sub_confirmation=1" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg>Subscribe on YouTube</a>
+        <ul class="socials" aria-label="The Behind Network on social media">
+          <li><a href="https://www.youtube.com/@BehindNetworkTV" rel="noopener">YouTube <small>@BehindNetworkTV</small></a></li>
+          <li><a href="https://www.instagram.com/behindnetworktv" rel="noopener">Instagram <small>@behindnetworktv</small></a></li>
+          <li><a href="https://www.tiktok.com/@behindnetworktv" rel="noopener">TikTok <small>@behindnetworktv</small></a></li>
+          <li><a href="https://www.facebook.com/BehindNetworkTV" rel="noopener">Facebook <small>BehindNetworkTV</small></a></li>
+          <li><a href="https://x.com/BehindNetworkTV" rel="noopener">X <small>@BehindNetworkTV</small></a></li>
+          <li><a href="https://www.threads.com/@behindnetworktv" rel="noopener">Threads <small>@behindnetworktv</small></a></li>
+        </ul>
+        <p class="note">An email list with a weekly vote on the next episode is coming soon.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="contact-h">Contact</h2>
+        <p>We read everything. Your ideas help pick the next film.</p>
+      </div>
+      <div class="contact">
+        <div class="card">
+          <h3>Ideas, questions and corrections</h3>
+          <p>Tell us which film you want explained next, ask about an episode, or point out something we got wrong.</p>
+          <a class="mail" href="mailto:behindnetworktv@gmail.com?subject=Behind%20Network%20episode%20idea">behindnetworktv@gmail.com</a>
+        </div>
+        <div class="card">
+          <h3>Sponsors and press</h3>
+          <p>For sponsorships, partnerships and press, write to the same address and put "Sponsor" or "Press" in the subject.</p>
+          <a class="mail" href="mailto:behindnetworktv@gmail.com?subject=Sponsor">behindnetworktv@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="#episodes">Episodes</a>
+      <a href="#series">Series</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="/privacy.html">Privacy policy</a>
+    </nav>
+    <p>The Behind Network is an independent channel. It is not affiliated with, sponsored or endorsed by any film studio, and film titles belong to their owners. Episodes discuss these films for commentary and education.</p>
+    <p>&copy; 2026 The Behind Network</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // The first five go public at 3:00 PM Eastern on Dec 9, 2026 (20:00 UTC).
+  var LAUNCH = Date.UTC(2026, 11, 9, 20, 0, 0);
+  var live = function(){ return Date.now() >= LAUNCH; };
+  var root = document.documentElement;
+  function mark(){
+    if (live()) { root.classList.remove('prelaunch'); }
+    else { root.classList.add('prelaunch'); }
+    var labels = document.querySelectorAll('.watch .pl');
+    for (var i = 0; i < labels.length; i++) labels[i].textContent = live() ? 'Play' : 'Premieres 3 PM ET';
+    // Until the episodes are public, send episode links to the channel instead of a private video.
+    var links = document.querySelectorAll('a[data-yt]');
+    for (var k = 0; k < links.length; k++) links[k].href = live() ? links[k].getAttribute('data-yt') : 'https://www.youtube.com/@BehindNetworkTV';
+  }
+  mark();
+  if (!live()) { setTimeout(mark, Math.min(LAUNCH - Date.now() + 1000, 2147483000)); }
+
+  function embed(card){
+    var a = card.querySelector('a.player');
+    if (!a) return;
+    var id = a.getAttribute('data-id');
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+    f.title = a.getAttribute('data-title');
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    var box = document.createElement('div');
+    box.className = 'player';
+    box.appendChild(f);
+    a.parentNode.replaceChild(box, a);
+    var w = card.querySelector('.watch'); if (w) w.style.display = 'none';
+    box.scrollIntoView({block:'nearest', behavior:'smooth'});
+    f.focus();
+  }
+  var triggers = document.querySelectorAll('.player[data-id], .watch');
+  for (var j = 0; j < triggers.length; j++) {
+    triggers[j].addEventListener('click', function(e){
+      // Before launch, and for new-tab clicks, the link just opens YouTube.
+      if (!live() || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+      e.preventDefault();
+      embed(this.closest('.ep'));
+    });
+  }
+})();
+</script>
 </body>
 </html>
