@@ -114,6 +114,12 @@ h1,h2,h3{{font-family:var(--disp);font-weight:700;letter-spacing:-.03em;margin:0
 .btn.g{{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}}
 @media(hover:hover){{.btn:hover{{transform:translateY(-2px)}}.btn.p:hover{{box-shadow:0 14px 36px rgba(62,107,255,.5)}}.btn.g:hover{{background:rgba(255,255,255,.14)}}}}
 
+/* brand logo loop */
+.brand{{padding:28px 0 0}}
+.lbox{{position:relative;max-width:980px;margin:0 auto;border-radius:24px;overflow:hidden;aspect-ratio:1600/720;background:#2a44a8;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 80px rgba(62,107,255,.28)}}
+.lbox video{{display:block;width:100%;height:100%;object-fit:cover}}
+@media(max-width:699px){{.brand{{padding-top:20px}}.lbox{{border-radius:18px}}}}
+
 /* shelves */
 .row{{padding:56px 0 6px}}
 .rhead{{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}}
@@ -215,6 +221,10 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
   </div>
 </div>
 
+<section class="brand" aria-label="The Behind Network"><div class="wrap"><div class="lbox reveal">
+  <video id="logoloop" muted playsinline loop preload="none" poster="/assets/img/logo-loop-poster.webp" width="1600" height="720" aria-label="The Behind Network logo: an usher opens the door in the word Behind" data-src="/assets/video/logo-loop.mp4"></video>
+</div></div></section>
+
 {shelf('science')}
 {shelf('history')}
 
@@ -262,6 +272,14 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
   }}
   addEventListener('scroll', function(){{ if (!ticking) {{ ticking = true; requestAnimationFrame(onScroll); }} }}, {{passive:true}});
   onScroll();
+
+  // logo loop: loads when it comes near the screen, plays only while visible
+  var lv = document.getElementById('logoloop');
+  if (lv && !reduce && 'IntersectionObserver' in window) {{
+    new IntersectionObserver(function(es){{ es.forEach(function(e){{
+      if (e.isIntersecting) {{ if (!lv.src) lv.src = lv.dataset.src; lv.play().catch(function(){{}}); }} else if (lv.src) lv.pause();
+    }}); }}, {{rootMargin:'200px 0px'}}).observe(lv);
+  }}
 
   // trailer: silent loop, loads after the page; not on Save-Data or reduced motion
   var tv = document.getElementById('tv'), tvc = document.getElementById('tvc');
