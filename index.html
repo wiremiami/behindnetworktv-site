@@ -68,8 +68,6 @@ a.more{display:inline-flex;align-items:center;min-height:44px}
 .hero h1{font-size:clamp(40px,7vw,64px);line-height:1.06;font-weight:600;letter-spacing:-.03em;margin:0 0 10px}
 .hero p{font-size:clamp(19px,2.6vw,24px);line-height:1.3;color:var(--sub);margin:0 0 22px;letter-spacing:-.02em}
 .hero .ctas{display:flex;gap:26px;justify-content:center;align-items:center;flex-wrap:wrap;font-size:19px}
-.premiere{display:none;margin:20px 0 0!important;font-size:14px!important;color:var(--sub)}
-.prelaunch .premiere{display:block}
 .hero-img{margin:44px 0 0;background:#1b3c96}
 .hero-img img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 @media (min-width:700px){.hero-img img{aspect-ratio:21/9;object-position:50% 58%;max-height:600px}}
@@ -94,14 +92,12 @@ section.grey{background:var(--bg)}
 @media (hover:hover){.ep:hover{box-shadow:2px 4px 16px rgba(0,0,0,.16);transform:scale(1.01)}}
 .player{position:relative;display:block;aspect-ratio:16/9;background:#000}
 .player img{width:100%;height:100%;object-fit:cover}
-.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ep .txt{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
 .eyebrow{font-size:12px;font-weight:600;color:var(--sub);text-transform:uppercase;letter-spacing:.04em;margin:0 0 6px}
 .ep h3{font-size:24px;line-height:1.17;font-weight:600;letter-spacing:-.02em;margin:0 0 6px}
 .ep p{margin:0 0 20px;color:var(--sub);font-size:17px}
 .ep .eyebrow{margin-bottom:6px;font-size:12px}
 .ep .act{margin-top:auto;display:flex;align-items:center;gap:20px}
-.prelaunch .ep .watch{background:#e8e8ed;color:var(--ink)}
 
 /* series */
 .two{display:grid;gap:20px}
@@ -160,7 +156,6 @@ footer p{margin:0}
         <a class="pill" href="#episodes">Watch now</a>
         <a class="more" href="https://www.youtube.com/@BehindNetworkTV?sub_confirmation=1" rel="noopener">Subscribe on YouTube</a>
       </div>
-      <p class="premiere">Premieres today at 3 PM Eastern.</p>
     </div>
     <div class="hero-img">
       <picture>
@@ -179,62 +174,62 @@ footer p{margin:0}
     <div class="shelf" id="shelf">
 
       <article class="ep">
-        <a class="player" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8" data-id="Vv8wf-Deen8" data-title="Titanic: What Really Happened vs the Movie" aria-label="Play Titanic">
+        <a class="player" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8" rel="noopener" aria-label="Watch Titanic on YouTube">
           <picture><source srcset="/assets/img/titanic-640.webp 640w, /assets/img/titanic-1280.webp 1280w" sizes="400px" type="image/webp"><img src="/assets/img/titanic-1280.jpg" width="1280" height="720" alt="Titanic episode poster"></picture>
         </a>
         <div class="txt">
           <p class="eyebrow">The History Behind</p>
           <h3>Titanic</h3>
           <p>Did it really split in two?</p>
-          <div class="act"><a class="pill sm watch" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8"><span class="pl">Play</span></a><a class="more" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8" rel="noopener">YouTube</a></div>
+          <div class="act"><a class="pill sm watch" href="https://youtu.be/Vv8wf-Deen8" data-yt="https://youtu.be/Vv8wf-Deen8" rel="noopener">Watch on YouTube</a></div>
         </div>
       </article>
 
       <article class="ep">
-        <a class="player" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8" data-id="nn-YX86dUV8" data-title="Gladiator: What Really Happened vs the Movie" aria-label="Play Gladiator">
+        <a class="player" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8" rel="noopener" aria-label="Watch Gladiator on YouTube">
           <picture><source srcset="/assets/img/gladiator-640.webp 640w, /assets/img/gladiator-1280.webp 1280w" sizes="400px" type="image/webp"><img src="/assets/img/gladiator-1280.jpg" width="1280" height="720" alt="Gladiator episode poster" loading="lazy"></picture>
         </a>
         <div class="txt">
           <p class="eyebrow">The History Behind</p>
           <h3>Gladiator</h3>
           <p>Did an emperor really fight in the arena?</p>
-          <div class="act"><a class="pill sm watch" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8"><span class="pl">Play</span></a><a class="more" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8" rel="noopener">YouTube</a></div>
+          <div class="act"><a class="pill sm watch" href="https://youtu.be/nn-YX86dUV8" data-yt="https://youtu.be/nn-YX86dUV8" rel="noopener">Watch on YouTube</a></div>
         </div>
       </article>
 
       <article class="ep">
-        <a class="player" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0" data-id="9A-tP-lc5-0" data-title="Interstellar: Could One Hour Really Cost Seven Years? The Real Physics" aria-label="Play Interstellar">
+        <a class="player" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0" rel="noopener" aria-label="Watch Interstellar on YouTube">
           <picture><source srcset="/assets/img/interstellar-640.webp 640w, /assets/img/interstellar-1280.webp 1280w" sizes="400px" type="image/webp"><img src="/assets/img/interstellar-1280.jpg" width="1280" height="720" alt="Interstellar episode poster" loading="lazy"></picture>
         </a>
         <div class="txt">
           <p class="eyebrow">The Science Behind</p>
           <h3>Interstellar</h3>
           <p>Could one hour cost seven years?</p>
-          <div class="act"><a class="pill sm watch" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0"><span class="pl">Play</span></a><a class="more" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0" rel="noopener">YouTube</a></div>
+          <div class="act"><a class="pill sm watch" href="https://youtu.be/9A-tP-lc5-0" data-yt="https://youtu.be/9A-tP-lc5-0" rel="noopener">Watch on YouTube</a></div>
         </div>
       </article>
 
       <article class="ep">
-        <a class="player" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I" data-id="Zqnihybfc1I" data-title="Dune: Could Arrakis Really Exist? Stillsuits, Sandworms and Real Science" aria-label="Play Dune">
+        <a class="player" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I" rel="noopener" aria-label="Watch Dune on YouTube">
           <picture><source srcset="/assets/img/dune-640.webp 640w, /assets/img/dune-1280.webp 1280w" sizes="400px" type="image/webp"><img src="/assets/img/dune-1280.jpg" width="1280" height="720" alt="Dune episode poster" loading="lazy"></picture>
         </a>
         <div class="txt">
           <p class="eyebrow">The Science Behind</p>
           <h3>Dune</h3>
           <p>Could a stillsuit really work?</p>
-          <div class="act"><a class="pill sm watch" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I"><span class="pl">Play</span></a><a class="more" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I" rel="noopener">YouTube</a></div>
+          <div class="act"><a class="pill sm watch" href="https://youtu.be/Zqnihybfc1I" data-yt="https://youtu.be/Zqnihybfc1I" rel="noopener">Watch on YouTube</a></div>
         </div>
       </article>
 
       <article class="ep">
-        <a class="player" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU" data-id="UDpBFniqbkU" data-title="Avengers: Doomsday and the Multiverse: Could Universes Really Collide?" aria-label="Play Avengers: Doomsday">
+        <a class="player" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU" rel="noopener" aria-label="Watch Avengers: Doomsday on YouTube">
           <picture><source srcset="/assets/img/avengers-doomsday-640.webp 640w, /assets/img/avengers-doomsday-1280.webp 1280w" sizes="400px" type="image/webp"><img src="/assets/img/avengers-doomsday-1280.jpg" width="1280" height="720" alt="Avengers: Doomsday episode poster" loading="lazy"></picture>
         </a>
         <div class="txt">
           <p class="eyebrow">The Science Behind</p>
           <h3>Avengers: Doomsday</h3>
           <p>Could universes really collide?</p>
-          <div class="act"><a class="pill sm watch" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU"><span class="pl">Play</span></a><a class="more" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU" rel="noopener">YouTube</a></div>
+          <div class="act"><a class="pill sm watch" href="https://youtu.be/UDpBFniqbkU" data-yt="https://youtu.be/UDpBFniqbkU" rel="noopener">Watch on YouTube</a></div>
         </div>
       </article>
 
@@ -250,14 +245,14 @@ footer p{margin:0}
             <h3>The Science Behind the Sci-fi</h3>
             <p>The real science in sci-fi films, TV and anime.</p>
           </div>
-          <a class="more" href="https://www.youtube.com/@BehindNetworkTV/playlists" rel="noopener">Watch the series</a>
+          <a class="more" href="https://www.youtube.com/playlist?list=PLLignBnGHWho" rel="noopener">Watch the series</a>
         </article>
         <article class="tile">
           <div>
             <h3>The History Behind the Films</h3>
             <p>What really happened, and what the movie changed.</p>
           </div>
-          <a class="more" href="https://www.youtube.com/@BehindNetworkTV/playlists" rel="noopener">Watch the series</a>
+          <a class="more" href="https://www.youtube.com/playlist?list=PLPBvxDzySG1M" rel="noopener">Watch the series</a>
         </article>
       </div>
     </div>
@@ -309,46 +304,16 @@ footer p{margin:0}
 <script>
 (function(){
   // The first five go public at 3:00 PM Eastern on Dec 9, 2026 (20:00 UTC).
+  // Until then, episode links open the channel instead of a private video.
   var LAUNCH = Date.UTC(2026, 11, 9, 20, 0, 0);
   var CHANNEL = 'https://www.youtube.com/@BehindNetworkTV';
-  var live = function(){ return Date.now() >= LAUNCH; };
-  var root = document.documentElement;
   function mark(){
-    root.classList.toggle('prelaunch', !live());
-    var labels = document.querySelectorAll('.watch .pl');
-    for (var i = 0; i < labels.length; i++) labels[i].textContent = live() ? 'Play' : '3 PM ET';
-    // Until the episodes are public, episode links open the channel instead of a private video.
+    var live = Date.now() >= LAUNCH;
     var links = document.querySelectorAll('a[data-yt]');
-    for (var k = 0; k < links.length; k++) links[k].href = live() ? links[k].getAttribute('data-yt') : CHANNEL;
+    for (var k = 0; k < links.length; k++) links[k].href = live ? links[k].getAttribute('data-yt') : CHANNEL;
   }
   mark();
-  if (!live()) { setTimeout(mark, Math.min(LAUNCH - Date.now() + 1000, 2147483000)); }
-
-  function embed(card){
-    var a = card.querySelector('a.player');
-    if (!a) return;
-    var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-id') + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
-    f.title = a.getAttribute('data-title');
-    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-    f.allowFullscreen = true;
-    f.referrerPolicy = 'strict-origin-when-cross-origin';
-    var box = document.createElement('div');
-    box.className = 'player';
-    box.appendChild(f);
-    a.parentNode.replaceChild(box, a);
-    var w = card.querySelector('.watch'); if (w) w.style.visibility = 'hidden';
-    f.focus();
-  }
-  var triggers = document.querySelectorAll('a.player, .watch');
-  for (var j = 0; j < triggers.length; j++) {
-    triggers[j].addEventListener('click', function(e){
-      // Before launch, and for new-tab clicks, the link just opens YouTube.
-      if (!live() || e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
-      e.preventDefault();
-      embed(this.closest('.ep'));
-    });
-  }
+  if (Date.now() < LAUNCH) { setTimeout(mark, Math.min(LAUNCH - Date.now() + 1000, 2147483000)); }
 
   // Shelf arrows
   var shelf = document.getElementById('shelf');
