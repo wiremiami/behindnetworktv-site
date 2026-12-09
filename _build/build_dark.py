@@ -10,6 +10,8 @@ S = {s['id']: s for s in D['series']}
 E = D['episodes']
 esc = html.escape
 CH = D['channel']
+T = D['trailer']
+TURL = ('https://youtu.be/' + T['youtube']) if T.get('youtube') else CH
 
 
 def mmss(s):
@@ -90,12 +92,15 @@ h1,h2,h3{{font-family:var(--disp);font-weight:700;letter-spacing:-.03em;margin:0
 
 /* hero */
 .hero{{position:relative;height:100vh;height:100svh;min-height:600px;max-height:980px;overflow:hidden}}
-.stage{{position:absolute;left:0;right:0;top:0;height:74%;will-change:transform,filter;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}}
-@media(max-width:699px){{.stage{{height:56%;top:56px}}}}
-.stage img{{width:100%;height:100%;object-fit:cover;object-position:50% 52%}}
+.stage{{position:absolute;left:0;right:0;top:0;height:72%;will-change:transform,filter;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}}
+@media(max-width:699px){{.stage{{height:64%}}}}
+.stage img,.stage video{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}}
+.stage video{{opacity:0;transition:opacity .8s}}.stage video.on{{opacity:1}}
+.tvc{{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(7,9,15,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;display:none;align-items:center;justify-content:center;cursor:pointer}}.tvc.on{{display:flex}}.tvc svg{{width:16px;height:16px;fill:currentColor}}
+@media(max-width:699px){{.tvc{{bottom:auto;top:72px}}}}
 .hero:before,.hero:after{{content:"";position:absolute;left:0;right:0;z-index:1;pointer-events:none}}
-.hero:before{{top:0;height:30%;background:linear-gradient(var(--bg),rgba(7,9,15,0))}}
-.hero:after{{bottom:0;height:62%;background:linear-gradient(rgba(7,9,15,0),rgba(7,9,15,.82) 55%,var(--bg))}}
+.hero:before{{top:0;height:22%;background:linear-gradient(var(--bg),rgba(7,9,15,0))}}
+.hero:after{{bottom:0;height:66%;background:linear-gradient(rgba(7,9,15,0),rgba(7,9,15,.78) 50%,var(--bg))}}
 .vig{{position:absolute;inset:0;z-index:1;background:radial-gradient(120% 90% at 50% 45%,rgba(7,9,15,0) 55%,rgba(7,9,15,.75) 100%);pointer-events:none}}
 .hcopy{{position:absolute;left:0;right:0;bottom:max(56px,env(safe-area-inset-bottom));z-index:2;text-align:center}}
 .kick{{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#c9d6ff;background:rgba(62,107,255,.16);border:1px solid rgba(62,107,255,.35);padding:7px 12px;border-radius:999px;margin:0 0 18px}}
@@ -193,9 +198,11 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
 <main id="main">
 <div class="hero" id="top">
   <div class="stage" id="stage"><picture>
-    <source media="(max-width:699px)" srcset="/assets/img/hero-m-960.webp" type="image/webp">
-    <source srcset="/assets/img/hero-1280.webp 1280w, /assets/img/hero-1920.webp 1920w, /assets/img/hero-2560.webp 2560w" sizes="100vw" type="image/webp">
-    <img src="/assets/img/hero-1920.jpg" width="1920" height="1080" alt="" fetchpriority="high"></picture></div>
+    <source media="(max-width:699px)" srcset="{T['poster_tall']}" type="image/webp">
+    <source srcset="{T['poster_wide']}" type="image/webp">
+    <img src="/assets/img/trailer-poster-720.jpg" width="1280" height="720" alt="" fetchpriority="high"></picture>
+    <video id="tv" muted playsinline loop preload="none" aria-label="The Behind Network trailer, playing without sound" data-wide="{T['wide']}" data-tall="{T['tall']}"></video></div>
+  <button class="tvc" id="tvc" type="button" aria-label="Pause trailer"><svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></button>
   <div class="vig"></div>
   <div class="hcopy wrap">
     <span class="kick">New on YouTube</span>
@@ -203,7 +210,7 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
     <p>Five-minute animated explainers on the science and history behind film.</p>
     <div class="ctas">
       <a class="btn p" href="{CH}?sub_confirmation=1" rel="noopener"><svg viewBox="0 0 24 24"><path d="{D['icons']['youtube']}"/></svg>Subscribe on YouTube</a>
-      <a class="btn g" href="https://youtu.be/{latest['youtube']}" rel="noopener"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>Watch {esc(latest['film'])}</a>
+      <a class="btn g" href="{TURL}" rel="noopener"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>Watch with sound</a>
     </div>
   </div>
 </div>
@@ -255,6 +262,25 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
   }}
   addEventListener('scroll', function(){{ if (!ticking) {{ ticking = true; requestAnimationFrame(onScroll); }} }}, {{passive:true}});
   onScroll();
+
+  // trailer: silent loop, loads after the page; not on Save-Data or reduced motion
+  var tv = document.getElementById('tv'), tvc = document.getElementById('tvc');
+  var saveData = navigator.connection && navigator.connection.saveData;
+  var icoP = '<svg viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>', icoR = '<svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg>';
+  function setBtn(){{ var p = tv.paused; tvc.innerHTML = p ? icoR : icoP; tvc.setAttribute('aria-label', p ? 'Play trailer' : 'Pause trailer'); }}
+  function startTv(){{
+    tv.src = matchMedia('(max-width:699px)').matches ? tv.dataset.tall : tv.dataset.wide;
+    tv.addEventListener('playing', function(){{ tv.classList.add('on'); setBtn(); }});
+    tv.addEventListener('pause', setBtn);
+    tvc.classList.add('on');
+    var pr = tv.play(); if (pr && pr.catch) pr.catch(function(){{ setBtn(); }});
+  }}
+  if (tv && !saveData) {{
+    tvc.addEventListener('click', function(){{ if (!tv.src) {{ startTv(); return; }} if (tv.paused) tv.play(); else tv.pause(); }});
+    if (reduce) {{ tvc.classList.add('on'); tvc.innerHTML = icoR; tvc.setAttribute('aria-label', 'Play trailer'); }}
+    else if (document.readyState === 'complete') startTv(); else addEventListener('load', startTv);
+    document.addEventListener('visibilitychange', function(){{ if (!tv.src || reduce) return; if (document.hidden) tv.pause(); else tv.play().catch(function(){{}}); }});
+  }}
 
   // reveal on scroll
   var els = document.querySelectorAll('.reveal');

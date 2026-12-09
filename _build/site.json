@@ -119,5 +119,12 @@
    "url": "https://www.threads.com/@behindnetworktv",
    "glow": "255,255,255"
   }
- ]
+ ],
+ "trailer": {
+  "youtube": "",
+  "wide": "/assets/video/trailer-720.mp4",
+  "tall": "/assets/video/trailer-v540.mp4",
+  "poster_wide": "/assets/img/trailer-poster-720.webp",
+  "poster_tall": "/assets/img/trailer-poster-v540.webp"
+ }
 }
