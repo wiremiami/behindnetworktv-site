@@ -126,5 +126,8 @@
   "tall": "/assets/video/trailer-v540.mp4",
   "poster_wide": "/assets/img/trailer-poster-720.webp",
   "poster_tall": "/assets/img/trailer-poster-v540.webp"
+ },
+ "signup": {
+  "endpoint": "https://xlbdalsxqzhkrupqoclm.supabase.co/functions/v1/behind?op=subscribe"
  }
 }
