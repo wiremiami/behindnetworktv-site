@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finishing sign-in</title>
+<style>body{font-family:system-ui,sans-serif;background:#0b1020;color:#e8ecf5;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}p{max-width:30em;text-align:center;line-height:1.5}</style>
+</head>
+<body>
+<p id="m">Finishing sign-in. Sending you back to WIRE Media on this computer...</p>
+<script>
+// Meta only accepts https redirect addresses for a live app, so this page
+// hands the sign-in answer (code, state or error) to WIRE Media on this computer.
+(function () {
+  var target = "http://localhost:8777/meta" + window.location.search;
+  window.location.replace(target);
+  setTimeout(function () {
+    document.getElementById("m").innerHTML =
+      'If nothing happened, make sure WIRE Media is open on this computer, then <a style="color:#9cc4ff" href="' +
+      target.replace(/"/g, "%22") + '">click here</a>.';
+  }, 4000);
+})();
+</script>
+</body>
+</html>
