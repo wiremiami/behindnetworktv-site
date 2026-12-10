@@ -6,21 +6,19 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Finishing sign-in</title>
-<style>body{font-family:system-ui,sans-serif;background:#0b1020;color:#e8ecf5;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}p{max-width:30em;text-align:center;line-height:1.5}</style>
+<style>body{font-family:system-ui,sans-serif;background:#0b1020;color:#e8ecf5;display:flex;flex-direction:column;min-height:100vh;align-items:center;justify-content:center;margin:0}p{max-width:30em;text-align:center;line-height:1.5}</style>
 </head>
 <body>
-<p id="m">Finishing sign-in. Sending you back to WIRE Media on this computer...</p>
+<p id="m">Sign-in finished. Press the button to hand it to WIRE Media on this computer.</p>
+<p><a id="go" style="display:inline-block;padding:.8em 1.6em;background:#2f6fed;color:#fff;border-radius:8px;text-decoration:none;font-weight:600" href="#">Continue to WIRE Media</a></p>
 <script>
 // Meta only accepts https redirect addresses for a live app, so this page
 // hands the sign-in answer (code, state or error) to WIRE Media on this computer.
+// Some managed Chrome setups block a page from sending itself to localhost
+// automatically, so the hand-off is a link the person (or their assistant) presses.
 (function () {
   var target = "http://localhost:8777/meta" + window.location.search;
-  window.location.replace(target);
-  setTimeout(function () {
-    document.getElementById("m").innerHTML =
-      'If nothing happened, make sure WIRE Media is open on this computer, then <a style="color:#9cc4ff" href="' +
-      target.replace(/"/g, "%22") + '">click here</a>.';
-  }, 4000);
+  document.getElementById("go").setAttribute("href", target);
 })();
 </script>
 </body>
