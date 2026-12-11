@@ -1,0 +1,35 @@
+name: Release episodes
+# Adds each new episode to the site once it is public on YouTube (see _build/release.py).
+on:
+  schedule:
+    - cron: '12 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: release-episodes
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet pillow
+      - id: rel
+        run: python3 _build/release.py
+      - if: steps.rel.outputs.changed == 'true'
+        run: |
+          git config user.name "behind-release-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A index.html sitemap.xml _build/site.json assets/img
+          git commit -m "Release: ${{ steps.rel.outputs.added }}"
+          git push
+      - if: steps.rel.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
