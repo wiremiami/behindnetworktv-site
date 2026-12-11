@@ -1,6 +1,8 @@
 """Builds index.html for behindnetworktv.com (v2, dark cinema) from site.json.
 Usage: python3 build_dark.py site.json out/index.html
-Add an episode = add one entry to site.json "episodes" (slug, series, film, hook, youtube, seconds, glow)
+Add an episode = add one entry to site.json "episodes" (slug, series, film, hook, youtube, seconds, glow).
+New episodes are added automatically by _build/release.py (GitHub Action "Release episodes") from _build/schedule.json
+once each one is public on YouTube; seconds is optional (runtime is hidden when missing).
 and its poster images in assets/img/<slug>-640.webp, -1280.webp, -1280.jpg.
 """
 import json, sys, html
@@ -15,15 +17,15 @@ TURL = ('https://youtu.be/' + T['youtube']) if T.get('youtube') else CH
 
 
 def mmss(s):
-    return f"{s // 60}:{s % 60:02d}"
+    return f"{s // 60}:{s % 60:02d}" if s else ''
 
 
 def tile(e):
     s = S[e['series']]
-    return f'''<a class="tile reveal" href="https://youtu.be/{e['youtube']}" rel="noopener" style="--glow:{e['glow']}" aria-label="Watch {esc(e['film'])} on YouTube, {mmss(e['seconds'])}">
+    return f'''<a class="tile reveal" href="https://youtu.be/{e['youtube']}" rel="noopener" style="--glow:{e['glow']}" aria-label="Watch {esc(e['film'])} on YouTube{(', ' + mmss(e.get('seconds'))) if e.get('seconds') else ''}">
   <div class="art"><picture><source srcset="/assets/img/{e['slug']}-640.webp 640w, /assets/img/{e['slug']}-1280.webp 1280w" sizes="(min-width:760px) 420px, 82vw" type="image/webp"><img src="/assets/img/{e['slug']}-1280.jpg" width="1280" height="720" alt="{esc(e['film'])}: {esc(e['hook'])}" loading="lazy"></picture>
   <span class="playb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
-  <div class="cap"><span class="pill {e['series']}">{s['short']}</span><span class="rt">{mmss(e['seconds'])}</span><span class="go">Watch</span></div>
+  <div class="cap"><span class="pill {e['series']}">{s['short']}</span><span class="rt">{mmss(e.get('seconds'))}</span><span class="go">Watch</span></div>
 </a>'''
 
 
