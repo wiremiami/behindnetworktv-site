@@ -2,7 +2,8 @@ name: Release episodes
 # Adds each new episode to the site once it is public on YouTube (see _build/release.py).
 on:
   schedule:
-    - cron: '12 * * * *'
+    # Hourly. Changed from minute 12 to 17 on Dec 11 to re-register the schedule (0 scheduled runs in 9 h).
+    - cron: '17 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
