@@ -269,7 +269,7 @@ def main():
         probe = [e for e in sched if e.get('youtube')][:2] + [{'film': 'channel trailer', 'youtube': site.get('trailer', {}).get('youtube', '')}]
         for e in probe:
             if e['youtube']:
-                print(f"probe: {e['film']} {e['youtube']} public={is_public(e['youtube'])}")
+                print(f"probe: {e['film']} {e['youtube']} public={is_public(e['youtube'])} thumbnail={images('probe', e['youtube'])}")
     elif changed and not added:
         json.dump(sched, open(os.path.join(B, 'schedule.json'), 'w'), indent=1, ensure_ascii=False)
         print('schedule updated, nothing new on the site')
