@@ -50,6 +50,15 @@
  ],
  "episodes": [
   {
+   "slug": "scarlet-witch-origins",
+   "series": "origins",
+   "film": "Scarlet Witch",
+   "hook": "Who is Wanda's real father?",
+   "glow": "200,45,60",
+   "public": "2026-12-14T17:00:00Z",
+   "youtube": "0OyZQfT7iqM"
+  },
+  {
    "slug": "titanic",
    "series": "history",
    "film": "Titanic",
