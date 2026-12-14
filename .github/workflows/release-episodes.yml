@@ -10,6 +10,10 @@ on:
         description: 'Only print what is public and what would be added (changes nothing)'
         type: boolean
         default: false
+      ids:
+        description: 'YouTube ids from WIRE Media, JSON list of {title, youtube, public, series}; saved into _build/schedule.json'
+        type: string
+        default: ''
 permissions:
   contents: write
   pages: write
@@ -26,12 +30,14 @@ jobs:
           python-version: '3.12'
       - run: pip install --quiet pillow
       - id: rel
+        env:
+          RELEASE_IDS: ${{ inputs.ids }}
         run: python3 _build/release.py ${{ inputs.check && '--check' || '' }}
       - if: steps.rel.outputs.changed == 'true'
         run: |
           git config user.name "behind-release-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A index.html sitemap.xml _build/site.json assets/img
+          git add -A index.html sitemap.xml _build/site.json _build/schedule.json assets/img
           git commit -m "Release: ${{ steps.rel.outputs.added }}"
           git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
           git push

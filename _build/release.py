@@ -16,7 +16,7 @@ Shorts never go on the site. Each added episode's YouTube thumbnail is copied in
 nothing from YouTube), it goes first on its series shelf, then index.html and sitemap.xml are rebuilt.
 Prints what changed; writes changed=true|false to $GITHUB_OUTPUT when set.
 """
-import datetime, io, json, os, re, subprocess, sys, urllib.request, xml.etree.ElementTree as ET
+import datetime, io, json, os, re, subprocess, sys, urllib.error, urllib.request, xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 B = os.path.join(ROOT, '_build')
@@ -81,6 +81,50 @@ def is_short(v):
     return '/shorts/' in v.get('link', '') or '#short' in v['title'].casefold()
 
 
+def is_public(vid):
+    """YouTube oEmbed answers 200 for a public (or unlisted) video and 401/403/404 for a private one.
+    True, False, or None when YouTube could not be asked."""
+    url = 'https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D' + vid
+    try:
+        get(url, timeout=20)
+        return True
+    except urllib.error.HTTPError as x:
+        return False if x.code in (400, 401, 403, 404) else None
+    except Exception:
+        return None
+
+
+def merge_ids(sched, items, series):
+    """Fold YouTube ids from WIRE Media into schedule.json. Each item: title (the YouTube title), youtube (id),
+    public (UTC publish time), series (the WIRE Media playlist key). Returns the films whose entry changed."""
+    out = []
+    for it in items:
+        sid, vid, title = it.get('series'), it.get('youtube'), (it.get('title') or '').strip()
+        if sid not in series or not vid or not title:
+            continue
+        v = {'id': vid, 'title': title}
+        cand = [e for e in sched if e['series'] == sid and (e.get('youtube') in ('', None, vid)) and score(e | {'youtube': ''}, v)]
+        ep = max(cand, key=lambda e: (score(e | {'youtube': ''}, v), -abs((when(e['public']) - when(it.get('public') or e['public'])).total_seconds())), default=None)
+        if ep is None:
+            film, _, rest = title.partition(':')
+            film = film.split('|')[0].strip() or title
+            slug = slugify(film) + ('' if sid in ('science', 'history') else '-' + sid)
+            while any(e['slug'] == slug for e in sched):
+                slug += '-2'
+            ep = {'slug': slug, 'series': sid, 'film': film, 'hook': (rest.split('|')[0].strip() or film)[:90],
+                  'title': title, 'public': it.get('public') or '', 'youtube': '', 'glow': series[sid].get('glow', '62,107,255')}
+            if not ep['public']:
+                continue
+            sched.append(ep)
+        new = {'youtube': vid, 'title': title} | ({'public': it['public']} if it.get('public') else {})
+        new['public'] = new.get('public', ep['public']).replace('+00:00', 'Z')
+        if any(ep.get(k) != val for k, val in new.items()):
+            ep.update(new)
+            out.append(ep['film'])
+    sched.sort(key=lambda e: e['public'])
+    return out
+
+
 def score(ep, v):
     """How well public video v fits scheduled episode ep: 0 = no match, higher = better."""
     if ep.get('youtube'):
@@ -131,6 +175,13 @@ def main():
     have_vid = {e['youtube'] for e in site['episodes'] if e.get('youtube')}
     have_film = {(e['series'], norm(e['film'])) for e in site['episodes']}
 
+    ids = os.environ.get('RELEASE_IDS', '').strip()
+    if '--ids' in sys.argv:
+        ids = open(sys.argv[sys.argv.index('--ids') + 1]).read()
+    synced = merge_ids(sched, json.loads(ids), series) if ids else []
+    if synced:
+        print('youtube ids from WIRE Media for:', ', '.join(synced))
+
     for e in sched:
         if e['series'] not in series:
             print(f"schedule: series '{e['series']}' of {e['film']} is not in site.json series; skipped")
@@ -163,6 +214,15 @@ def main():
     due = [e for e in sched if e['series'] in series and e['slug'] not in have_slug
            and (e['series'], norm(e['film'])) not in have_film and when(e['public']) <= now]
     for ep in sorted(due, key=lambda e: e['public']):
+        if ep.get('youtube') and ep['youtube'] not in have_vid:
+            pub = is_public(ep['youtube'])
+            if pub is False:
+                print('still private on YouTube:', ep['film'], ep['youtube'])
+                continue
+            # public, or YouTube could not be asked: its publish time has passed, so it is out
+            add({k: ep[k] for k in ('slug', 'series', 'film', 'hook', 'glow')} | {'public': ep['public']},
+                {'id': ep['youtube'], 'title': ep.get('title', ''), 'published': ep['public']})
+            continue
         best, best_s = None, 0
         for v in fresh:
             if v['id'] in used:
@@ -203,10 +263,19 @@ def main():
         add({'slug': slug, 'series': sid, 'film': film, 'hook': hook,
              'glow': series[sid].get('glow', '62,107,255'), 'public': v['published']}, v)
 
-    changed = bool(added) and not CHECK
+    changed = bool(added or synced) and not CHECK
     if CHECK:
         print('would add:', '; '.join(added) or 'nothing')
+        probe = [e for e in sched if e.get('youtube')][:2] + [{'film': 'channel trailer', 'youtube': site.get('trailer', {}).get('youtube', '')}]
+        for e in probe:
+            if e['youtube']:
+                print(f"probe: {e['film']} {e['youtube']} public={is_public(e['youtube'])}")
+    elif changed and not added:
+        json.dump(sched, open(os.path.join(B, 'schedule.json'), 'w'), indent=1, ensure_ascii=False)
+        print('schedule updated, nothing new on the site')
     elif changed:
+        if synced:
+            json.dump(sched, open(os.path.join(B, 'schedule.json'), 'w'), indent=1, ensure_ascii=False)
         json.dump(site, open(os.path.join(B, 'site.json'), 'w'), indent=1, ensure_ascii=False)
         subprocess.run([sys.executable, os.path.join(B, 'build_dark.py'), os.path.join(B, 'site.json'), os.path.join(ROOT, 'index.html')], check=True)
         sm = os.path.join(ROOT, 'sitemap.xml')
@@ -218,7 +287,7 @@ def main():
         print('nothing new')
     if os.environ.get('GITHUB_OUTPUT'):
         with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
-            f.write(f"changed={'true' if changed else 'false'}\nadded={'; '.join(added)}\n")
+            f.write(f"changed={'true' if changed else 'false'}\nadded={'; '.join(added) or 'youtube ids for ' + ', '.join(synced)}\n")
 
 
 if __name__ == '__main__':
