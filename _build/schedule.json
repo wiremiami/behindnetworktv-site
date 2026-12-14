@@ -60,6 +60,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "inception",
+  "series": "science",
+  "film": "Inception",
+  "hook": "Years inside a dream?",
+  "title": "Inception: Could a Dream Really Last Ten Years? The Real Science",
+  "public": "2026-12-17T02:00:00Z",
+  "youtube": "g8BjPDzVMXU",
+  "glow": "40,90,220"
+ },
+ {
   "slug": "fantastic-four-origins",
   "series": "origins",
   "film": "Fantastic Four",
@@ -77,6 +87,16 @@
   "title": "Braveheart: What Really Happened to William Wallace | The History Behind",
   "public": "2026-12-17T20:00:00Z",
   "youtube": "TAMWB9uKETg",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "goodfellas",
+  "series": "history",
+  "film": "Goodfellas",
+  "hook": "Did Jimmy kill his crew?",
+  "title": "Goodfellas: The Real Story vs the Movie | The History Behind",
+  "public": "2026-12-18T02:00:00Z",
+  "youtube": "ptSBCzvqHrQ",
   "glow": "200,130,50"
  },
  {
@@ -170,16 +190,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "inception",
-  "series": "science",
-  "film": "Inception",
-  "hook": "Years inside a dream?",
-  "title": "Inception: Could a Dream Really Last Ten Years? The Real Science",
-  "public": "2026-12-22T20:00:00Z",
-  "youtube": "g8BjPDzVMXU",
-  "glow": "40,90,220"
- },
- {
   "slug": "spider-man-origins",
   "series": "origins",
   "film": "Spider-Man",
@@ -188,16 +198,6 @@
   "public": "2026-12-23T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
- },
- {
-  "slug": "goodfellas",
-  "series": "history",
-  "film": "Goodfellas",
-  "hook": "Did Jimmy kill his crew?",
-  "title": "Goodfellas: The Real Story vs the Movie | The History Behind",
-  "public": "2026-12-23T20:00:00Z",
-  "youtube": "ptSBCzvqHrQ",
-  "glow": "200,130,50"
  },
  {
   "slug": "cyclops-origins",

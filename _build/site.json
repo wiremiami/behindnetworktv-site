@@ -50,6 +50,15 @@
  ],
  "episodes": [
   {
+   "slug": "oppenheimer",
+   "series": "science",
+   "film": "Oppenheimer",
+   "hook": "Could it ignite the sky?",
+   "glow": "40,90,220",
+   "public": "2026-12-14T20:00:00Z",
+   "youtube": "s8QGKDVOfy0"
+  },
+  {
    "slug": "scarlet-witch-origins",
    "series": "origins",
    "film": "Scarlet Witch",
