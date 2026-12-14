@@ -1,5 +1,15 @@
 [
  {
+  "slug": "scarlet-witch-origins",
+  "series": "origins",
+  "film": "Scarlet Witch",
+  "hook": "Who is Wanda's real father?",
+  "title": "Scarlet Witch: Marvel Rewrote Her Origin 7 Times. Every Version Explained",
+  "public": "2026-12-14T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "oppenheimer",
   "series": "science",
   "film": "Oppenheimer",
@@ -8,6 +18,16 @@
   "public": "2026-12-14T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "doctor-doom-origins",
+  "series": "origins",
+  "film": "Doctor Doom",
+  "hook": "Nine versions of Victor von Doom",
+  "title": "Doctor Doom: Marvel Rewrote His Origin 9 Times. Every Version Explained",
+  "public": "2026-12-15T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "saving-private-ryan",
@@ -20,6 +40,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "thor-origins",
+  "series": "origins",
+  "film": "Thor",
+  "hook": "Is Hela really Thor's sister?",
+  "title": "Thor: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "public": "2026-12-16T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "the-martian",
   "series": "science",
   "film": "The Martian",
@@ -28,6 +58,16 @@
   "public": "2026-12-16T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "fantastic-four-origins",
+  "series": "origins",
+  "film": "Fantastic Four",
+  "hook": "Who really caused the cosmic rays?",
+  "title": "Fantastic Four: Who Really Caused the Cosmic Rays? Every Origin Rewrite",
+  "public": "2026-12-17T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "braveheart",
@@ -40,6 +80,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "magneto-origins",
+  "series": "origins",
+  "film": "Magneto",
+  "hook": "Eleven versions of Magneto",
+  "title": "Magneto: Marvel Rewrote His Origin 11 Times. Every Version Explained",
+  "public": "2026-12-18T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "jurassic-park",
   "series": "science",
   "film": "Jurassic Park",
@@ -48,6 +98,16 @@
   "public": "2026-12-18T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "captain-america-origins",
+  "series": "origins",
+  "film": "Captain America",
+  "hook": "9 rewrites. 1 shield.",
+  "title": "Captain America: Marvel Rewrote Him 9 Times. Every Version Explained",
+  "public": "2026-12-19T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "schindlers-list",
@@ -60,6 +120,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "professor-x-origins",
+  "series": "origins",
+  "film": "Professor X",
+  "hook": "Every comic book origin of Professor X",
+  "title": "",
+  "public": "2026-12-20T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "the-matrix",
   "series": "science",
   "film": "The Matrix",
@@ -68,6 +138,16 @@
   "public": "2026-12-20T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "sentry-origins",
+  "series": "origins",
+  "film": "Sentry",
+  "hook": "Every comic book origin of Sentry",
+  "title": "",
+  "public": "2026-12-21T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "chernobyl",
@@ -80,6 +160,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "wolverine-origins",
+  "series": "origins",
+  "film": "Wolverine",
+  "hook": "Every comic book origin of Wolverine",
+  "title": "",
+  "public": "2026-12-22T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "inception",
   "series": "science",
   "film": "Inception",
@@ -88,6 +178,16 @@
   "public": "2026-12-22T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "spider-man-origins",
+  "series": "origins",
+  "film": "Spider-Man",
+  "hook": "Every comic book origin of Spider-Man",
+  "title": "",
+  "public": "2026-12-23T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "goodfellas",
@@ -100,6 +200,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "cyclops-origins",
+  "series": "origins",
+  "film": "Cyclops",
+  "hook": "Every comic book origin of Cyclops",
+  "title": "",
+  "public": "2026-12-24T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "back-to-the-future-ep49",
   "series": "science",
   "film": "Back to the Future",
@@ -108,6 +218,16 @@
   "public": "2026-12-24T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "winter-soldier-origins",
+  "series": "origins",
+  "film": "Winter Soldier",
+  "hook": "Every comic book origin of Winter Soldier",
+  "title": "",
+  "public": "2026-12-25T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "forrest-gump",
@@ -120,6 +240,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "falcon-origins",
+  "series": "origins",
+  "film": "Falcon",
+  "hook": "Every comic book origin of Falcon",
+  "title": "",
+  "public": "2026-12-26T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "star-wars-ep28",
   "series": "science",
   "film": "Star Wars",
@@ -128,6 +258,16 @@
   "public": "2026-12-26T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "ant-man-origins",
+  "series": "origins",
+  "film": "Ant-Man",
+  "hook": "Every comic book origin of Ant-Man",
+  "title": "",
+  "public": "2026-12-27T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "jaws",
@@ -140,6 +280,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "the-thing-origins",
+  "series": "origins",
+  "film": "The Thing",
+  "hook": "Every comic book origin of The Thing",
+  "title": "",
+  "public": "2026-12-28T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "alien-ep27",
   "series": "science",
   "film": "Alien",
@@ -148,6 +298,16 @@
   "public": "2026-12-28T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "invisible-woman-origins",
+  "series": "origins",
+  "film": "Invisible Woman",
+  "hook": "Every comic book origin of Invisible Woman",
+  "title": "",
+  "public": "2026-12-29T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "dunkirk",
@@ -160,6 +320,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "human-torch-origins",
+  "series": "origins",
+  "film": "Human Torch",
+  "hook": "Every comic book origin of Human Torch",
+  "title": "",
+  "public": "2026-12-30T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "blade-runner-ep21",
   "series": "science",
   "film": "Blade Runner",
@@ -168,6 +338,16 @@
   "public": "2026-12-30T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "beast-origins",
+  "series": "origins",
+  "film": "Beast",
+  "hook": "Every comic book origin of Beast",
+  "title": "",
+  "public": "2026-12-31T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "hacksaw-ridge",
@@ -180,6 +360,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "nightcrawler-origins",
+  "series": "origins",
+  "film": "Nightcrawler",
+  "hook": "Every comic book origin of Nightcrawler",
+  "title": "",
+  "public": "2027-01-01T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "arrival-ep33",
   "series": "science",
   "film": "Arrival",
@@ -188,6 +378,16 @@
   "public": "2027-01-01T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "doctor-strange-origins",
+  "series": "origins",
+  "film": "Doctor Strange",
+  "hook": "Every comic book origin of Doctor Strange",
+  "title": "",
+  "public": "2027-01-02T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "pearl-harbor",
@@ -200,6 +400,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "star-lord-origins",
+  "series": "origins",
+  "film": "Star-Lord",
+  "hook": "Every comic book origin of Star-Lord",
+  "title": "",
+  "public": "2027-01-03T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "gravity-ep42",
   "series": "science",
   "film": "Gravity",
@@ -208,6 +418,16 @@
   "public": "2027-01-03T20:00:00Z",
   "youtube": "",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "hawkeye-origins",
+  "series": "origins",
+  "film": "Hawkeye",
+  "hook": "Every comic book origin of Hawkeye",
+  "title": "",
+  "public": "2027-01-04T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-wolf-of-wall-street",

@@ -89,7 +89,7 @@ h1,h2,h3{font-family:var(--disp);font-weight:700;letter-spacing:-.03em;margin:0}
 .playb{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;transform:scale(.85);transition:opacity .3s,transform .3s}
 .playb svg{width:24px;height:24px;fill:#fff;margin-left:3px}
 .cap{display:flex;align-items:center;gap:10px;padding:12px 2px 0;font-size:13px;color:var(--sub)}
-.pill{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.pill{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(var(--pc,62,107,255),.18);color:#f0f2f8;border:1px solid rgba(var(--pc,62,107,255),.45)}
 .pill.science{background:rgba(62,107,255,.18);color:#a9bdff;border:1px solid rgba(62,107,255,.4)}
 .pill.history{background:rgba(255,255,255,.08);color:#e3e6ee;border:1px solid rgba(255,255,255,.2)}
 .go{margin-left:auto;color:var(--ink);font-weight:600}.go:after{content:" \203A"}
@@ -97,10 +97,11 @@ h1,h2,h3{font-family:var(--disp);font-weight:700;letter-spacing:-.03em;margin:0}
 
 /* series banners */
 .series{padding:80px 0 10px}
-.sgrid{display:grid;gap:18px}@media(min-width:820px){.sgrid{grid-template-columns:1fr 1fr}}
+.sgrid{display:grid;gap:18px}@media(min-width:820px){.sgrid{grid-template-columns:1fr 1fr}}@media(min-width:1040px){.sgrid.three{grid-template-columns:1fr 1fr 1fr}.sgrid.three .banner{padding:30px 24px}.sgrid.three .count{left:24px}}
 .banner{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:34px 30px;border-radius:22px;overflow:hidden;border:1px solid var(--line);isolation:isolate}
 .banner:before{content:"";position:absolute;inset:-10%;z-index:-1;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .banner.sci:before{background:radial-gradient(60% 70% at 78% 18%,rgba(62,107,255,.65),rgba(62,107,255,0) 70%),radial-gradient(40% 50% at 12% 90%,rgba(140,90,255,.35),rgba(140,90,255,0) 70%),linear-gradient(160deg,#0f1838,#070a16)}
+.banner.gen:before{background:radial-gradient(60% 70% at 80% 15%,rgba(var(--sg),.55),rgba(var(--sg),0) 70%),radial-gradient(45% 55% at 10% 95%,rgba(62,107,255,.22),rgba(62,107,255,0) 70%),linear-gradient(160deg,#16131c,#07080d)}
 .banner.his:before{background:radial-gradient(55% 75% at 50% -5%,rgba(255,255,255,.28),rgba(255,255,255,0) 70%),radial-gradient(50% 60% at 90% 100%,rgba(62,107,255,.22),rgba(62,107,255,0) 70%),linear-gradient(160deg,#1a1d26,#08090d)}
 .count{position:absolute;top:24px;left:30px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#d7ddf0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 11px;border-radius:999px}
 .banner h3{font-size:clamp(28px,3.4vw,40px);line-height:1.04;margin:0 0 8px;max-width:14ch}
@@ -198,15 +199,15 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}footer a{
   <div class="fade"><div class="track"><a class="tile reveal" href="https://youtu.be/9A-tP-lc5-0" rel="noopener" style="--glow:170,80,200" aria-label="Watch Interstellar on YouTube, 4:00">
   <div class="art"><picture><source srcset="/assets/img/interstellar-640.webp 640w, /assets/img/interstellar-1280.webp 1280w" sizes="(min-width:760px) 420px, 82vw" type="image/webp"><img src="/assets/img/interstellar-1280.jpg" width="1280" height="720" alt="Interstellar: Could one hour cost seven years?" loading="lazy"></picture>
   <span class="playb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
-  <div class="cap"><span class="pill science">Science</span><span class="rt">4:00</span><span class="go">Watch</span></div>
+  <div class="cap"><span class="pill science" style="--pc:62,107,255">Science</span><span class="rt">4:00</span><span class="go">Watch</span></div>
 </a><a class="tile reveal" href="https://youtu.be/Zqnihybfc1I" rel="noopener" style="--glow:210,180,130" aria-label="Watch Dune on YouTube, 4:31">
   <div class="art"><picture><source srcset="/assets/img/dune-640.webp 640w, /assets/img/dune-1280.webp 1280w" sizes="(min-width:760px) 420px, 82vw" type="image/webp"><img src="/assets/img/dune-1280.jpg" width="1280" height="720" alt="Dune: Could a stillsuit really work?" loading="lazy"></picture>
   <span class="playb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
-  <div class="cap"><span class="pill science">Science</span><span class="rt">4:31</span><span class="go">Watch</span></div>
+  <div class="cap"><span class="pill science" style="--pc:62,107,255">Science</span><span class="rt">4:31</span><span class="go">Watch</span></div>
 </a><a class="tile reveal" href="https://youtu.be/UDpBFniqbkU" rel="noopener" style="--glow:220,60,40" aria-label="Watch Avengers: Doomsday on YouTube, 4:46">
   <div class="art"><picture><source srcset="/assets/img/avengers-doomsday-640.webp 640w, /assets/img/avengers-doomsday-1280.webp 1280w" sizes="(min-width:760px) 420px, 82vw" type="image/webp"><img src="/assets/img/avengers-doomsday-1280.jpg" width="1280" height="720" alt="Avengers: Doomsday: Could universes really collide?" loading="lazy"></picture>
   <span class="playb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
-  <div class="cap"><span class="pill science">Science</span><span class="rt">4:46</span><span class="go">Watch</span></div>
+  <div class="cap"><span class="pill science" style="--pc:62,107,255">Science</span><span class="rt">4:46</span><span class="go">Watch</span></div>
 </a></div></div>
 </section>
 <section class="row" id="history" aria-labelledby="history-h">
@@ -215,19 +216,19 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}footer a{
   <div class="fade"><div class="track"><a class="tile reveal" href="https://youtu.be/Vv8wf-Deen8" rel="noopener" style="--glow:40,90,220" aria-label="Watch Titanic on YouTube, 4:24">
   <div class="art"><picture><source srcset="/assets/img/titanic-640.webp 640w, /assets/img/titanic-1280.webp 1280w" sizes="(min-width:760px) 420px, 82vw" type="image/webp"><img src="/assets/img/titanic-1280.jpg" width="1280" height="720" alt="Titanic: Did it really split in two?" loading="lazy"></picture>
   <span class="playb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
-  <div class="cap"><span class="pill history">History</span><span class="rt">4:24</span><span class="go">Watch</span></div>
+  <div class="cap"><span class="pill history" style="--pc:62,107,255">History</span><span class="rt">4:24</span><span class="go">Watch</span></div>
 </a><a class="tile reveal" href="https://youtu.be/nn-YX86dUV8" rel="noopener" style="--glow:200,130,50" aria-label="Watch Gladiator on YouTube, 4:37">
   <div class="art"><picture><source srcset="/assets/img/gladiator-640.webp 640w, /assets/img/gladiator-1280.webp 1280w" sizes="(min-width:760px) 420px, 82vw" type="image/webp"><img src="/assets/img/gladiator-1280.jpg" width="1280" height="720" alt="Gladiator: Did an emperor really fight in the arena?" loading="lazy"></picture>
   <span class="playb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
-  <div class="cap"><span class="pill history">History</span><span class="rt">4:37</span><span class="go">Watch</span></div>
+  <div class="cap"><span class="pill history" style="--pc:62,107,255">History</span><span class="rt">4:37</span><span class="go">Watch</span></div>
 </a></div></div>
 </section>
 
 <section class="series" id="about" aria-labelledby="series-h"><div class="wrap">
   <h2 id="series-h" class="sr-only" style="position:absolute;left:-9999px">The series</h2>
-  <div class="sgrid"><a class="banner sci reveal" href="https://www.youtube.com/playlist?list=PLLignBnGHWho" rel="noopener">
+  <div class="sgrid"><a class="banner sci reveal" href="https://www.youtube.com/playlist?list=PLLignBnGHWho" rel="noopener" style="--sg:62,107,255">
   <span class="count">3 episodes</span>
-  <h3>The Science Behind the Sci-fi</h3><p>The real science in sci-fi films, TV and anime.</p><span class="cta">Watch the series <i>&#8594;</i></span></a><a class="banner his reveal" href="https://www.youtube.com/playlist?list=PLPBvxDzySG1M" rel="noopener">
+  <h3>The Science Behind the Sci-fi</h3><p>The real science in sci-fi films, TV and anime.</p><span class="cta">Watch the series <i>&#8594;</i></span></a><a class="banner his reveal" href="https://www.youtube.com/playlist?list=PLPBvxDzySG1M" rel="noopener" style="--sg:62,107,255">
   <span class="count">2 episodes</span>
   <h3>The History Behind the Films</h3><p>What really happened, and what the movie changed.</p><span class="cta">Watch the series <i>&#8594;</i></span></a></div>
 </div></section>
