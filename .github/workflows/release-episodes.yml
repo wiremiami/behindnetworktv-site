@@ -1,9 +1,19 @@
 name: Release episodes
-# Adds each new episode to the site once it is public on YouTube (see _build/release.py).
+# Adds each new episode, of every series, to the site once it is public on YouTube (see _build/release.py).
+# GitHub runs scheduled jobs only now and then under load (hourly gave about 3 runs a day), so it asks every 15 min.
 on:
   schedule:
-    - cron: '12 * * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+    inputs:
+      check:
+        description: 'Only print what is public and what would be added (changes nothing)'
+        type: boolean
+        default: false
+      ids:
+        description: 'YouTube ids from WIRE Media, JSON list of {title, youtube, public, series}; saved into _build/schedule.json'
+        type: string
+        default: ''
 permissions:
   contents: write
   pages: write
@@ -20,13 +30,16 @@ jobs:
           python-version: '3.12'
       - run: pip install --quiet pillow
       - id: rel
-        run: python3 _build/release.py
+        env:
+          RELEASE_IDS: ${{ inputs.ids }}
+        run: python3 _build/release.py ${{ inputs.check && '--check' || '' }}
       - if: steps.rel.outputs.changed == 'true'
         run: |
           git config user.name "behind-release-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A index.html sitemap.xml _build/site.json assets/img
+          git add -A index.html sitemap.xml _build/site.json _build/schedule.json assets/img
           git commit -m "Release: ${{ steps.rel.outputs.added }}"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
           git push
       - if: steps.rel.outputs.changed == 'true'
         continue-on-error: true

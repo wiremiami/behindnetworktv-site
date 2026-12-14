@@ -1,6 +1,8 @@
 """Builds index.html for behindnetworktv.com (v2, dark cinema) from site.json.
 Usage: python3 build_dark.py site.json out/index.html
 Add an episode = add one entry to site.json "episodes" (slug, series, film, hook, youtube, seconds, glow).
+Add a series = add one entry to site.json "series" (id = its WIRE Media playlist key, name, short, line, playlist, glow).
+A series gets its shelf, nav link and banner only once it has an episode on the site, so a series can be listed early.
 New episodes are added automatically by _build/release.py (GitHub Action "Release episodes") from _build/schedule.json
 once each one is public on YouTube; seconds is optional (runtime is hidden when missing).
 and its poster images in assets/img/<slug>-640.webp, -1280.webp, -1280.jpg.
@@ -9,7 +11,10 @@ import json, sys, html
 
 D = json.load(open(sys.argv[1])); OUT = sys.argv[2]
 S = {s['id']: s for s in D['series']}
-E = D['episodes']
+E = [e for e in D['episodes'] if e['series'] in S]
+# series shown on the page: in site.json order, only those with at least one episode
+LIVE = [s['id'] for s in D['series'] if any(e['series'] == s['id'] for e in E)]
+BANNER_CLS = {'science': 'sci', 'history': 'his'}
 esc = html.escape
 CH = D['channel']
 T = D['trailer']
@@ -25,7 +30,7 @@ def tile(e):
     return f'''<a class="tile reveal" href="https://youtu.be/{e['youtube']}" rel="noopener" style="--glow:{e['glow']}" aria-label="Watch {esc(e['film'])} on YouTube{(', ' + mmss(e.get('seconds'))) if e.get('seconds') else ''}">
   <div class="art"><picture><source srcset="/assets/img/{e['slug']}-640.webp 640w, /assets/img/{e['slug']}-1280.webp 1280w" sizes="(min-width:760px) 420px, 82vw" type="image/webp"><img src="/assets/img/{e['slug']}-1280.jpg" width="1280" height="720" alt="{esc(e['film'])}: {esc(e['hook'])}" loading="lazy"></picture>
   <span class="playb" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span></div>
-  <div class="cap"><span class="pill {e['series']}">{s['short']}</span><span class="rt">{mmss(e.get('seconds'))}</span><span class="go">Watch</span></div>
+  <div class="cap"><span class="pill {e['series']}" style="--pc:{s.get('glow', '62,107,255')}">{s['short']}</span><span class="rt">{mmss(e.get('seconds'))}</span><span class="go">Watch</span></div>
 </a>'''
 
 
@@ -38,9 +43,9 @@ def shelf(sid):
 </section>'''
 
 
-def banner(sid, cls):
-    s = S[sid]; n = len([e for e in E if e['series'] == sid])
-    return f'''<a class="banner {cls} reveal" href="{s['playlist']}" rel="noopener">
+def banner(sid):
+    s = S[sid]; n = len([e for e in E if e['series'] == sid]); cls = BANNER_CLS.get(sid, 'gen')
+    return f'''<a class="banner {cls} reveal" href="{s['playlist']}" rel="noopener" style="--sg:{s.get('glow', '62,107,255')}">
   <span class="count">{n} episode{'s' if n != 1 else ''}</span>
   <h3>{esc(s['name'])}</h3><p>{esc(s['line'])}</p><span class="cta">Watch the series <i>&#8594;</i></span></a>'''
 
@@ -141,7 +146,7 @@ h1,h2,h3{{font-family:var(--disp);font-weight:700;letter-spacing:-.03em;margin:0
 .playb{{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;transform:scale(.85);transition:opacity .3s,transform .3s}}
 .playb svg{{width:24px;height:24px;fill:#fff;margin-left:3px}}
 .cap{{display:flex;align-items:center;gap:10px;padding:12px 2px 0;font-size:13px;color:var(--sub)}}
-.pill{{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px}}
+.pill{{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(var(--pc,62,107,255),.18);color:#f0f2f8;border:1px solid rgba(var(--pc,62,107,255),.45)}}
 .pill.science{{background:rgba(62,107,255,.18);color:#a9bdff;border:1px solid rgba(62,107,255,.4)}}
 .pill.history{{background:rgba(255,255,255,.08);color:#e3e6ee;border:1px solid rgba(255,255,255,.2)}}
 .go{{margin-left:auto;color:var(--ink);font-weight:600}}.go:after{{content:" \\203A"}}
@@ -149,10 +154,11 @@ h1,h2,h3{{font-family:var(--disp);font-weight:700;letter-spacing:-.03em;margin:0
 
 /* series banners */
 .series{{padding:80px 0 10px}}
-.sgrid{{display:grid;gap:18px}}@media(min-width:820px){{.sgrid{{grid-template-columns:1fr 1fr}}}}
+.sgrid{{display:grid;gap:18px}}@media(min-width:820px){{.sgrid{{grid-template-columns:1fr 1fr}}}}@media(min-width:1040px){{.sgrid.three{{grid-template-columns:1fr 1fr 1fr}}.sgrid.three .banner{{padding:30px 24px}}.sgrid.three .count{{left:24px}}}}
 .banner{{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:320px;padding:34px 30px;border-radius:22px;overflow:hidden;border:1px solid var(--line);isolation:isolate}}
 .banner:before{{content:"";position:absolute;inset:-10%;z-index:-1;transition:transform .8s cubic-bezier(.2,.7,.2,1)}}
 .banner.sci:before{{background:radial-gradient(60% 70% at 78% 18%,rgba(62,107,255,.65),rgba(62,107,255,0) 70%),radial-gradient(40% 50% at 12% 90%,rgba(140,90,255,.35),rgba(140,90,255,0) 70%),linear-gradient(160deg,#0f1838,#070a16)}}
+.banner.gen:before{{background:radial-gradient(60% 70% at 80% 15%,rgba(var(--sg),.55),rgba(var(--sg),0) 70%),radial-gradient(45% 55% at 10% 95%,rgba(62,107,255,.22),rgba(62,107,255,0) 70%),linear-gradient(160deg,#16131c,#07080d)}}
 .banner.his:before{{background:radial-gradient(55% 75% at 50% -5%,rgba(255,255,255,.28),rgba(255,255,255,0) 70%),radial-gradient(50% 60% at 90% 100%,rgba(62,107,255,.22),rgba(62,107,255,0) 70%),linear-gradient(160deg,#1a1d26,#08090d)}}
 .count{{position:absolute;top:24px;left:30px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#d7ddf0;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:6px 11px;border-radius:999px}}
 .banner h3{{font-size:clamp(28px,3.4vw,40px);line-height:1.04;margin:0 0 8px;max-width:14ch}}
@@ -199,7 +205,7 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="nav"><div class="wrap">
   <a class="logo" href="#top"><img src="/assets/img/avatar-160.webp" width="30" height="30" alt="">The Behind Network</a>
-  <nav aria-label="Sections"><a href="#science">Science</a><a href="#history">History</a><a href="#about">About</a><a href="#follow">Follow</a></nav>
+  <nav aria-label="Sections">{''.join(f'<a href="#{sid}">{esc(S[sid]["short"])}</a>' for sid in LIVE)}<a href="#about">About</a><a href="#follow">Follow</a></nav>
   <a class="nbtn" href="{CH}?sub_confirmation=1" rel="noopener">Subscribe</a>
 </div><span class="prog" id="prog"></span></header>
 
@@ -227,12 +233,11 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
   <video id="logoloop" muted playsinline loop preload="none" poster="/assets/img/logo-loop-poster.webp" width="1600" height="720" aria-label="The Behind Network logo: an usher opens the door in the word Behind" data-src="/assets/video/logo-loop.mp4"></video>
 </div></div></section>
 
-{shelf('science')}
-{shelf('history')}
+{chr(10).join(shelf(sid) for sid in LIVE)}
 
 <section class="series" id="about" aria-labelledby="series-h"><div class="wrap">
   <h2 id="series-h" class="sr-only" style="position:absolute;left:-9999px">The series</h2>
-  <div class="sgrid">{banner('science','sci')}{banner('history','his')}</div>
+  <div class="sgrid{' three' if len(LIVE) % 3 == 0 else ''}">{''.join(banner(sid) for sid in LIVE)}</div>
 </div></section>
 
 <section class="proof" aria-label="About the episodes"><div class="wrap"><div class="bento">
@@ -255,7 +260,7 @@ footer .wrap{{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}}footer 
 </main>
 
 <footer><div class="wrap">
-  <p>The Behind Network is independent and not affiliated with any film studio. Film titles belong to their owners.</p>
+  <p>The Behind Network is independent and not affiliated with any film studio{'. Film titles belong to their owners.' if 'origins' not in LIVE else ' or comics publisher, including Marvel. Film titles and characters belong to their owners.'}</p>
   <span>&copy; 2026 The Behind Network</span><a href="/privacy.html">Privacy Policy</a>
 </div></footer>
 

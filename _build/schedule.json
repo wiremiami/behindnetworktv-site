@@ -1,13 +1,33 @@
 [
  {
+  "slug": "scarlet-witch-origins",
+  "series": "origins",
+  "film": "Scarlet Witch",
+  "hook": "Who is Wanda's real father?",
+  "title": "Scarlet Witch: Marvel Rewrote Her Origin 7 Times. Every Version Explained",
+  "public": "2026-12-14T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "oppenheimer",
   "series": "science",
   "film": "Oppenheimer",
   "hook": "Could it ignite the sky?",
   "title": "Oppenheimer: Could Trinity Have Set the Sky on Fire? The Real Science",
   "public": "2026-12-14T20:00:00Z",
-  "youtube": "",
+  "youtube": "s8QGKDVOfy0",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "doctor-doom-origins",
+  "series": "origins",
+  "film": "Doctor Doom",
+  "hook": "Nine versions of Victor von Doom",
+  "title": "Doctor Doom: Marvel Rewrote His Origin 9 Times. Every Version Explained",
+  "public": "2026-12-15T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "saving-private-ryan",
@@ -16,8 +36,18 @@
   "hook": "Was Omaha that brutal?",
   "title": "Saving Private Ryan: The Real Story vs the Movie | The History Behind",
   "public": "2026-12-15T20:00:00Z",
-  "youtube": "",
+  "youtube": "-UKjZ8qoL8s",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "thor-origins",
+  "series": "origins",
+  "film": "Thor",
+  "hook": "Is Hela really Thor's sister?",
+  "title": "Thor: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "public": "2026-12-16T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-martian",
@@ -26,8 +56,18 @@
   "hook": "Potatoes in Mars dirt?",
   "title": "The Martian: Could You Really Grow Potatoes on Mars? The Real Science",
   "public": "2026-12-16T20:00:00Z",
-  "youtube": "",
+  "youtube": "1hNslm-s9Lc",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "fantastic-four-origins",
+  "series": "origins",
+  "film": "Fantastic Four",
+  "hook": "Who really caused the cosmic rays?",
+  "title": "Fantastic Four: Who Really Caused the Cosmic Rays? Every Origin Rewrite",
+  "public": "2026-12-17T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "braveheart",
@@ -36,8 +76,18 @@
   "hook": "Did he really shout Freedom?",
   "title": "Braveheart: What Really Happened to William Wallace | The History Behind",
   "public": "2026-12-17T20:00:00Z",
-  "youtube": "",
+  "youtube": "TAMWB9uKETg",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "magneto-origins",
+  "series": "origins",
+  "film": "Magneto",
+  "hook": "Eleven versions of Magneto",
+  "title": "Magneto: Marvel Rewrote His Origin 11 Times. Every Version Explained",
+  "public": "2026-12-18T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "jurassic-park",
@@ -46,8 +96,18 @@
   "hook": "Dinosaur DNA from amber?",
   "title": "Jurassic Park: Could We Clone a Dinosaur From Amber? The Real Science",
   "public": "2026-12-18T20:00:00Z",
-  "youtube": "",
+  "youtube": "RX1PcD_sS34",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "captain-america-origins",
+  "series": "origins",
+  "film": "Captain America",
+  "hook": "9 rewrites. 1 shield.",
+  "title": "Captain America: Marvel Rewrote Him 9 Times. Every Version Explained",
+  "public": "2026-12-19T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "schindlers-list",
@@ -56,8 +116,18 @@
   "hook": "Bribed out of Auschwitz?",
   "title": "Schindler's List: The Real Story vs the Movie | The History Behind",
   "public": "2026-12-19T20:00:00Z",
-  "youtube": "",
+  "youtube": "5sNKdVgTGms",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "professor-x-origins",
+  "series": "origins",
+  "film": "Professor X",
+  "hook": "Every comic book origin of Professor X",
+  "title": "",
+  "public": "2026-12-20T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-matrix",
@@ -66,8 +136,18 @@
   "hook": "Human batteries?",
   "title": "The Matrix: Are We Really Living in a Simulation? The Real Science",
   "public": "2026-12-20T20:00:00Z",
-  "youtube": "",
+  "youtube": "3viDn32kv48",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "sentry-origins",
+  "series": "origins",
+  "film": "Sentry",
+  "hook": "Every comic book origin of Sentry",
+  "title": "",
+  "public": "2026-12-21T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "chernobyl",
@@ -80,14 +160,34 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "wolverine-origins",
+  "series": "origins",
+  "film": "Wolverine",
+  "hook": "Every comic book origin of Wolverine",
+  "title": "",
+  "public": "2026-12-22T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "inception",
   "series": "science",
   "film": "Inception",
   "hook": "Years inside a dream?",
   "title": "Inception: Could a Dream Really Last Ten Years? The Real Science",
   "public": "2026-12-22T20:00:00Z",
-  "youtube": "",
+  "youtube": "g8BjPDzVMXU",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "spider-man-origins",
+  "series": "origins",
+  "film": "Spider-Man",
+  "hook": "Every comic book origin of Spider-Man",
+  "title": "",
+  "public": "2026-12-23T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "goodfellas",
@@ -96,8 +196,18 @@
   "hook": "Did Jimmy kill his crew?",
   "title": "Goodfellas: The Real Story vs the Movie | The History Behind",
   "public": "2026-12-23T20:00:00Z",
-  "youtube": "",
+  "youtube": "ptSBCzvqHrQ",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "cyclops-origins",
+  "series": "origins",
+  "film": "Cyclops",
+  "hook": "Every comic book origin of Cyclops",
+  "title": "",
+  "public": "2026-12-24T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "back-to-the-future-ep49",
@@ -106,8 +216,18 @@
   "hook": "Why 88 miles per hour?",
   "title": "Back to the Future: Why 88 MPH? The Real Science of Time Travel",
   "public": "2026-12-24T20:00:00Z",
-  "youtube": "",
+  "youtube": "d0mnE_BJYr8",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "winter-soldier-origins",
+  "series": "origins",
+  "film": "Winter Soldier",
+  "hook": "Every comic book origin of Winter Soldier",
+  "title": "",
+  "public": "2026-12-25T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "forrest-gump",
@@ -116,8 +236,18 @@
   "hook": "Was the doorway real?",
   "title": "Forrest Gump: What Was Real? The True History | The History Behind",
   "public": "2026-12-25T20:00:00Z",
-  "youtube": "",
+  "youtube": "1GfI5I5GZuk",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "falcon-origins",
+  "series": "origins",
+  "film": "Falcon",
+  "hook": "Every comic book origin of Falcon",
+  "title": "",
+  "public": "2026-12-26T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "star-wars-ep28",
@@ -130,14 +260,34 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "ant-man-origins",
+  "series": "origins",
+  "film": "Ant-Man",
+  "hook": "Every comic book origin of Ant-Man",
+  "title": "",
+  "public": "2026-12-27T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "jaws",
   "series": "history",
   "film": "Jaws",
   "hook": "Quint's ship was real?",
   "title": "Jaws: Was Quint's USS Indianapolis Story Real? | The History Behind",
   "public": "2026-12-27T20:00:00Z",
-  "youtube": "",
+  "youtube": "-GMAY_pmbxg",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "the-thing-origins",
+  "series": "origins",
+  "film": "The Thing",
+  "hook": "Every comic book origin of The Thing",
+  "title": "",
+  "public": "2026-12-28T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "alien-ep27",
@@ -146,8 +296,18 @@
   "hook": "Chestbursters are real?",
   "title": "Alien: Is the Chestburster Real? The Real Science of Parasitoid Wasps",
   "public": "2026-12-28T20:00:00Z",
-  "youtube": "",
+  "youtube": "jZ3iLZWupAU",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "invisible-woman-origins",
+  "series": "origins",
+  "film": "Invisible Woman",
+  "hook": "Every comic book origin of Invisible Woman",
+  "title": "",
+  "public": "2026-12-29T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "dunkirk",
@@ -156,8 +316,18 @@
   "hook": "Little boats saved an army?",
   "title": "Dunkirk: What Was Real? The True History | The History Behind",
   "public": "2026-12-29T20:00:00Z",
-  "youtube": "",
+  "youtube": "60dR4Zo0qMo",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "human-torch-origins",
+  "series": "origins",
+  "film": "Human Torch",
+  "hook": "Every comic book origin of Human Torch",
+  "title": "",
+  "public": "2026-12-30T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "blade-runner-ep21",
@@ -166,8 +336,18 @@
   "hook": "Built to die at four?",
   "title": "Blade Runner: Could a Body Be Built to Die in 4 Years? The Real Science",
   "public": "2026-12-30T20:00:00Z",
-  "youtube": "",
+  "youtube": "WioLw8nAUzI",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "beast-origins",
+  "series": "origins",
+  "film": "Beast",
+  "hook": "Every comic book origin of Beast",
+  "title": "",
+  "public": "2026-12-31T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "hacksaw-ridge",
@@ -176,8 +356,18 @@
   "hook": "75 men, no rifle?",
   "title": "Hacksaw Ridge: What Was Real? The True Story of Desmond Doss",
   "public": "2026-12-31T20:00:00Z",
-  "youtube": "",
+  "youtube": "ApwUyNwPSjI",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "nightcrawler-origins",
+  "series": "origins",
+  "film": "Nightcrawler",
+  "hook": "Every comic book origin of Nightcrawler",
+  "title": "",
+  "public": "2027-01-01T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "arrival-ep33",
@@ -186,8 +376,18 @@
   "hook": "Remember the future?",
   "title": "Arrival: Can a Language Change How You See Time? The Real Science",
   "public": "2027-01-01T20:00:00Z",
-  "youtube": "",
+  "youtube": "Sr091QM2-W4",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "doctor-strange-origins",
+  "series": "origins",
+  "film": "Doctor Strange",
+  "hook": "Every comic book origin of Doctor Strange",
+  "title": "",
+  "public": "2027-01-02T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "pearl-harbor",
@@ -196,8 +396,18 @@
   "hook": "One bomb sank the Arizona?",
   "title": "Pearl Harbor: What Was Real? The True History | The History Behind",
   "public": "2027-01-02T20:00:00Z",
-  "youtube": "",
+  "youtube": "H4JMnWQH8Vk",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "star-lord-origins",
+  "series": "origins",
+  "film": "Star-Lord",
+  "hook": "Every comic book origin of Star-Lord",
+  "title": "",
+  "public": "2027-01-03T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "gravity-ep42",
@@ -206,8 +416,18 @@
   "hook": "Could debris do that?",
   "title": "Gravity: Could Space Debris Really Do That? The Real Science",
   "public": "2027-01-03T20:00:00Z",
-  "youtube": "",
+  "youtube": "7ffqgD50qtI",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "hawkeye-origins",
+  "series": "origins",
+  "film": "Hawkeye",
+  "hook": "Every comic book origin of Hawkeye",
+  "title": "",
+  "public": "2027-01-04T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-wolf-of-wall-street",
@@ -216,7 +436,7 @@
   "hook": "The yacht really sank?",
   "title": "The Wolf of Wall Street: What Was Real? The True Story of Jordan Belfort",
   "public": "2027-01-04T20:00:00Z",
-  "youtube": "",
+  "youtube": "-GYkW-i_T0o",
   "glow": "200,130,50"
  },
  {
@@ -226,7 +446,7 @@
   "hook": "Can time run backward?",
   "title": "Tenet: Can Time Really Run Backward? The Real Science of Entropy",
   "public": "2027-01-05T20:00:00Z",
-  "youtube": "",
+  "youtube": "ErjqKwSXmfI",
   "glow": "40,90,220"
  },
  {
@@ -236,7 +456,7 @@
   "hook": "Insulin comas were real?",
   "title": "A Beautiful Mind: What Was Real? The True Story of John Nash",
   "public": "2027-01-06T20:00:00Z",
-  "youtube": "",
+  "youtube": "54WJlA1b8FY",
   "glow": "200,130,50"
  },
  {
@@ -246,7 +466,7 @@
   "hook": "Why does he get better?",
   "title": "Edge of Tomorrow: Could You Really Learn by Dying? The Real Science",
   "public": "2027-01-07T20:00:00Z",
-  "youtube": "",
+  "youtube": "Xboef089azU",
   "glow": "40,90,220"
  },
  {
@@ -256,7 +476,7 @@
   "hook": "How Enigma was cracked?",
   "title": "The Imitation Game: What Was Real? The True Story of Alan Turing",
   "public": "2027-01-08T20:00:00Z",
-  "youtube": "",
+  "youtube": "pEtCJKyF6m4",
   "glow": "200,130,50"
  },
  {
@@ -266,7 +486,7 @@
   "hook": "Nuke an asteroid?",
   "title": "Armageddon: Could a Nuke Really Split an Asteroid? The Real Science",
   "public": "2027-01-09T20:00:00Z",
-  "youtube": "",
+  "youtube": "g3SrSpDeswk",
   "glow": "40,90,220"
  },
  {
@@ -276,7 +496,7 @@
   "hook": "Ford cost him the win?",
   "title": "Ford v Ferrari: What Was Real? The True Story of Le Mans 1966",
   "public": "2027-01-10T20:00:00Z",
-  "youtube": "",
+  "youtube": "4soT_aV3EIk",
   "glow": "200,130,50"
  },
  {
@@ -286,7 +506,7 @@
   "hook": "Hunting by sound alone?",
   "title": "A Quiet Place: Could a Monster Really Hunt by Sound Alone? The Science",
   "public": "2027-01-11T20:00:00Z",
-  "youtube": "",
+  "youtube": "wlKxkdEapwc",
   "glow": "40,90,220"
  },
  {
@@ -296,7 +516,7 @@
   "hook": "Two snipers against a city?",
   "title": "Black Hawk Down: What Was Real? The True Story of Mogadishu 1993",
   "public": "2027-01-12T20:00:00Z",
-  "youtube": "",
+  "youtube": "Kfl-6DImbZ0",
   "glow": "200,130,50"
  },
  {
@@ -306,7 +526,7 @@
   "hook": "A wormhole under town?",
   "title": "Stranger Things: Is the Upside Down a Real Wormhole? The Real Science",
   "public": "2027-01-13T20:00:00Z",
-  "youtube": "",
+  "youtube": "Opd6PgD3-cY",
   "glow": "40,90,220"
  },
  {
@@ -316,7 +536,7 @@
   "hook": "Fight in the shade, really?",
   "title": "300: What Was Real? The True Story of Thermopylae",
   "public": "2027-01-14T20:00:00Z",
-  "youtube": "",
+  "youtube": "xnDkehvlnno",
   "glow": "200,130,50"
  },
  {
@@ -326,7 +546,7 @@
   "hook": "Could a fungus take us?",
   "title": "The Last of Us: Could a Fungus Really Take Over People? The Science",
   "public": "2027-01-15T20:00:00Z",
-  "youtube": "",
+  "youtube": "YsTYYKHgr1o",
   "glow": "40,90,220"
  },
  {
@@ -336,7 +556,7 @@
   "hook": "Mauled and left to die?",
   "title": "The Revenant: What Was Real? The True Story of Hugh Glass",
   "public": "2027-01-16T20:00:00Z",
-  "youtube": "",
+  "youtube": "Eyh5SdJPtaE",
   "glow": "200,130,50"
  },
  {
@@ -346,7 +566,7 @@
   "hook": "Earth buried in junk?",
   "title": "WALL-E: Could Space Really Reshape Humans? The Real Science",
   "public": "2027-01-17T20:00:00Z",
-  "youtube": "",
+  "youtube": "Q0_Vl1ubwSY",
   "glow": "40,90,220"
  },
  {
@@ -356,7 +576,7 @@
   "hook": "Was Tony Montana real?",
   "title": "Scarface: What Was Real? The True Story of the Mariel Boatlift",
   "public": "2027-01-18T20:00:00Z",
-  "youtube": "",
+  "youtube": "4YlU_Y6IBbY",
   "glow": "200,130,50"
  },
  {
@@ -366,7 +586,7 @@
   "hook": "Does Ava have a mind?",
   "title": "Ex Machina: Could an AI Really Pass the Turing Test? The Real Science",
   "public": "2027-01-19T20:00:00Z",
-  "youtube": "",
+  "youtube": "jZiaeHbgxyg",
   "glow": "40,90,220"
  },
  {
@@ -376,7 +596,7 @@
   "hook": "The car bomb was real?",
   "title": "Casino: What Was Real? The True Story of Lefty Rosenthal",
   "public": "2027-01-20T20:00:00Z",
-  "youtube": "",
+  "youtube": "gDld-yuhv0U",
   "glow": "200,130,50"
  },
  {
@@ -386,7 +606,7 @@
   "hook": "A message from Vega?",
   "title": "Contact: Could We Really Hear Aliens From Vega? The Real Science",
   "public": "2027-01-21T20:00:00Z",
-  "youtube": "",
+  "youtube": "uxHwEuFSplU",
   "glow": "40,90,220"
  },
  {
@@ -406,7 +626,7 @@
   "hook": "Sink Godzilla with bubbles?",
   "title": "Godzilla Minus One to Minus Zero: Could Bubbles Sink a Monster? Science",
   "public": "2027-01-23T20:00:00Z",
-  "youtube": "",
+  "youtube": "tG93lUl78nU",
   "glow": "40,90,220"
  },
  {
@@ -416,7 +636,7 @@
   "hook": "Bombs on his own men?",
   "title": "Platoon: What Was Real? Oliver Stone's True Vietnam Story",
   "public": "2027-01-24T20:00:00Z",
-  "youtube": "",
+  "youtube": "R89ZjwT5wIc",
   "glow": "200,130,50"
  },
  {
@@ -426,7 +646,7 @@
   "hook": "Something is eating the Sun?",
   "title": "Project Hail Mary: Could a Microbe Really Eat the Sun? Science",
   "public": "2027-01-25T20:00:00Z",
-  "youtube": "",
+  "youtube": "JY54WGp_-2g",
   "glow": "40,90,220"
  },
  {
@@ -436,7 +656,7 @@
   "hook": "Was there a real Kurtz?",
   "title": "Apocalypse Now: What Was Real? The Air Cavalry and the Real Kurtz",
   "public": "2027-01-26T20:00:00Z",
-  "youtube": "",
+  "youtube": "khZ5IQREO2M",
   "glow": "200,130,50"
  },
  {
@@ -446,7 +666,7 @@
   "hook": "Mountains that float?",
   "title": "Avatar Fire and Ash: Could Mountains Really Float? The Science",
   "public": "2027-01-27T20:00:00Z",
-  "youtube": "",
+  "youtube": "C7umldgBT0E",
   "glow": "40,90,220"
  },
  {
@@ -456,7 +676,7 @@
   "hook": "Swords against Gatling guns?",
   "title": "The Last Samurai: What Was Real? Saigo Takamori and Shiroyama",
   "public": "2027-01-28T20:00:00Z",
-  "youtube": "",
+  "youtube": "vLZe8LcrNXI",
   "glow": "200,130,50"
  },
  {
@@ -476,7 +696,7 @@
   "hook": "Never lost a game?",
   "title": "Remember the Titans: What Was Real? The True 1971 T.C. Williams Story",
   "public": "2027-01-30T20:00:00Z",
-  "youtube": "",
+  "youtube": "kswnE93f8cM",
   "glow": "200,130,50"
  },
  {
@@ -536,7 +756,7 @@
   "hook": "Twenty wins in a row?",
   "title": "Moneyball: What Was Real? The A's 20 Game Streak and Peter Brand",
   "public": "2027-02-05T20:00:00Z",
-  "youtube": "",
+  "youtube": "Kyp21mfJ_Ws",
   "glow": "200,130,50"
  },
  {
@@ -576,7 +796,7 @@
   "hook": "Is the house real?",
   "title": "The Conjuring: What Was Real? The Perron Family and Bathsheba Sherman",
   "public": "2027-02-09T20:00:00Z",
-  "youtube": "",
+  "youtube": "WXJB8jmP1AU",
   "glow": "200,130,50"
  },
  {
@@ -616,7 +836,7 @@
   "hook": "A true story?",
   "title": "The Texas Chain Saw Massacre: Was It Real? The Ed Gein Truth",
   "public": "2027-02-13T20:00:00Z",
-  "youtube": "",
+  "youtube": "A46aysl58vk",
   "glow": "200,130,50"
  },
  {
@@ -636,7 +856,7 @@
   "hook": "A bear really ate cocaine?",
   "title": "Cocaine Bear: What Was Real? The 1985 Smuggler and the Real Bear",
   "public": "2027-02-15T20:00:00Z",
-  "youtube": "",
+  "youtube": "OHZNvRAFV1s",
   "glow": "200,130,50"
  },
  {
@@ -646,7 +866,7 @@
   "hook": "A cell that hunts?",
   "title": "Life (2017): Could a Single Cell From Mars Hunt Us? The Science",
   "public": "2027-02-16T20:00:00Z",
-  "youtube": "",
+  "youtube": "uior0KaoA6w",
   "glow": "40,90,220"
  },
  {
@@ -736,7 +956,7 @@
   "hook": "Barnum sold opera?",
   "title": "The Greatest Showman: What Was Real? Barnum and Jenny Lind",
   "public": "2027-02-25T20:00:00Z",
-  "youtube": "",
+  "youtube": "4DyTj0eZMUs",
   "glow": "200,130,50"
  },
  {
@@ -756,7 +976,7 @@
   "hook": "Did Tonya know?",
   "title": "I, Tonya: What Was Real? The True Story of the Kerrigan Attack",
   "public": "2027-02-27T20:00:00Z",
-  "youtube": "",
+  "youtube": "JapN32Kj7uw",
   "glow": "200,130,50"
  },
  {
@@ -776,7 +996,7 @@
   "hook": "Trapped by one river?",
   "title": "Into the Wild: What Really Killed Chris McCandless? The True Story",
   "public": "2027-03-01T20:00:00Z",
-  "youtube": "",
+  "youtube": "qL0lO9RnadE",
   "glow": "200,130,50"
  },
  {
@@ -796,7 +1016,7 @@
   "hook": "That last call was real?",
   "title": "Everest: What Really Happened in 1996? The True Story of Rob Hall",
   "public": "2027-03-03T20:00:00Z",
-  "youtube": "",
+  "youtube": "kfYmJStjJnY",
   "glow": "200,130,50"
  },
  {
@@ -816,7 +1036,7 @@
   "hook": "He paid back his relief?",
   "title": "Cinderella Man: What Was Real? James Braddock vs Max Baer",
   "public": "2027-03-05T20:00:00Z",
-  "youtube": "",
+  "youtube": "oCx_XP8Wytw",
   "glow": "200,130,50"
  },
  {
@@ -976,7 +1196,7 @@
   "hook": "Who was the Beloved?",
   "title": "Immortal Beloved: Who Was Beethoven's Secret Love? The True History",
   "public": "2027-03-21T19:00:00Z",
-  "youtube": "",
+  "youtube": "ef6QZDpnVug",
   "glow": "200,130,50"
  },
  {
@@ -1006,7 +1226,7 @@
   "hook": "The Army drugged soldiers?",
   "title": "Jacob's Ladder: Did the Army Really Drug Its Own Soldiers? The True History",
   "public": "2027-03-24T19:00:00Z",
-  "youtube": "",
+  "youtube": "WirPT-6kegQ",
   "glow": "200,130,50"
  },
  {
@@ -1016,7 +1236,7 @@
   "hook": "A brother left out?",
   "title": "The Iron Claw: Was the Von Erich Curse Real? The True History",
   "public": "2027-03-25T19:00:00Z",
-  "youtube": "",
+  "youtube": "_AZJoGn0kd0",
   "glow": "200,130,50"
  },
  {

@@ -14,6 +14,38 @@
    "short": "History",
    "line": "What really happened, and what the movie changed.",
    "playlist": "https://www.youtube.com/playlist?list=PLPBvxDzySG1M"
+  },
+  {
+   "id": "origins",
+   "name": "The Origins Behind the Heroes",
+   "short": "Origins",
+   "line": "Every comic book rewrite behind the heroes on screen.",
+   "playlist": "https://www.youtube.com/playlist?list=PLNP2jWRmKmjY",
+   "glow": "200,45,60"
+  },
+  {
+   "id": "games",
+   "name": "The Secrets Behind the Games",
+   "short": "Games",
+   "line": "The rumors, feuds and stolen ideas behind the biggest games.",
+   "playlist": "https://www.youtube.com/playlist?list=PLRB4EHcDsAXM",
+   "glow": "40,200,140"
+  },
+  {
+   "id": "memes",
+   "name": "The Story Behind the Memes",
+   "short": "Memes",
+   "line": "Where the internet's biggest memes came from, and what happened next.",
+   "playlist": "https://www.youtube.com/playlist?list=PLbtCe42pZl9s",
+   "glow": "255,95,160"
+  },
+  {
+   "id": "behind2020",
+   "name": "Behind 20/20",
+   "short": "20/20",
+   "line": "What happened after the cameras left the 20/20 story.",
+   "playlist": "https://www.youtube.com/playlist?list=PLRwzHv6l0s34",
+   "glow": "150,90,255"
   }
  ],
  "episodes": [
