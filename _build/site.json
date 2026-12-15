@@ -50,6 +50,15 @@
  ],
  "episodes": [
   {
+   "slug": "saving-private-ryan",
+   "series": "history",
+   "film": "Saving Private Ryan",
+   "hook": "Was Omaha that brutal?",
+   "glow": "200,130,50",
+   "public": "2026-12-15T20:00:00Z",
+   "youtube": "-UKjZ8qoL8s"
+  },
+  {
    "slug": "doctor-doom-origins",
    "series": "origins",
    "film": "Doctor Doom",
