@@ -116,7 +116,7 @@
   "hook": "Eleven versions of Magneto",
   "title": "Magneto: Marvel Rewrote His Origin 11 Times. Every Version Explained",
   "public": "2026-12-18T17:00:00Z",
-  "youtube": "",
+  "youtube": "pCJNqtq1YG4",
   "glow": "200,45,60"
  },
  {
@@ -146,7 +146,7 @@
   "hook": "9 rewrites. 1 shield.",
   "title": "Captain America: Marvel Rewrote Him 9 Times. Every Version Explained",
   "public": "2026-12-19T17:00:00Z",
-  "youtube": "",
+  "youtube": "7rL9NtUY6bk",
   "glow": "200,45,60"
  },
  {
@@ -860,6 +860,66 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "annihilation-ep39",
+  "series": "science",
+  "film": "Annihilation",
+  "hook": "Genes that jump species?",
+  "title": "Annihilation: Can Genes Really Jump Between Species? The Science",
+  "public": "2027-01-17T02:00:00Z",
+  "youtube": "H7ZEL1n2aB8",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "peaky-blinders",
+  "series": "history",
+  "film": "Peaky Blinders",
+  "hook": "The gang was real?",
+  "title": "Peaky Blinders: What Was Real? The True Birmingham Gang",
+  "public": "2027-01-17T20:00:00Z",
+  "youtube": "jbEV64JQzWY",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "bird-box-ep31",
+  "series": "science",
+  "film": "Bird Box",
+  "hook": "Can a picture hurt you?",
+  "title": "Bird Box: Can a Picture Really Hurt Your Brain? The Real Science",
+  "public": "2027-01-18T02:00:00Z",
+  "youtube": "rPdKdSii2qY",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "shogun",
+  "series": "history",
+  "film": "Shogun",
+  "hook": "An Englishman made samurai?",
+  "title": "Shogun: What Was Real? The English Pilot Who Became a Samurai",
+  "public": "2027-01-18T20:00:00Z",
+  "youtube": "KHHWbqGIUbc",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "three-body-problem-ep6",
+  "series": "science",
+  "film": "3 Body Problem",
+  "hook": "Three suns, no formula?",
+  "title": "3 Body Problem: Could Sophons Really Spy on Us? The Real Science",
+  "public": "2027-01-19T02:00:00Z",
+  "youtube": "50S_6BR0mhQ",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "game-of-thrones-red-wedding",
+  "series": "history",
+  "film": "Game of Thrones the Red Wedding",
+  "hook": "A real Red Wedding?",
+  "title": "Game of Thrones: Was the Red Wedding Real? The True History",
+  "public": "2027-01-19T20:00:00Z",
+  "youtube": "m84tkAPRc00",
+  "glow": "200,130,50"
+ },
+ {
   "slug": "the-greatest-showman",
   "series": "history",
   "film": "The Greatest Showman",
@@ -956,66 +1016,6 @@
   "hook": "College kids beat the Soviets?",
   "title": "Miracle: What Was Real? The True Story of the Miracle on Ice",
   "public": "2027-02-07T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "annihilation-ep39",
-  "series": "science",
-  "film": "Annihilation",
-  "hook": "Genes that jump species?",
-  "title": "Annihilation: Can Genes Really Jump Between Species? The Science",
-  "public": "2027-02-18T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "peaky-blinders",
-  "series": "history",
-  "film": "Peaky Blinders",
-  "hook": "The gang was real?",
-  "title": "Peaky Blinders: What Was Real? The True Birmingham Gang",
-  "public": "2027-02-19T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "bird-box-ep31",
-  "series": "science",
-  "film": "Bird Box",
-  "hook": "Can a picture hurt you?",
-  "title": "Bird Box: Can a Picture Really Hurt Your Brain? The Real Science",
-  "public": "2027-02-20T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "shogun",
-  "series": "history",
-  "film": "Shogun",
-  "hook": "An Englishman made samurai?",
-  "title": "Shogun: What Was Real? The English Pilot Who Became a Samurai",
-  "public": "2027-02-21T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "three-body-problem-ep6",
-  "series": "science",
-  "film": "3 Body Problem",
-  "hook": "Three suns, no formula?",
-  "title": "3 Body Problem: Could Sophons Really Spy on Us? The Real Science",
-  "public": "2027-02-22T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "game-of-thrones-red-wedding",
-  "series": "history",
-  "film": "Game of Thrones the Red Wedding",
-  "hook": "A real Red Wedding?",
-  "title": "Game of Thrones: Was the Red Wedding Real? The True History",
-  "public": "2027-02-23T20:00:00Z",
   "youtube": "",
   "glow": "200,130,50"
  },
