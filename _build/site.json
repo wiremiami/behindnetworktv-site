@@ -50,6 +50,15 @@
  ],
  "episodes": [
   {
+   "slug": "doctor-doom-origins",
+   "series": "origins",
+   "film": "Doctor Doom",
+   "hook": "Nine versions of Victor von Doom",
+   "glow": "200,45,60",
+   "public": "2026-12-15T17:00:00Z",
+   "youtube": "qBY6ks-2w3U"
+  },
+  {
    "slug": "oppenheimer",
    "series": "science",
    "film": "Oppenheimer",
