@@ -50,6 +50,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-martian",
+   "series": "science",
+   "film": "The Martian",
+   "hook": "Potatoes in Mars dirt?",
+   "glow": "40,90,220",
+   "public": "2026-12-16T20:00:00Z",
+   "youtube": "1hNslm-s9Lc"
+  },
+  {
    "slug": "thor-origins",
    "series": "origins",
    "film": "Thor",
