@@ -50,6 +50,15 @@
  ],
  "episodes": [
   {
+   "slug": "thor-origins",
+   "series": "origins",
+   "film": "Thor",
+   "hook": "Is Hela really Thor's sister?",
+   "glow": "200,45,60",
+   "public": "2026-12-16T17:00:00Z",
+   "youtube": "ur_Mknc7IQQ"
+  },
+  {
    "slug": "chernobyl",
    "series": "history",
    "film": "Chernobyl",
