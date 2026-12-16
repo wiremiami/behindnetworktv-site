@@ -920,6 +920,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "severance-ep36",
+  "series": "science",
+  "film": "Severance",
+  "hook": "Can work wipe your memory?",
+  "title": "Severance: Can Your Memory Really Be Split in Two? The Real Science",
+  "public": "2027-01-20T02:00:00Z",
+  "youtube": "JQwnavtCmcc",
+  "glow": "40,90,220"
+ },
+ {
   "slug": "the-greatest-showman",
   "series": "history",
   "film": "The Greatest Showman",
@@ -930,6 +940,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "silo-ep26",
+  "series": "science",
+  "film": "Silo",
+  "hook": "Generations underground?",
+  "title": "Silo: Could People Really Live Sealed Underground? The Real Science",
+  "public": "2027-01-21T02:00:00Z",
+  "youtube": "J314iySQPaY",
+  "glow": "40,90,220"
+ },
+ {
   "slug": "i-tonya",
   "series": "history",
   "film": "I, Tonya",
@@ -938,6 +958,16 @@
   "public": "2027-01-21T20:00:00Z",
   "youtube": "JapN32Kj7uw",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "dark-ep38",
+  "series": "science",
+  "film": "Dark",
+  "hook": "Can time loop?",
+  "title": "Dark: Could a Time Loop Really Work? The Real Science",
+  "public": "2027-01-22T02:00:00Z",
+  "youtube": "u9lgkvvaOaA",
+  "glow": "40,90,220"
  },
  {
   "slug": "heat",
@@ -960,6 +990,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "dark-matter-ep2",
+  "series": "science",
+  "film": "Dark Matter",
+  "hook": "Doors to other worlds?",
+  "title": "Dark Matter: Could You Really Walk Into Another World? The Real Science",
+  "public": "2027-01-23T02:00:00Z",
+  "youtube": "uzIQg5_95lU",
+  "glow": "40,90,220"
+ },
+ {
   "slug": "everest",
   "series": "history",
   "film": "Everest",
@@ -970,6 +1010,16 @@
   "glow": "200,130,50"
  },
  {
+  "slug": "fallout-ep45",
+  "series": "science",
+  "film": "Fallout",
+  "hook": "Alive 219 years later?",
+  "title": "Fallout: Could a Ghoul Really Survive Radiation? The Real Science",
+  "public": "2027-01-24T02:00:00Z",
+  "youtube": "K4PZGVMR95I",
+  "glow": "40,90,220"
+ },
+ {
   "slug": "cinderella-man",
   "series": "history",
   "film": "Cinderella Man",
@@ -977,6 +1027,106 @@
   "title": "Cinderella Man: What Was Real? James Braddock vs Max Baer",
   "public": "2027-01-24T20:00:00Z",
   "youtube": "oCx_XP8Wytw",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-tomorrow-war-ep29",
+  "series": "science",
+  "film": "The Tomorrow War",
+  "hook": "Frozen alive for centuries?",
+  "title": "The Tomorrow War: Could Life Survive Frozen in Ice? The Real Science",
+  "public": "2027-01-25T02:00:00Z",
+  "youtube": "-g52KhodIyU",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "richard-jewell",
+  "series": "history",
+  "film": "Richard Jewell",
+  "hook": "From hero to suspect?",
+  "title": "Richard Jewell: What Was Real? The True Story of the Olympic Bombing",
+  "public": "2027-01-25T20:00:00Z",
+  "youtube": "ZlNAqmDu2II",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-creator-ep14",
+  "series": "science",
+  "film": "The Creator",
+  "hook": "Can a machine be conscious?",
+  "title": "The Creator: Could a Machine Really Be Conscious? The Real Science",
+  "public": "2027-01-26T02:00:00Z",
+  "youtube": "x_La_HfjFpg",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "the-offer",
+  "series": "history",
+  "film": "The Offer",
+  "hook": "One word they banned?",
+  "title": "The Offer: Did the Mob Really Make a Deal Over The Godfather? The True History",
+  "public": "2027-01-26T20:00:00Z",
+  "youtube": "xd1d72i8Jcc",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "predator-badlands-ep50",
+  "series": "science",
+  "film": "Predator Badlands",
+  "hook": "A head that grows back?",
+  "title": "Predator: Badlands: Could a Monster Really Regrow Its Head? The Real Science",
+  "public": "2027-01-27T02:00:00Z",
+  "youtube": "mnDwSh-KkpQ",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "gran-turismo",
+  "series": "history",
+  "film": "Gran Turismo",
+  "hook": "The crash was real?",
+  "title": "Gran Turismo: Did the Crash Really Happen Before Le Mans? The True History",
+  "public": "2027-01-27T20:00:00Z",
+  "youtube": "by1Zj6MselQ",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "disclosure-day-ep12",
+  "series": "science",
+  "film": "Disclosure Day",
+  "hook": "Could they hide aliens?",
+  "title": "Disclosure Day: Could a UFO Cover Up Really Last 79 Years? The Real Science",
+  "public": "2027-01-28T02:00:00Z",
+  "youtube": "Z_dswheDum8",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "the-rookie",
+  "series": "history",
+  "film": "The Rookie",
+  "hook": "A teacher in the majors?",
+  "title": "The Rookie: Did a 35 Year Old Teacher Really Make the Majors? The True History",
+  "public": "2027-01-28T20:00:00Z",
+  "youtube": "edAmLNpcAmo",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "man-of-tomorrow-ep51",
+  "series": "science",
+  "film": "Man of Tomorrow",
+  "hook": "Powered by sunlight?",
+  "title": "Man of Tomorrow: Could Superman Really Run on Sunlight? The Real Science",
+  "public": "2027-01-29T02:00:00Z",
+  "youtube": "FSua45Df52I",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "tombstone",
+  "series": "history",
+  "film": "Tombstone",
+  "hook": "Over in thirty seconds?",
+  "title": "Tombstone: Did Doc Holliday Really Kill Johnny Ringo? The True History",
+  "public": "2027-01-29T20:00:00Z",
+  "youtube": "PgAZa6vG7ZE",
   "glow": "200,130,50"
  },
  {
@@ -1016,156 +1166,6 @@
   "hook": "College kids beat the Soviets?",
   "title": "Miracle: What Was Real? The True Story of the Miracle on Ice",
   "public": "2027-02-07T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "severance-ep36",
-  "series": "science",
-  "film": "Severance",
-  "hook": "Can work wipe your memory?",
-  "title": "Severance: Can Your Memory Really Be Split in Two? The Real Science",
-  "public": "2027-02-24T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "silo-ep26",
-  "series": "science",
-  "film": "Silo",
-  "hook": "Generations underground?",
-  "title": "Silo: Could People Really Live Sealed Underground? The Real Science",
-  "public": "2027-02-26T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "dark-ep38",
-  "series": "science",
-  "film": "Dark",
-  "hook": "Can time loop?",
-  "title": "Dark: Could a Time Loop Really Work? The Real Science",
-  "public": "2027-02-28T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "dark-matter-ep2",
-  "series": "science",
-  "film": "Dark Matter",
-  "hook": "Doors to other worlds?",
-  "title": "Dark Matter: Could You Really Walk Into Another World? The Real Science",
-  "public": "2027-03-02T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "fallout-ep45",
-  "series": "science",
-  "film": "Fallout",
-  "hook": "Alive 219 years later?",
-  "title": "Fallout: Could a Ghoul Really Survive Radiation? The Real Science",
-  "public": "2027-03-04T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "the-tomorrow-war-ep29",
-  "series": "science",
-  "film": "The Tomorrow War",
-  "hook": "Frozen alive for centuries?",
-  "title": "The Tomorrow War: Could Life Survive Frozen in Ice? The Real Science",
-  "public": "2027-03-06T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "richard-jewell",
-  "series": "history",
-  "film": "Richard Jewell",
-  "hook": "From hero to suspect?",
-  "title": "Richard Jewell: What Was Real? The True Story of the Olympic Bombing",
-  "public": "2027-03-07T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "the-creator-ep14",
-  "series": "science",
-  "film": "The Creator",
-  "hook": "Can a machine be conscious?",
-  "title": "The Creator: Could a Machine Really Be Conscious? The Real Science",
-  "public": "2027-03-08T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "the-offer",
-  "series": "history",
-  "film": "The Offer",
-  "hook": "One word they banned?",
-  "title": "The Offer: Did the Mob Really Make a Deal Over The Godfather? The True History",
-  "public": "2027-03-09T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "predator-badlands-ep50",
-  "series": "science",
-  "film": "Predator Badlands",
-  "hook": "A head that grows back?",
-  "title": "Predator: Badlands: Could a Monster Really Regrow Its Head? The Real Science",
-  "public": "2027-03-10T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "gran-turismo",
-  "series": "history",
-  "film": "Gran Turismo",
-  "hook": "The crash was real?",
-  "title": "Gran Turismo: Did the Crash Really Happen Before Le Mans? The True History",
-  "public": "2027-03-11T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "disclosure-day-ep12",
-  "series": "science",
-  "film": "Disclosure Day",
-  "hook": "Could they hide aliens?",
-  "title": "Disclosure Day: Could a UFO Cover Up Really Last 79 Years? The Real Science",
-  "public": "2027-03-12T20:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "the-rookie",
-  "series": "history",
-  "film": "The Rookie",
-  "hook": "A teacher in the majors?",
-  "title": "The Rookie: Did a 35 Year Old Teacher Really Make the Majors? The True History",
-  "public": "2027-03-13T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "man-of-tomorrow-ep51",
-  "series": "science",
-  "film": "Man of Tomorrow",
-  "hook": "Powered by sunlight?",
-  "title": "Man of Tomorrow: Could Superman Really Run on Sunlight? The Real Science",
-  "public": "2027-03-14T19:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "tombstone",
-  "series": "history",
-  "film": "Tombstone",
-  "hook": "Over in thirty seconds?",
-  "title": "Tombstone: Did Doc Holliday Really Kill Johnny Ringo? The True History",
-  "public": "2027-03-15T19:00:00Z",
   "youtube": "",
   "glow": "200,130,50"
  },
