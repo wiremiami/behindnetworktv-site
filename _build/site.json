@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-feed-music",
+   "series": "music",
+   "film": "The Feed",
+   "hook": "Official music video",
+   "glow": "255,180,40",
+   "public": "2026-12-17T02:15:00Z",
+   "youtube": "liitKITDvpg"
+  },
+  {
    "slug": "inception",
    "series": "science",
    "film": "Inception",

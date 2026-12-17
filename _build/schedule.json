@@ -80,6 +80,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "the-feed-music",
+  "series": "music",
+  "film": "The Feed",
+  "hook": "Official music video",
+  "title": "The Feed (Official Music Video) | The Behind Network",
+  "public": "2026-12-17T02:15:00Z",
+  "youtube": "liitKITDvpg",
+  "glow": "255,180,40"
+ },
+ {
   "slug": "fantastic-four-origins",
   "series": "origins",
   "film": "Fantastic Four",
@@ -198,16 +208,6 @@
   "public": "2026-12-21T02:00:00Z",
   "youtube": "d-o9GGiYoIU",
   "glow": "40,90,220"
- },
- {
-  "slug": "the-feed-music",
-  "series": "music",
-  "film": "The Feed",
-  "hook": "Official music video",
-  "title": "The Feed (Official Music Video) | The Behind Network",
-  "public": "2026-12-17T02:15:00Z",
-  "youtube": "liitKITDvpg",
-  "glow": "255,180,40"
  },
  {
   "slug": "sentry-origins",
@@ -384,9 +384,9 @@
   "series": "origins",
   "film": "Falcon",
   "hook": "Every comic book origin of Falcon",
-  "title": "",
+  "title": "Falcon: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2026-12-26T17:00:00Z",
-  "youtube": "",
+  "youtube": "XUxkvoov9JU",
   "glow": "200,45,60"
  },
  {
@@ -414,9 +414,9 @@
   "series": "origins",
   "film": "Ant-Man",
   "hook": "Every comic book origin of Ant-Man",
-  "title": "",
+  "title": "Ant-Man: Marvel Rewrote His Origin 4 Times. Every Version Explained",
   "public": "2026-12-27T17:00:00Z",
-  "youtube": "",
+  "youtube": "21qm_6xtXRA",
   "glow": "200,45,60"
  },
  {
@@ -444,9 +444,9 @@
   "series": "origins",
   "film": "The Thing",
   "hook": "Every comic book origin of The Thing",
-  "title": "",
+  "title": "The Thing: Marvel Rewrote His Origin 6 Times. Every Version Explained",
   "public": "2026-12-28T17:00:00Z",
-  "youtube": "",
+  "youtube": "a8OjlfPnCZ8",
   "glow": "200,45,60"
  },
  {
@@ -474,9 +474,9 @@
   "series": "origins",
   "film": "Invisible Woman",
   "hook": "Every comic book origin of Invisible Woman",
-  "title": "",
+  "title": "Invisible Woman: Marvel Rewrote Her Origin 6 Times. Every Version Explained",
   "public": "2026-12-29T17:00:00Z",
-  "youtube": "",
+  "youtube": "ObXtCzSnrHg",
   "glow": "200,45,60"
  },
  {
@@ -504,9 +504,9 @@
   "series": "origins",
   "film": "Human Torch",
   "hook": "Every comic book origin of Human Torch",
-  "title": "",
+  "title": "Human Torch: Marvel Rewrote His Origin 8 Times. Every Version Explained",
   "public": "2026-12-30T17:00:00Z",
-  "youtube": "",
+  "youtube": "fPufUU5FF20",
   "glow": "200,45,60"
  },
  {
@@ -534,9 +534,9 @@
   "series": "origins",
   "film": "Beast",
   "hook": "Every comic book origin of Beast",
-  "title": "",
+  "title": "Beast: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2026-12-31T17:00:00Z",
-  "youtube": "",
+  "youtube": "-GZxcneDwAQ",
   "glow": "200,45,60"
  },
  {
