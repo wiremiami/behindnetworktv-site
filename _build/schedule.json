@@ -244,9 +244,9 @@
   "series": "origins",
   "film": "Wolverine",
   "hook": "Every comic book origin of Wolverine",
-  "title": "",
+  "title": "Wolverine: Marvel Rewrote His Origin 10 Times. Every Version Explained",
   "public": "2026-12-22T17:00:00Z",
-  "youtube": "",
+  "youtube": "PfNDtwCeGdY",
   "glow": "200,45,60"
  },
  {
@@ -274,9 +274,9 @@
   "series": "origins",
   "film": "Spider-Man",
   "hook": "Every comic book origin of Spider-Man",
-  "title": "",
+  "title": "Spider-Man: Marvel Rewrote His Origin 5 Times. Every Version Explained",
   "public": "2026-12-23T17:00:00Z",
-  "youtube": "",
+  "youtube": "-ngrX-R8HNs",
   "glow": "200,45,60"
  },
  {
@@ -304,9 +304,9 @@
   "series": "origins",
   "film": "Cyclops",
   "hook": "Every comic book origin of Cyclops",
-  "title": "",
+  "title": "Cyclops: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2026-12-24T17:00:00Z",
-  "youtube": "",
+  "youtube": "pGUQUlOmyN0",
   "glow": "200,45,60"
  },
  {
@@ -337,6 +337,16 @@
   "title": "",
   "public": "2026-12-25T17:00:00Z",
   "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
+  "slug": "the-winter-soldier-origins",
+  "series": "origins",
+  "film": "The Winter Soldier",
+  "hook": "Marvel Rewrote His Origin 6 Times. Every Version Explained",
+  "title": "The Winter Soldier: Marvel Rewrote His Origin 6 Times. Every Version Explained",
+  "public": "2026-12-25T17:00:00Z",
+  "youtube": "qctiZtY1dis",
   "glow": "200,45,60"
  },
  {
@@ -1150,6 +1160,36 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "the-northman",
+  "series": "history",
+  "film": "The Northman",
+  "hook": "Were the raids real?",
+  "title": "The Northman: Was Amleth a Real Viking Prince? The True History",
+  "public": "2027-01-30T20:00:00Z",
+  "youtube": "D2IYoDLephE",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-boroughs-ep24",
+  "series": "science",
+  "film": "The Boroughs",
+  "hook": "Young blood, young brain?",
+  "title": "The Boroughs: Could Young Blood Really Keep You Young? The Real Science",
+  "public": "2027-01-31T02:00:00Z",
+  "youtube": "MJRIr3Zn7YQ",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "amadeus",
+  "series": "history",
+  "film": "Amadeus",
+  "hook": "Did Salieri kill Mozart?",
+  "title": "Amadeus: Did Salieri Really Kill Mozart? The True History",
+  "public": "2027-01-31T20:00:00Z",
+  "youtube": "7hLctfEZ-s0",
+  "glow": "200,130,50"
+ },
+ {
   "slug": "immortal-beloved",
   "series": "history",
   "film": "Immortal Beloved",
@@ -1186,36 +1226,6 @@
   "hook": "College kids beat the Soviets?",
   "title": "Miracle: What Was Real? The True Story of the Miracle on Ice",
   "public": "2027-02-07T20:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "the-northman",
-  "series": "history",
-  "film": "The Northman",
-  "hook": "Were the raids real?",
-  "title": "The Northman: Was Amleth a Real Viking Prince? The True History",
-  "public": "2027-03-17T19:00:00Z",
-  "youtube": "",
-  "glow": "200,130,50"
- },
- {
-  "slug": "the-boroughs-ep24",
-  "series": "science",
-  "film": "The Boroughs",
-  "hook": "Young blood, young brain?",
-  "title": "The Boroughs: Could Young Blood Really Keep You Young? The Real Science",
-  "public": "2027-03-18T19:00:00Z",
-  "youtube": "",
-  "glow": "40,90,220"
- },
- {
-  "slug": "amadeus",
-  "series": "history",
-  "film": "Amadeus",
-  "hook": "Did Salieri kill Mozart?",
-  "title": "Amadeus: Did Salieri Really Kill Mozart? The True History",
-  "public": "2027-03-19T19:00:00Z",
   "youtube": "",
   "glow": "200,130,50"
  },
