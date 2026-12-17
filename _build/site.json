@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "fantastic-four-origins",
+   "series": "origins",
+   "film": "Fantastic Four",
+   "hook": "Who really caused the cosmic rays?",
+   "glow": "200,45,60",
+   "public": "2026-12-17T17:00:00Z",
+   "youtube": "Hf2DZUjX3Lc"
+  },
+  {
    "slug": "the-feed-music",
    "series": "music",
    "film": "The Feed",
