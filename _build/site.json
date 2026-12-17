@@ -46,6 +46,14 @@
    "line": "What happened after the cameras left the 20/20 story.",
    "playlist": "https://www.youtube.com/playlist?list=PLRwzHv6l0s34",
    "glow": "150,90,255"
+  },
+  {
+   "id": "music",
+   "name": "Behind Network Music",
+   "short": "Music",
+   "line": "Original songs and music videos from The Behind Network.",
+   "playlist": "https://www.youtube.com/playlist?list=PLY43U5tnJTrc",
+   "glow": "255,180,40"
   }
  ],
  "episodes": [
