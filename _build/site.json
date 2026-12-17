@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "braveheart",
+   "series": "history",
+   "film": "Braveheart",
+   "hook": "Did he really shout Freedom?",
+   "glow": "200,130,50",
+   "public": "2026-12-17T20:00:00Z",
+   "youtube": "TAMWB9uKETg"
+  },
+  {
    "slug": "fantastic-four-origins",
    "series": "origins",
    "film": "Fantastic Four",
