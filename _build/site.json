@@ -50,6 +50,15 @@
  ],
  "episodes": [
   {
+   "slug": "inception",
+   "series": "science",
+   "film": "Inception",
+   "hook": "Years inside a dream?",
+   "glow": "40,90,220",
+   "public": "2026-12-17T02:00:00Z",
+   "youtube": "g8BjPDzVMXU"
+  },
+  {
    "slug": "the-martian",
    "series": "science",
    "film": "The Martian",
