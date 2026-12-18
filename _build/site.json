@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "magneto-origins",
+   "series": "origins",
+   "film": "Magneto",
+   "hook": "Eleven versions of Magneto",
+   "glow": "200,45,60",
+   "public": "2026-12-18T17:00:00Z",
+   "youtube": "pCJNqtq1YG4"
+  },
+  {
    "slug": "goodfellas",
    "series": "history",
    "film": "Goodfellas",
