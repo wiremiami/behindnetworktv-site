@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "goodfellas",
+   "series": "history",
+   "film": "Goodfellas",
+   "hook": "Did Jimmy kill his crew?",
+   "glow": "200,130,50",
+   "public": "2026-12-18T02:00:00Z",
+   "youtube": "ptSBCzvqHrQ"
+  },
+  {
    "slug": "braveheart",
    "series": "history",
    "film": "Braveheart",
