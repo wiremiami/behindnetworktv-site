@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "jurassic-park",
+   "series": "science",
+   "film": "Jurassic Park",
+   "hook": "Dinosaur DNA from amber?",
+   "glow": "40,90,220",
+   "public": "2026-12-18T20:00:00Z",
+   "youtube": "RX1PcD_sS34"
+  },
+  {
    "slug": "magneto-origins",
    "series": "origins",
    "film": "Magneto",
