@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "back-to-the-future-ep49",
+   "series": "science",
+   "film": "Back to the Future",
+   "hook": "Why 88 miles per hour?",
+   "glow": "40,90,220",
+   "public": "2026-12-19T02:00:00Z",
+   "youtube": "d0mnE_BJYr8"
+  },
+  {
    "slug": "jurassic-park",
    "series": "science",
    "film": "Jurassic Park",
