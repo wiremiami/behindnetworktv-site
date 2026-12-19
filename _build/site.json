@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "schindlers-list",
+   "series": "history",
+   "film": "Schindler's List",
+   "hook": "Bribed out of Auschwitz?",
+   "glow": "200,130,50",
+   "public": "2026-12-19T20:00:00Z",
+   "youtube": "5sNKdVgTGms"
+  },
+  {
    "slug": "back-to-the-future-ep49",
    "series": "science",
    "film": "Back to the Future",
