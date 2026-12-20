@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-matrix",
+   "series": "science",
+   "film": "The Matrix",
+   "hook": "Human batteries?",
+   "glow": "40,90,220",
+   "public": "2026-12-20T20:00:00Z",
+   "youtube": "3viDn32kv48"
+  },
+  {
    "slug": "forrest-gump",
    "series": "history",
    "film": "Forrest Gump",
