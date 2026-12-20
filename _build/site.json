@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "forrest-gump",
+   "series": "history",
+   "film": "Forrest Gump",
+   "hook": "Was the doorway real?",
+   "glow": "200,130,50",
+   "public": "2026-12-20T02:00:00Z",
+   "youtube": "1GfI5I5GZuk"
+  },
+  {
    "slug": "schindlers-list",
    "series": "history",
    "film": "Schindler's List",
