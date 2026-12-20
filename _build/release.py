@@ -94,7 +94,7 @@ def is_public(vid):
         return None
 
 
-def merge_ids(sched, items, series):
+def merge_ids(sched, items, series, on_site=()):
     """Fold YouTube ids from WIRE Media into schedule.json. Each item: title (the YouTube title), youtube (id),
     public (UTC publish time), series (the WIRE Media playlist key). Returns the films whose entry changed."""
     out = []
@@ -103,6 +103,19 @@ def merge_ids(sched, items, series):
         if sid not in series or not vid or not title:
             continue
         v = {'id': vid, 'title': title}
+        if any(e['series'] == sid and e.get('youtube') == vid for e in sched):
+            pass
+        else:
+            # a re-upload (same series, same exact title, new id): an entry not yet released moves to the new id now;
+            # one already on the site moves only when the new copy is public (main(), section 2)
+            same = [e for e in sched if e['series'] == sid and e.get('youtube') and e.get('title')
+                    and norm(e['title']) == norm(title)]
+            if any(e['youtube'] in on_site for e in same):
+                continue
+            if same:
+                e = same[0]
+                e.setdefault('replaced', []).append(e['youtube'])
+                e['youtube'] = ''
         cand = [e for e in sched if e['series'] == sid and (e.get('youtube') in ('', None, vid)) and score(e | {'youtube': ''}, v)]
         ep = max(cand, key=lambda e: (score(e | {'youtube': ''}, v), -abs((when(e['public']) - when(it.get('public') or e['public'])).total_seconds())), default=None)
         if ep is None:
@@ -178,7 +191,7 @@ def main():
     ids = os.environ.get('RELEASE_IDS', '').strip()
     if '--ids' in sys.argv:
         ids = open(sys.argv[sys.argv.index('--ids') + 1]).read()
-    synced = merge_ids(sched, json.loads(ids), series) if ids else []
+    synced = merge_ids(sched, json.loads(ids), series, have_vid) if ids else []
     if synced:
         print('youtube ids from WIRE Media for:', ', '.join(synced))
 
