@@ -94,7 +94,7 @@ def is_public(vid):
         return None
 
 
-def merge_ids(sched, items, series):
+def merge_ids(sched, items, series, on_site=()):
     """Fold YouTube ids from WIRE Media into schedule.json. Each item: title (the YouTube title), youtube (id),
     public (UTC publish time), series (the WIRE Media playlist key). Returns the films whose entry changed."""
     out = []
@@ -103,6 +103,19 @@ def merge_ids(sched, items, series):
         if sid not in series or not vid or not title:
             continue
         v = {'id': vid, 'title': title}
+        if any(e['series'] == sid and e.get('youtube') == vid for e in sched):
+            pass
+        else:
+            # a re-upload (same series, same exact title, new id): an entry not yet released moves to the new id now;
+            # one already on the site moves only when the new copy is public (main(), section 2)
+            same = [e for e in sched if e['series'] == sid and e.get('youtube') and e.get('title')
+                    and norm(e['title']) == norm(title)]
+            if any(e['youtube'] in on_site for e in same):
+                continue
+            if same:
+                e = same[0]
+                e.setdefault('replaced', []).append(e['youtube'])
+                e['youtube'] = ''
         cand = [e for e in sched if e['series'] == sid and (e.get('youtube') in ('', None, vid)) and score(e | {'youtube': ''}, v)]
         ep = max(cand, key=lambda e: (score(e | {'youtube': ''}, v), -abs((when(e['public']) - when(it.get('public') or e['public'])).total_seconds())), default=None)
         if ep is None:
@@ -178,7 +191,7 @@ def main():
     ids = os.environ.get('RELEASE_IDS', '').strip()
     if '--ids' in sys.argv:
         ids = open(sys.argv[sys.argv.index('--ids') + 1]).read()
-    synced = merge_ids(sched, json.loads(ids), series) if ids else []
+    synced = merge_ids(sched, json.loads(ids), series, have_vid) if ids else []
     if synced:
         print('youtube ids from WIRE Media for:', ', '.join(synced))
 
@@ -200,6 +213,10 @@ def main():
     fresh = [v for v in public.values() if v['id'] not in have_vid]
 
     added, used = [], set()
+    resched = False   # schedule.json changed here (a re-upload took a new id)
+
+    def same_title(e, v):
+        return bool(e.get('title')) and norm(e['title']) == norm(v['title'])
 
     def add(entry, v):
         if not images(entry['slug'], v['id']):
@@ -248,10 +265,34 @@ def main():
         sid = vid_series.get(v['id'])
         if not sid or v['id'] in used or is_short(v):
             continue
-        # a scheduled episode that is not due yet but is already public (released early)
-        ep = max((e for e in sched if e['series'] == sid and e['slug'] not in have_slug and score(e, v)),
-                 key=lambda e: score(e, v), default=None)
+        # a re-upload of an episode already on the site: same series and exactly the same YouTube title, new id
+        # (a finished episode re-uploaded with a fix, e.g. the Dec 2026 logo fix; the old copy is unlisted). The site
+        # entry and its schedule entry move to the new id; go/<old id>/ stays, so old links still play.
+        prev = next((e for e in sched if e['series'] == sid and e.get('youtube') and e['youtube'] != v['id']
+                     and e['youtube'] in have_vid and same_title(e, v)), None)
+        if prev:
+            on_site = next((x for x in site['episodes'] if x.get('youtube') == prev['youtube']), None)
+            if on_site and images(on_site['slug'], v['id']):
+                added.append(f"{on_site['film']} re-upload ({prev['youtube']} -> {v['id']})")
+                prev.setdefault('replaced', []).append(prev['youtube'])
+                on_site['youtube'] = prev['youtube'] = v['id']
+                have_vid.add(v['id']); used.add(v['id'])
+                resched = True
+            else:
+                print('re-upload waits (no thumbnail yet):', v['title'], v['id'])
+            continue
+        # a scheduled episode that is not due yet but is already public (released early), or one whose first upload
+        # was replaced before it went public (same exact title, new id)
+        def fit(e):
+            s = score(e, v)
+            return s or (900 if e.get('youtube') and e['youtube'] != v['id'] and e['youtube'] not in have_vid and same_title(e, v) else 0)
+        ep = max((e for e in sched if e['series'] == sid and e['slug'] not in have_slug and fit(e)),
+                 key=fit, default=None)
         if ep:
+            if ep.get('youtube') and ep['youtube'] != v['id']:
+                ep.setdefault('replaced', []).append(ep['youtube'])
+                ep['youtube'] = v['id']
+                resched = True
             add({k: ep[k] for k in ('slug', 'series', 'film', 'hook', 'glow')} | {'public': v['published']}, v)
             continue
         film, _, rest = v['title'].partition(':')
@@ -274,7 +315,7 @@ def main():
         json.dump(sched, open(os.path.join(B, 'schedule.json'), 'w'), indent=1, ensure_ascii=False)
         print('schedule updated, nothing new on the site')
     elif changed:
-        if synced:
+        if synced or resched:
             json.dump(sched, open(os.path.join(B, 'schedule.json'), 'w'), indent=1, ensure_ascii=False)
         json.dump(site, open(os.path.join(B, 'site.json'), 'w'), indent=1, ensure_ascii=False)
         subprocess.run([sys.executable, os.path.join(B, 'build_dark.py'), os.path.join(B, 'site.json'), os.path.join(ROOT, 'index.html')], check=True)
