@@ -20,16 +20,6 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "doctor-doom-origins",
-  "series": "origins",
-  "film": "Doctor Doom",
-  "hook": "Nine versions of Victor von Doom",
-  "title": "Doctor Doom: Marvel Rewrote His Origin 9 Times. Every Version Explained",
-  "public": "2026-12-15T17:00:00Z",
-  "youtube": "qBY6ks-2w3U",
-  "glow": "200,45,60"
- },
- {
   "slug": "saving-private-ryan",
   "series": "history",
   "film": "Saving Private Ryan",
@@ -150,16 +140,6 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "captain-america-origins",
-  "series": "origins",
-  "film": "Captain America",
-  "hook": "9 rewrites. 1 shield.",
-  "title": "Captain America: Marvel Rewrote Him 9 Times. Every Version Explained",
-  "public": "2026-12-19T17:00:00Z",
-  "youtube": "7rL9NtUY6bk",
-  "glow": "200,45,60"
- },
- {
   "slug": "schindlers-list",
   "series": "history",
   "film": "Schindler's List",
@@ -180,13 +160,13 @@
   "glow": "200,130,50"
  },
  {
-  "slug": "professor-x-origins",
+  "slug": "doctor-doom-origins",
   "series": "origins",
-  "film": "Professor X",
-  "hook": "Every comic book origin of Professor X",
-  "title": "Professor X: Marvel Rewrote His Origin 10 Times. Every Version Explained",
+  "film": "Doctor Doom",
+  "hook": "Nine versions of Victor von Doom",
+  "title": "Doctor Doom: Marvel Rewrote His Origin 9 Times. Every Version Explained",
   "public": "2026-12-20T17:00:00Z",
-  "youtube": "AndpPbU5-1g",
+  "youtube": "WGBEzfOWGPw",
   "glow": "200,45,60"
  },
  {
@@ -210,23 +190,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "sentry-origins",
+  "slug": "captain-america-origins",
   "series": "origins",
-  "film": "Sentry",
-  "hook": "Every comic book origin of Sentry",
-  "title": "",
+  "film": "Captain America",
+  "hook": "9 rewrites. 1 shield.",
+  "title": "Captain America: Marvel Rewrote Him 9 Times. Every Version Explained",
   "public": "2026-12-21T17:00:00Z",
-  "youtube": "",
-  "glow": "200,45,60"
- },
- {
-  "slug": "the-sentry-origins",
-  "series": "origins",
-  "film": "The Sentry",
-  "hook": "Marvel Faked His History. Every Version Explained",
-  "title": "The Sentry: Marvel Faked His History. Every Version Explained",
-  "public": "2026-12-21T17:00:00Z",
-  "youtube": "Pvo1aDx9r_U",
+  "youtube": "uYZOLDSSLzE",
   "glow": "200,45,60"
  },
  {
@@ -250,13 +220,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "wolverine-origins",
+  "slug": "professor-x-origins",
   "series": "origins",
-  "film": "Wolverine",
-  "hook": "Every comic book origin of Wolverine",
-  "title": "Wolverine: Marvel Rewrote His Origin 10 Times. Every Version Explained",
+  "film": "Professor X",
+  "hook": "Every comic book origin of Professor X",
+  "title": "Professor X: Marvel Rewrote His Origin 10 Times. Every Version Explained",
   "public": "2026-12-22T17:00:00Z",
-  "youtube": "PfNDtwCeGdY",
+  "youtube": "b6PNK1WNsSQ",
   "glow": "200,45,60"
  },
  {
@@ -280,13 +250,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "spider-man-origins",
+  "slug": "the-sentry-origins",
   "series": "origins",
-  "film": "Spider-Man",
-  "hook": "Every comic book origin of Spider-Man",
-  "title": "Spider-Man: Marvel Rewrote His Origin 5 Times. Every Version Explained",
+  "film": "The Sentry",
+  "hook": "Marvel Faked His History. Every Version Explained",
+  "title": "The Sentry: Marvel Faked His History. Every Version Explained",
   "public": "2026-12-23T17:00:00Z",
-  "youtube": "-ngrX-R8HNs",
+  "youtube": "dUmv4_AIEko",
   "glow": "200,45,60"
  },
  {
@@ -310,13 +280,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "cyclops-origins",
+  "slug": "wolverine-origins",
   "series": "origins",
-  "film": "Cyclops",
-  "hook": "Every comic book origin of Cyclops",
-  "title": "Cyclops: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "film": "Wolverine",
+  "hook": "Every comic book origin of Wolverine",
+  "title": "Wolverine: Marvel Rewrote His Origin 10 Times. Every Version Explained",
   "public": "2026-12-24T17:00:00Z",
-  "youtube": "pGUQUlOmyN0",
+  "youtube": "dvLVz6Anf9Q",
   "glow": "200,45,60"
  },
  {
@@ -340,23 +310,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "winter-soldier-origins",
+  "slug": "spider-man-origins",
   "series": "origins",
-  "film": "Winter Soldier",
-  "hook": "Every comic book origin of Winter Soldier",
-  "title": "",
+  "film": "Spider-Man",
+  "hook": "Every comic book origin of Spider-Man",
+  "title": "Spider-Man: Marvel Rewrote His Origin 5 Times. Every Version Explained",
   "public": "2026-12-25T17:00:00Z",
-  "youtube": "",
-  "glow": "200,45,60"
- },
- {
-  "slug": "the-winter-soldier-origins",
-  "series": "origins",
-  "film": "The Winter Soldier",
-  "hook": "Marvel Rewrote His Origin 6 Times. Every Version Explained",
-  "title": "The Winter Soldier: Marvel Rewrote His Origin 6 Times. Every Version Explained",
-  "public": "2026-12-25T17:00:00Z",
-  "youtube": "qctiZtY1dis",
+  "youtube": "ltHcdF_8dxg",
   "glow": "200,45,60"
  },
  {
@@ -380,13 +340,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "falcon-origins",
+  "slug": "cyclops-origins",
   "series": "origins",
-  "film": "Falcon",
-  "hook": "Every comic book origin of Falcon",
-  "title": "Falcon: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "film": "Cyclops",
+  "hook": "Every comic book origin of Cyclops",
+  "title": "Cyclops: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2026-12-26T17:00:00Z",
-  "youtube": "XUxkvoov9JU",
+  "youtube": "6FcUJvUmhZQ",
   "glow": "200,45,60"
  },
  {
@@ -410,13 +370,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "ant-man-origins",
+  "slug": "the-winter-soldier-origins",
   "series": "origins",
-  "film": "Ant-Man",
-  "hook": "Every comic book origin of Ant-Man",
-  "title": "Ant-Man: Marvel Rewrote His Origin 4 Times. Every Version Explained",
+  "film": "The Winter Soldier",
+  "hook": "Marvel Rewrote His Origin 6 Times. Every Version Explained",
+  "title": "The Winter Soldier: Marvel Rewrote His Origin 6 Times. Every Version Explained",
   "public": "2026-12-27T17:00:00Z",
-  "youtube": "21qm_6xtXRA",
+  "youtube": "bUpFHSL5LW4",
   "glow": "200,45,60"
  },
  {
@@ -440,13 +400,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "the-thing-origins",
+  "slug": "falcon-origins",
   "series": "origins",
-  "film": "The Thing",
-  "hook": "Every comic book origin of The Thing",
-  "title": "The Thing: Marvel Rewrote His Origin 6 Times. Every Version Explained",
+  "film": "Falcon",
+  "hook": "Every comic book origin of Falcon",
+  "title": "Falcon: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2026-12-28T17:00:00Z",
-  "youtube": "a8OjlfPnCZ8",
+  "youtube": "",
   "glow": "200,45,60"
  },
  {
@@ -470,13 +430,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "invisible-woman-origins",
+  "slug": "ant-man-origins",
   "series": "origins",
-  "film": "Invisible Woman",
-  "hook": "Every comic book origin of Invisible Woman",
-  "title": "Invisible Woman: Marvel Rewrote Her Origin 6 Times. Every Version Explained",
+  "film": "Ant-Man",
+  "hook": "Every comic book origin of Ant-Man",
+  "title": "Ant-Man: Marvel Rewrote His Origin 4 Times. Every Version Explained",
   "public": "2026-12-29T17:00:00Z",
-  "youtube": "ObXtCzSnrHg",
+  "youtube": "",
   "glow": "200,45,60"
  },
  {
@@ -500,13 +460,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "human-torch-origins",
+  "slug": "the-thing-origins",
   "series": "origins",
-  "film": "Human Torch",
-  "hook": "Every comic book origin of Human Torch",
-  "title": "Human Torch: Marvel Rewrote His Origin 8 Times. Every Version Explained",
+  "film": "The Thing",
+  "hook": "Every comic book origin of The Thing",
+  "title": "The Thing: Marvel Rewrote His Origin 6 Times. Every Version Explained",
   "public": "2026-12-30T17:00:00Z",
-  "youtube": "fPufUU5FF20",
+  "youtube": "",
   "glow": "200,45,60"
  },
  {
@@ -530,13 +490,13 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "beast-origins",
+  "slug": "invisible-woman-origins",
   "series": "origins",
-  "film": "Beast",
-  "hook": "Every comic book origin of Beast",
-  "title": "Beast: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "film": "Invisible Woman",
+  "hook": "Every comic book origin of Invisible Woman",
+  "title": "Invisible Woman: Marvel Rewrote Her Origin 6 Times. Every Version Explained",
   "public": "2026-12-31T17:00:00Z",
-  "youtube": "-GZxcneDwAQ",
+  "youtube": "",
   "glow": "200,45,60"
  },
  {
@@ -560,11 +520,11 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "nightcrawler-origins",
+  "slug": "human-torch-origins",
   "series": "origins",
-  "film": "Nightcrawler",
-  "hook": "Every comic book origin of Nightcrawler",
-  "title": "",
+  "film": "Human Torch",
+  "hook": "Every comic book origin of Human Torch",
+  "title": "Human Torch: Marvel Rewrote His Origin 8 Times. Every Version Explained",
   "public": "2027-01-01T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
@@ -590,11 +550,11 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "doctor-strange-origins",
+  "slug": "beast-origins",
   "series": "origins",
-  "film": "Doctor Strange",
-  "hook": "Every comic book origin of Doctor Strange",
-  "title": "",
+  "film": "Beast",
+  "hook": "Every comic book origin of Beast",
+  "title": "Beast: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2027-01-02T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
@@ -620,14 +580,24 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "star-lord-origins",
+  "slug": "nightcrawler-origins",
   "series": "origins",
-  "film": "Star-Lord",
-  "hook": "Every comic book origin of Star-Lord",
-  "title": "",
+  "film": "Nightcrawler",
+  "hook": "Every comic book origin of Nightcrawler",
+  "title": "Nightcrawler: Marvel Rewrote His Origin 5 Times. Every Version Explained",
   "public": "2027-01-03T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
+ },
+ {
+  "slug": "heat",
+  "series": "history",
+  "film": "Heat",
+  "hook": "The coffee scene was real?",
+  "title": "Heat: What Was Real? The True Story of Neil McCauley",
+  "public": "2027-01-03T20:00:00Z",
+  "youtube": "LoGHbQkA4VU",
+  "glow": "200,130,50"
  },
  {
   "slug": "godzilla-minus-zero-ep5",
@@ -640,11 +610,11 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "hawkeye-origins",
+  "slug": "doctor-strange-origins",
   "series": "origins",
-  "film": "Hawkeye",
-  "hook": "Every comic book origin of Hawkeye",
-  "title": "",
+  "film": "Doctor Strange",
+  "hook": "Every comic book origin of Doctor Strange",
+  "title": "Doctor Strange: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2027-01-04T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
@@ -670,6 +640,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "star-lord-origins",
+  "series": "origins",
+  "film": "Star-Lord",
+  "hook": "Every comic book origin of Star-Lord",
+  "title": "Star-Lord: Marvel Rewrote His Origin 9 Times. Every Version Explained",
+  "public": "2027-01-05T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "apocalypse-now",
   "series": "history",
   "film": "Apocalypse Now",
@@ -688,6 +668,16 @@
   "public": "2027-01-06T02:00:00Z",
   "youtube": "C7umldgBT0E",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "hawkeye-origins",
+  "series": "origins",
+  "film": "Hawkeye",
+  "hook": "Every comic book origin of Hawkeye",
+  "title": "Hawkeye: Marvel Rewrote His Origin 8 Times. Every Version Explained",
+  "public": "2027-01-06T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-last-samurai",
@@ -710,6 +700,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "black-panther-origins",
+  "series": "origins",
+  "film": "Black Panther",
+  "hook": "Every comic book origin of Black Panther",
+  "title": "Black Panther: Marvel Rewrote His Origin 8 Times. Every Version Explained",
+  "public": "2027-01-07T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "remember-the-titans",
   "series": "history",
   "film": "Remember the Titans",
@@ -728,6 +728,16 @@
   "public": "2027-01-08T02:00:00Z",
   "youtube": "FM_kKla75nc",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "namor-origins",
+  "series": "origins",
+  "film": "Namor",
+  "hook": "Every comic book origin of Namor",
+  "title": "Namor: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "public": "2027-01-08T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "rudy",
@@ -750,6 +760,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "gambit-origins",
+  "series": "origins",
+  "film": "Gambit",
+  "hook": "Every comic book origin of Gambit",
+  "title": "Gambit: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "public": "2027-01-09T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "42",
   "series": "history",
   "film": "42",
@@ -768,6 +788,16 @@
   "public": "2027-01-10T02:00:00Z",
   "youtube": "OVO74PYq9Rc",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "shang-chi-origins",
+  "series": "origins",
+  "film": "Shang-Chi",
+  "hook": "Every comic book origin of Shang-Chi",
+  "title": "Shang-Chi: Marvel Rewrote His Origin 5 Times. Every Version Explained",
+  "public": "2027-01-10T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "moneyball",
@@ -790,6 +820,26 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "black-widow-origins",
+  "series": "origins",
+  "film": "Black Widow",
+  "hook": "Every comic book origin of Black Widow",
+  "title": "Black Widow: Marvel Rewrote Her Origin 7 Times. Every Version Explained",
+  "public": "2027-01-11T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
+  "slug": "miracle",
+  "series": "history",
+  "film": "Miracle",
+  "hook": "College kids beat the Soviets?",
+  "title": "Miracle: What Was Real? The True Story of the Miracle on Ice",
+  "public": "2027-01-11T20:00:00Z",
+  "youtube": "8GgZOIBXQXs",
+  "glow": "200,130,50"
+ },
+ {
   "slug": "ghost-in-the-shell-ep15",
   "series": "science",
   "film": "Ghost in the Shell",
@@ -798,6 +848,16 @@
   "public": "2027-01-12T02:00:00Z",
   "youtube": "khpETi6HfV4",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "vision-origins",
+  "series": "origins",
+  "film": "Vision",
+  "hook": "Every comic book origin of Vision",
+  "title": "Vision: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "public": "2027-01-12T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-conjuring",
@@ -820,6 +880,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "silver-surfer-origins",
+  "series": "origins",
+  "film": "Silver Surfer",
+  "hook": "Every comic book origin of Silver Surfer",
+  "title": "Silver Surfer: Marvel Rewrote His Origin 8 Times. Every Version Explained",
+  "public": "2027-01-13T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "the-exorcist",
   "series": "history",
   "film": "The Exorcist",
@@ -838,6 +908,16 @@
   "public": "2027-01-14T02:00:00Z",
   "youtube": "dPffuteYsUw",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "daredevil-origins",
+  "series": "origins",
+  "film": "Daredevil",
+  "hook": "Every comic book origin of Daredevil",
+  "title": "Daredevil: Marvel Rewrote His Origin 5 Times. Every Version Explained",
+  "public": "2027-01-14T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-texas-chain-saw-massacre",
@@ -860,6 +940,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "punisher-origins",
+  "series": "origins",
+  "film": "Punisher",
+  "hook": "Every comic book origin of Punisher",
+  "title": "Punisher: Marvel Rewrote His Origin 8 Times. Every Version Explained",
+  "public": "2027-01-15T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "cocaine-bear",
   "series": "history",
   "film": "Cocaine Bear",
@@ -878,6 +968,16 @@
   "public": "2027-01-16T02:00:00Z",
   "youtube": "uior0KaoA6w",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "jessica-jones-origins",
+  "series": "origins",
+  "film": "Jessica Jones",
+  "hook": "Every comic book origin of Jessica Jones",
+  "title": "Jessica Jones: Marvel Rewrote Her Origin 4 Times. Every Version Explained",
+  "public": "2027-01-16T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "narcos",
@@ -900,6 +1000,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "luke-cage-origins",
+  "series": "origins",
+  "film": "Luke Cage",
+  "hook": "Every comic book origin of Luke Cage",
+  "title": "Luke Cage: Marvel Rewrote His Origin 9 Times. Every Version Explained",
+  "public": "2027-01-17T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "peaky-blinders",
   "series": "history",
   "film": "Peaky Blinders",
@@ -918,6 +1028,16 @@
   "public": "2027-01-18T02:00:00Z",
   "youtube": "rPdKdSii2qY",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "iron-fist-origins",
+  "series": "origins",
+  "film": "Iron Fist",
+  "hook": "Every comic book origin of Iron Fist",
+  "title": "Iron Fist: Marvel Rewrote His Origin 8 Times. Every Version Explained",
+  "public": "2027-01-18T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "shogun",
@@ -940,6 +1060,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "iron-man-origins",
+  "series": "origins",
+  "film": "Iron Man",
+  "hook": "Every comic book origin of Iron Man",
+  "title": "Iron Man: Marvel Rewrote His Origin 7 Times. Every Version Explained",
+  "public": "2027-01-19T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "game-of-thrones-red-wedding",
   "series": "history",
   "film": "Game of Thrones the Red Wedding",
@@ -958,6 +1088,16 @@
   "public": "2027-01-20T02:00:00Z",
   "youtube": "JQwnavtCmcc",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "hulk-origins",
+  "series": "origins",
+  "film": "Hulk",
+  "hook": "Every comic book origin of Hulk",
+  "title": "",
+  "public": "2027-01-20T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-greatest-showman",
@@ -980,6 +1120,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "jean-grey-origins",
+  "series": "origins",
+  "film": "Jean Grey",
+  "hook": "Every comic book origin of Jean Grey",
+  "title": "",
+  "public": "2027-01-21T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "i-tonya",
   "series": "history",
   "film": "I, Tonya",
@@ -1000,14 +1150,14 @@
   "glow": "40,90,220"
  },
  {
-  "slug": "heat",
-  "series": "history",
-  "film": "Heat",
-  "hook": "The coffee scene was real?",
-  "title": "Heat: What Was Real? The True Story of Neil McCauley",
-  "public": "2027-01-22T20:00:00Z",
+  "slug": "deadpool-origins",
+  "series": "origins",
+  "film": "Deadpool",
+  "hook": "Every comic book origin of Deadpool",
+  "title": "",
+  "public": "2027-01-22T17:00:00Z",
   "youtube": "",
-  "glow": "200,130,50"
+  "glow": "200,45,60"
  },
  {
   "slug": "into-the-wild",
@@ -1030,6 +1180,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "miles-morales-origins",
+  "series": "origins",
+  "film": "Miles Morales",
+  "hook": "Every comic book origin of Miles Morales",
+  "title": "",
+  "public": "2027-01-23T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "everest",
   "series": "history",
   "film": "Everest",
@@ -1048,6 +1208,16 @@
   "public": "2027-01-24T02:00:00Z",
   "youtube": "K4PZGVMR95I",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "spider-gwen-origins",
+  "series": "origins",
+  "film": "Spider-Gwen",
+  "hook": "Every comic book origin of Spider-Gwen",
+  "title": "",
+  "public": "2027-01-24T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "cinderella-man",
@@ -1070,6 +1240,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "venom-origins",
+  "series": "origins",
+  "film": "Venom",
+  "hook": "Every comic book origin of Venom",
+  "title": "",
+  "public": "2027-01-25T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "richard-jewell",
   "series": "history",
   "film": "Richard Jewell",
@@ -1088,6 +1268,16 @@
   "public": "2027-01-26T02:00:00Z",
   "youtube": "x_La_HfjFpg",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "captain-marvel-origins",
+  "series": "origins",
+  "film": "Captain Marvel",
+  "hook": "Every comic book origin of Captain Marvel",
+  "title": "",
+  "public": "2027-01-26T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-offer",
@@ -1110,6 +1300,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "ms-marvel-origins",
+  "series": "origins",
+  "film": "Ms. Marvel",
+  "hook": "Every comic book origin of Ms. Marvel",
+  "title": "",
+  "public": "2027-01-27T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "gran-turismo",
   "series": "history",
   "film": "Gran Turismo",
@@ -1128,6 +1328,16 @@
   "public": "2027-01-28T02:00:00Z",
   "youtube": "Z_dswheDum8",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "she-hulk-origins",
+  "series": "origins",
+  "film": "She-Hulk",
+  "hook": "Every comic book origin of She-Hulk",
+  "title": "",
+  "public": "2027-01-28T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "the-rookie",
@@ -1150,6 +1360,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "the-wasp-origins",
+  "series": "origins",
+  "film": "The Wasp",
+  "hook": "Every comic book origin of The Wasp",
+  "title": "",
+  "public": "2027-01-29T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "tombstone",
   "series": "history",
   "film": "Tombstone",
@@ -1170,6 +1390,16 @@
   "glow": "40,90,220"
  },
  {
+  "slug": "storm-origins",
+  "series": "origins",
+  "film": "Storm",
+  "hook": "Every comic book origin of Storm",
+  "title": "",
+  "public": "2027-01-30T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
+ },
+ {
   "slug": "the-northman",
   "series": "history",
   "film": "The Northman",
@@ -1188,6 +1418,16 @@
   "public": "2027-01-31T02:00:00Z",
   "youtube": "MJRIr3Zn7YQ",
   "glow": "40,90,220"
+ },
+ {
+  "slug": "rogue-origins",
+  "series": "origins",
+  "film": "Rogue",
+  "hook": "Every comic book origin of Rogue",
+  "title": "",
+  "public": "2027-01-31T17:00:00Z",
+  "youtube": "",
+  "glow": "200,45,60"
  },
  {
   "slug": "amadeus",
@@ -1287,16 +1527,6 @@
   "title": "The Odyssey: Was Troy Real? The True History",
   "public": "2027-02-05T02:00:00Z",
   "youtube": "-I3IzaJ7C3I",
-  "glow": "200,130,50"
- },
- {
-  "slug": "miracle",
-  "series": "history",
-  "film": "Miracle",
-  "hook": "College kids beat the Soviets?",
-  "title": "Miracle: What Was Real? The True Story of the Miracle on Ice",
-  "public": "2027-02-07T20:00:00Z",
-  "youtube": "",
   "glow": "200,130,50"
  }
 ]
