@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "jaws",
+   "series": "history",
+   "film": "Jaws",
+   "hook": "Quint's ship was real?",
+   "glow": "200,130,50",
+   "public": "2026-12-21T20:00:00Z",
+   "youtube": "-GMAY_pmbxg"
+  },
+  {
    "slug": "captain-america-origins",
    "series": "origins",
    "film": "Captain America",
