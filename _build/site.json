@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "captain-america-origins",
+   "series": "origins",
+   "film": "Captain America",
+   "hook": "9 rewrites. 1 shield.",
+   "glow": "200,45,60",
+   "public": "2026-12-21T17:00:00Z",
+   "youtube": "uYZOLDSSLzE"
+  },
+  {
    "slug": "star-wars-ep28",
    "series": "science",
    "film": "Star Wars",
