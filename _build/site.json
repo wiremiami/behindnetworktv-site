@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "dunkirk",
+   "series": "history",
+   "film": "Dunkirk",
+   "hook": "Little boats saved an army?",
+   "glow": "200,130,50",
+   "public": "2026-12-22T20:00:00Z",
+   "youtube": "60dR4Zo0qMo"
+  },
+  {
    "slug": "professor-x-origins",
    "series": "origins",
    "film": "Professor X",
