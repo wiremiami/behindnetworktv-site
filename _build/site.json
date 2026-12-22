@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "professor-x-origins",
+   "series": "origins",
+   "film": "Professor X",
+   "hook": "Every comic book origin of Professor X",
+   "glow": "200,45,60",
+   "public": "2026-12-22T17:00:00Z",
+   "youtube": "b6PNK1WNsSQ"
+  },
+  {
    "slug": "alien-ep27",
    "series": "science",
    "film": "Alien",
