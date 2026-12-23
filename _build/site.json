@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-sentry-origins",
+   "series": "origins",
+   "film": "The Sentry",
+   "hook": "Marvel Faked His History. Every Version Explained",
+   "glow": "200,45,60",
+   "public": "2026-12-23T17:00:00Z",
+   "youtube": "dUmv4_AIEko"
+  },
+  {
    "slug": "blade-runner-ep21",
    "series": "science",
    "film": "Blade Runner",
