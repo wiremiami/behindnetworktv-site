@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "hacksaw-ridge",
+   "series": "history",
+   "film": "Hacksaw Ridge",
+   "hook": "75 men, no rifle?",
+   "glow": "200,130,50",
+   "public": "2026-12-23T20:00:00Z",
+   "youtube": "ApwUyNwPSjI"
+  },
+  {
    "slug": "the-sentry-origins",
    "series": "origins",
    "film": "The Sentry",
