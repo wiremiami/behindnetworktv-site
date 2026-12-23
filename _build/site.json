@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "blade-runner-ep21",
+   "series": "science",
+   "film": "Blade Runner",
+   "hook": "Built to die at four?",
+   "glow": "40,90,220",
+   "public": "2026-12-23T02:00:00Z",
+   "youtube": "WioLw8nAUzI"
+  },
+  {
    "slug": "dunkirk",
    "series": "history",
    "film": "Dunkirk",
