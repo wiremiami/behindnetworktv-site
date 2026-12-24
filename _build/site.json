@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "wolverine-origins",
+   "series": "origins",
+   "film": "Wolverine",
+   "hook": "Every comic book origin of Wolverine",
+   "glow": "200,45,60",
+   "public": "2026-12-24T17:00:00Z",
+   "youtube": "dvLVz6Anf9Q"
+  },
+  {
    "slug": "arrival-ep33",
    "series": "science",
    "film": "Arrival",
