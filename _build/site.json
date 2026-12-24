@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "arrival-ep33",
+   "series": "science",
+   "film": "Arrival",
+   "hook": "Remember the future?",
+   "glow": "40,90,220",
+   "public": "2026-12-24T02:00:00Z",
+   "youtube": "Sr091QM2-W4"
+  },
+  {
    "slug": "hacksaw-ridge",
    "series": "history",
    "film": "Hacksaw Ridge",
