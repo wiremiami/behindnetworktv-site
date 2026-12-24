@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "pearl-harbor",
+   "series": "history",
+   "film": "Pearl Harbor",
+   "hook": "One bomb sank the Arizona?",
+   "glow": "200,130,50",
+   "public": "2026-12-24T20:00:00Z",
+   "youtube": "H4JMnWQH8Vk"
+  },
+  {
    "slug": "wolverine-origins",
    "series": "origins",
    "film": "Wolverine",
