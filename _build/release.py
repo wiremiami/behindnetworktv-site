@@ -94,9 +94,11 @@ def is_public(vid):
         return None
 
 
-def merge_ids(sched, items, series, on_site=()):
+def merge_ids(sched, items, series, on_site=(), reup=None):
     """Fold YouTube ids from WIRE Media into schedule.json. Each item: title (the YouTube title), youtube (id),
-    public (UTC publish time), series (the WIRE Media playlist key). Returns the films whose entry changed."""
+    public (UTC publish time), series (the WIRE Media playlist key). Returns the films whose entry changed.
+    A re-upload of an episode already on the site is not folded in here: it goes into reup (when given) as
+    (schedule entry, new id, title, public) for main() section 3."""
     out = []
     for it in items:
         sid, vid, title = it.get('series'), it.get('youtube'), (it.get('title') or '').strip()
@@ -111,6 +113,8 @@ def merge_ids(sched, items, series, on_site=()):
             same = [e for e in sched if e['series'] == sid and e.get('youtube') and e.get('title')
                     and norm(e['title']) == norm(title)]
             if any(e['youtube'] in on_site for e in same):
+                if reup is not None:
+                    reup.append((next(e for e in same if e['youtube'] in on_site), vid, title, it.get('public') or ''))
                 continue
             if same:
                 e = same[0]
@@ -191,7 +195,8 @@ def main():
     ids = os.environ.get('RELEASE_IDS', '').strip()
     if '--ids' in sys.argv:
         ids = open(sys.argv[sys.argv.index('--ids') + 1]).read()
-    synced = merge_ids(sched, json.loads(ids), series, have_vid) if ids else []
+    reup = []
+    synced = merge_ids(sched, json.loads(ids), series, have_vid, reup) if ids else []
     if synced:
         print('youtube ids from WIRE Media for:', ', '.join(synced))
 
@@ -311,6 +316,31 @@ def main():
             slug += '-2'
         add({'slug': slug, 'series': sid, 'film': film, 'hook': hook,
              'glow': series[sid].get('glow', '62,107,255'), 'public': v['published']}, v)
+
+    # 3) a re-upload of an episode already on the site, named by WIRE Media (the ids input). Section 2 sees a
+    # re-upload only while it is in a feed, and the channel feed holds just the latest 15 uploads (Dec 24 2026: the
+    # door copies of Scarlet Witch, Thor, Fantastic Four and Magneto had left it before PR 8 ran). The card moves
+    # once the new copy's publish time has passed and YouTube answers for it; it never moves back to a replaced id.
+    gone = {r for e in sched for r in e.get('replaced', [])}
+    for prev, vid, title, pub in reup:
+        if vid in have_vid or vid in gone or not prev.get('youtube') or prev['youtube'] == vid:
+            continue
+        if pub and when(pub) > now:
+            continue
+        on_site = next((x for x in site['episodes'] if x.get('youtube') == prev['youtube']), None)
+        if not on_site:
+            continue
+        if is_public(vid) is not True:
+            print('re-upload not public on YouTube yet:', title, vid)
+            continue
+        if not images(on_site['slug'], vid):
+            print('re-upload waits (no thumbnail yet):', title, vid)
+            continue
+        added.append(f"{on_site['film']} re-upload ({prev['youtube']} -> {vid})")
+        prev.setdefault('replaced', []).append(prev['youtube'])
+        on_site['youtube'] = prev['youtube'] = vid
+        have_vid.add(vid); used.add(vid); gone.add(vid)
+        resched = True
 
     changed = bool(added or synced) and not CHECK
     if CHECK:
