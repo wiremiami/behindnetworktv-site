@@ -263,6 +263,14 @@ def main():
     # 2) anything else public in a series playlist (new series, or an episode not in schedule.json)
     for v in sorted(fresh, key=lambda v: v['published']):
         sid = vid_series.get(v['id'])
+        if not sid and not is_short(v):
+            # a playlist feed can lag a day or more behind the playlist (Dec 21 2026: the door re-uploads of Doctor
+            # Doom, Captain America and Scarlet Witch were in the Origins playlist and the channel feed, not in the
+            # playlist feed). A channel-feed video with exactly the title of a scheduled episode already on the site
+            # is that episode's re-upload, so it takes that episode's series.
+            twin = next((e for e in sched if e.get('youtube') and e['youtube'] != v['id']
+                         and e['youtube'] in have_vid and same_title(e, v)), None)
+            sid = twin['series'] if twin else None
         if not sid or v['id'] in used or is_short(v):
             continue
         # a re-upload of an episode already on the site: same series and exactly the same YouTube title, new id
