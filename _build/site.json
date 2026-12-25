@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "spider-man-origins",
+   "series": "origins",
+   "film": "Spider-Man",
+   "hook": "Every comic book origin of Spider-Man",
+   "glow": "200,45,60",
+   "public": "2026-12-25T17:00:00Z",
+   "youtube": "ltHcdF_8dxg"
+  },
+  {
    "slug": "gravity-ep42",
    "series": "science",
    "film": "Gravity",
