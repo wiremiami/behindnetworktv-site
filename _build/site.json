@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-wolf-of-wall-street",
+   "series": "history",
+   "film": "The Wolf of Wall Street",
+   "hook": "The yacht really sank?",
+   "glow": "200,130,50",
+   "public": "2026-12-25T20:00:00Z",
+   "youtube": "-GYkW-i_T0o"
+  },
+  {
    "slug": "spider-man-origins",
    "series": "origins",
    "film": "Spider-Man",
