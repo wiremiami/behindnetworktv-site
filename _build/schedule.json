@@ -578,8 +578,11 @@
   "hook": "The car bomb was real?",
   "title": "Casino: What Was Real? The True Story of Lefty Rosenthal",
   "public": "2027-01-02T20:00:00Z",
-  "youtube": "gDld-yuhv0U",
-  "glow": "200,130,50"
+  "youtube": "n1w291D02N8",
+  "glow": "200,130,50",
+  "replaced": [
+   "gDld-yuhv0U"
+  ]
  },
  {
   "slug": "contact-ep41",
