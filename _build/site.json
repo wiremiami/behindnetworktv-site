@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "gravity-ep42",
+   "series": "science",
+   "film": "Gravity",
+   "hook": "Could debris do that?",
+   "glow": "40,90,220",
+   "public": "2026-12-25T02:00:00Z",
+   "youtube": "7ffqgD50qtI"
+  },
+  {
    "slug": "pearl-harbor",
    "series": "history",
    "film": "Pearl Harbor",
