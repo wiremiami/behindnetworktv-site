@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "a-beautiful-mind",
+   "series": "history",
+   "film": "A Beautiful Mind",
+   "hook": "Insulin comas were real?",
+   "glow": "200,130,50",
+   "public": "2026-12-26T20:00:00Z",
+   "youtube": "54WJlA1b8FY"
+  },
+  {
    "slug": "cyclops-origins",
    "series": "origins",
    "film": "Cyclops",
