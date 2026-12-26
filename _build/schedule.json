@@ -511,8 +511,11 @@
   "hook": "Every comic book origin of Invisible Woman",
   "title": "Invisible Woman: Marvel Rewrote Her Origin 6 Times. Every Version Explained",
   "public": "2026-12-31T17:00:00Z",
-  "youtube": "9ih4wAF4_UY",
-  "glow": "200,45,60"
+  "youtube": "EG2UAVpiduY",
+  "glow": "200,45,60",
+  "replaced": [
+   "9ih4wAF4_UY"
+  ]
  },
  {
   "slug": "the-revenant",
@@ -1024,7 +1027,7 @@
   "hook": "Every comic book origin of Luke Cage",
   "title": "Luke Cage: Marvel Rewrote His Origin 9 Times. Every Version Explained",
   "public": "2027-01-17T17:00:00Z",
-  "youtube": "",
+  "youtube": "YsChHfeh9bo",
   "glow": "200,45,60"
  },
  {
@@ -1054,7 +1057,7 @@
   "hook": "Every comic book origin of Iron Fist",
   "title": "Iron Fist: Marvel Rewrote His Origin 8 Times. Every Version Explained",
   "public": "2027-01-18T17:00:00Z",
-  "youtube": "",
+  "youtube": "AbCWVkJ-nws",
   "glow": "200,45,60"
  },
  {
@@ -1084,7 +1087,7 @@
   "hook": "Every comic book origin of Iron Man",
   "title": "Iron Man: Marvel Rewrote His Origin 7 Times. Every Version Explained",
   "public": "2027-01-19T17:00:00Z",
-  "youtube": "",
+  "youtube": "_dfaG5f978o",
   "glow": "200,45,60"
  },
  {
