@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "cyclops-origins",
+   "series": "origins",
+   "film": "Cyclops",
+   "hook": "Every comic book origin of Cyclops",
+   "glow": "200,45,60",
+   "public": "2026-12-26T17:00:00Z",
+   "youtube": "6FcUJvUmhZQ"
+  },
+  {
    "slug": "tenet-ep35",
    "series": "science",
    "film": "Tenet",
