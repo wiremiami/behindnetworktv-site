@@ -398,8 +398,11 @@
   "hook": "How Enigma was cracked?",
   "title": "The Imitation Game: What Was Real? The True Story of Alan Turing",
   "public": "2026-12-27T20:00:00Z",
-  "youtube": "pEtCJKyF6m4",
-  "glow": "200,130,50"
+  "youtube": "UZh4DtsfcKQ",
+  "glow": "200,130,50",
+  "replaced": [
+   "pEtCJKyF6m4"
+  ]
  },
  {
   "slug": "armageddon-ep20",
@@ -991,7 +994,7 @@
   "hook": "Every comic book origin of Jessica Jones",
   "title": "Jessica Jones: Marvel Rewrote Her Origin 4 Times. Every Version Explained",
   "public": "2027-01-16T17:00:00Z",
-  "youtube": "",
+  "youtube": "eUd-Yi_48Qo",
   "glow": "200,45,60"
  },
  {
