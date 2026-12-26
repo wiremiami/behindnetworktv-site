@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "tenet-ep35",
+   "series": "science",
+   "film": "Tenet",
+   "hook": "Can time run backward?",
+   "glow": "40,90,220",
+   "public": "2026-12-26T02:00:00Z",
+   "youtube": "ErjqKwSXmfI"
+  },
+  {
    "slug": "the-wolf-of-wall-street",
    "series": "history",
    "film": "The Wolf of Wall Street",
