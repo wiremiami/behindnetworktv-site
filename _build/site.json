@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "edge-of-tomorrow-ep40",
+   "series": "science",
+   "film": "Edge of Tomorrow",
+   "hook": "Why does he get better?",
+   "glow": "40,90,220",
+   "public": "2026-12-27T02:00:00Z",
+   "youtube": "Xboef089azU"
+  },
+  {
    "slug": "why-did-gta-6-take-13-years-the-five-reasons-on-the-record-games",
    "series": "games",
    "film": "Why Did GTA 6 Take 13 Years? The Five Reasons on the Record",
