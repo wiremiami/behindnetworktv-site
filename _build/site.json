@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-winter-soldier-origins",
+   "series": "origins",
+   "film": "The Winter Soldier",
+   "hook": "Marvel Rewrote His Origin 6 Times. Every Version Explained",
+   "glow": "200,45,60",
+   "public": "2026-12-27T17:00:00Z",
+   "youtube": "bUpFHSL5LW4"
+  },
+  {
    "slug": "edge-of-tomorrow-ep40",
    "series": "science",
    "film": "Edge of Tomorrow",
