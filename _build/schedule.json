@@ -415,6 +415,16 @@
   ]
  },
  {
+  "slug": "every-fake-brand-in-gta-6-and-the-real-one-behind-it-games",
+  "series": "games",
+  "film": "Every Fake Brand in GTA 6 and the Real One Behind It",
+  "hook": "Every Fake Brand in GTA 6 and the Real One Behind It",
+  "title": "Every Fake Brand in GTA 6 and the Real One Behind It",
+  "public": "2026-12-27T22:00:00Z",
+  "youtube": "FKcvQp34ooI",
+  "glow": "40,200,140"
+ },
+ {
   "slug": "armageddon-ep20",
   "series": "science",
   "film": "Armageddon",
@@ -443,6 +453,16 @@
   "public": "2026-12-28T20:00:00Z",
   "youtube": "4soT_aV3EIk",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "did-the-viral-videos-in-the-gta-6-trailer-really-happen-games",
+  "series": "games",
+  "film": "Did the Viral Videos in the GTA 6 Trailer Really Happen?",
+  "hook": "Did the Viral Videos in the GTA 6 Trailer Really Happen?",
+  "title": "Did the Viral Videos in the GTA 6 Trailer Really Happen?",
+  "public": "2026-12-28T22:00:00Z",
+  "youtube": "NRSV4_ZKIfU",
+  "glow": "40,200,140"
  },
  {
   "slug": "a-quiet-place-ep13",
@@ -481,8 +501,11 @@
   "hook": "What Happened to Star Wars Kid, Harambe and Grumpy Cat?",
   "title": "What Happened to Star Wars Kid, Harambe and Grumpy Cat?",
   "public": "2026-12-29T22:00:00Z",
-  "youtube": "GZq2DcT4xgM",
-  "glow": "255,95,160"
+  "youtube": "EfuyMCMvfTo",
+  "glow": "255,95,160",
+  "replaced": [
+   "GZq2DcT4xgM"
+  ]
  },
  {
   "slug": "stranger-things-ep25",
@@ -513,6 +536,16 @@
   "public": "2026-12-30T20:00:00Z",
   "youtube": "xnDkehvlnno",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "what-happened-to-david-after-dentist-cash-me-outside-and-haw-memes",
+  "series": "memes",
+  "film": "What Happened to David After Dentist, Cash Me Outside and Hawk Tuah Girl?",
+  "hook": "What Happened to David After Dentist, Cash Me Outside and Hawk Tuah Girl?",
+  "title": "What Happened to David After Dentist, Cash Me Outside and Hawk Tuah Girl?",
+  "public": "2026-12-30T22:00:00Z",
+  "youtube": "VpZUP2wwB7M",
+  "glow": "255,95,160"
  },
  {
   "slug": "the-last-of-us-ep11",
@@ -576,6 +609,16 @@
   "public": "2027-01-01T20:00:00Z",
   "youtube": "4YlU_Y6IBbY",
   "glow": "200,130,50"
+ },
+ {
+  "slug": "the-slender-man-case-behind2020",
+  "series": "behind2020",
+  "film": "The Slender Man Case",
+  "hook": "What Happened After 20/20 Left",
+  "title": "The Slender Man Case: What Happened After 20/20 Left",
+  "public": "2027-01-01T22:00:00Z",
+  "youtube": "iCvEZiZPvyU",
+  "glow": "150,90,255"
  },
  {
   "slug": "ex-machina-ep32",
