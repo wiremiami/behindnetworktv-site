@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-imitation-game",
+   "series": "history",
+   "film": "The Imitation Game",
+   "hook": "How Enigma was cracked?",
+   "glow": "200,130,50",
+   "public": "2026-12-27T20:00:00Z",
+   "youtube": "UZh4DtsfcKQ"
+  },
+  {
    "slug": "the-winter-soldier-origins",
    "series": "origins",
    "film": "The Winter Soldier",
