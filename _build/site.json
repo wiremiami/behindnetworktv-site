@@ -58,6 +58,24 @@
  ],
  "episodes": [
   {
+   "slug": "ford-v-ferrari",
+   "series": "history",
+   "film": "Ford v Ferrari",
+   "hook": "Ford cost him the win?",
+   "glow": "200,130,50",
+   "public": "2026-12-28T20:00:00Z",
+   "youtube": "4soT_aV3EIk"
+  },
+  {
+   "slug": "falcon-origins",
+   "series": "origins",
+   "film": "Falcon",
+   "hook": "Every comic book origin of Falcon",
+   "glow": "200,45,60",
+   "public": "2026-12-28T17:00:00Z",
+   "youtube": "tArllQpNCqM"
+  },
+  {
    "slug": "armageddon-ep20",
    "series": "science",
    "film": "Armageddon",
