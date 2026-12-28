@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "armageddon-ep20",
+   "series": "science",
+   "film": "Armageddon",
+   "hook": "Nuke an asteroid?",
+   "glow": "40,90,220",
+   "public": "2026-12-28T02:00:00Z",
+   "youtube": "g3SrSpDeswk"
+  },
+  {
    "slug": "every-fake-brand-in-gta-6-and-the-real-one-behind-it-games",
    "series": "games",
    "film": "Every Fake Brand in GTA 6 and the Real One Behind It",
