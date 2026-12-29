@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "ant-man-origins",
+   "series": "origins",
+   "film": "Ant-Man",
+   "hook": "Every comic book origin of Ant-Man",
+   "glow": "200,45,60",
+   "public": "2026-12-29T17:00:00Z",
+   "youtube": "2-4v8gWvvE8"
+  },
+  {
    "slug": "a-quiet-place-ep13",
    "series": "science",
    "film": "A Quiet Place",
