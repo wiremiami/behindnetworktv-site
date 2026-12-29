@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "black-hawk-down",
+   "series": "history",
+   "film": "Black Hawk Down",
+   "hook": "Two snipers against a city?",
+   "glow": "200,130,50",
+   "public": "2026-12-29T20:00:00Z",
+   "youtube": "Kfl-6DImbZ0"
+  },
+  {
    "slug": "ant-man-origins",
    "series": "origins",
    "film": "Ant-Man",
