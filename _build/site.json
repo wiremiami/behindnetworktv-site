@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "what-happened-to-star-wars-kid-harambe-and-grumpy-cat-memes",
+   "series": "memes",
+   "film": "What Happened to Star Wars Kid, Harambe and Grumpy Cat?",
+   "hook": "What Happened to Star Wars Kid, Harambe and Grumpy Cat?",
+   "glow": "255,95,160",
+   "public": "2026-12-29T22:00:00Z",
+   "youtube": "EfuyMCMvfTo"
+  },
+  {
    "slug": "black-hawk-down",
    "series": "history",
    "film": "Black Hawk Down",
