@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "a-quiet-place-ep13",
+   "series": "science",
+   "film": "A Quiet Place",
+   "hook": "Hunting by sound alone?",
+   "glow": "40,90,220",
+   "public": "2026-12-29T02:00:00Z",
+   "youtube": "wlKxkdEapwc"
+  },
+  {
    "slug": "did-the-viral-videos-in-the-gta-6-trailer-really-happen-games",
    "series": "games",
    "film": "Did the Viral Videos in the GTA 6 Trailer Really Happen?",
