@@ -66,6 +66,33 @@
  ],
  "episodes": [
   {
+   "slug": "what-happened-to-david-after-dentist-cash-me-outside-and-haw-memes",
+   "series": "memes",
+   "film": "What Happened to David After Dentist, Cash Me Outside and Hawk Tuah Girl?",
+   "hook": "What Happened to David After Dentist, Cash Me Outside and Hawk Tuah Girl?",
+   "glow": "255,95,160",
+   "public": "2026-12-30T22:00:00Z",
+   "youtube": "VpZUP2wwB7M"
+  },
+  {
+   "slug": "300",
+   "series": "history",
+   "film": "300",
+   "hook": "Fight in the shade, really?",
+   "glow": "200,130,50",
+   "public": "2026-12-30T20:00:00Z",
+   "youtube": "xnDkehvlnno"
+  },
+  {
+   "slug": "the-thing-origins",
+   "series": "origins",
+   "film": "The Thing",
+   "hook": "Every comic book origin of The Thing",
+   "glow": "200,45,60",
+   "public": "2026-12-30T17:00:00Z",
+   "youtube": "A2z_bHkOpns"
+  },
+  {
    "slug": "stranger-things-ep25",
    "series": "science",
    "film": "Stranger Things",
