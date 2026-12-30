@@ -58,6 +58,15 @@
  ],
  "episodes": [
   {
+   "slug": "stranger-things-ep25",
+   "series": "science",
+   "film": "Stranger Things",
+   "hook": "A wormhole under town?",
+   "glow": "40,90,220",
+   "public": "2026-12-30T02:00:00Z",
+   "youtube": "Opd6PgD3-cY"
+  },
+  {
    "slug": "what-happened-to-star-wars-kid-harambe-and-grumpy-cat-memes",
    "series": "memes",
    "film": "What Happened to Star Wars Kid, Harambe and Grumpy Cat?",
