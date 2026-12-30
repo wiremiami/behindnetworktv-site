@@ -48,6 +48,14 @@
    "glow": "150,90,255"
   },
   {
+   "id": "ads",
+   "name": "Behind the Ads",
+   "short": "Ads",
+   "line": "The true stories behind the commercials everyone argued about.",
+   "playlist": "https://www.youtube.com/playlist?list=PLI6b11Bp--KI",
+   "glow": "0,175,230"
+  },
+  {
    "id": "music",
    "name": "Behind Network Music",
    "short": "Music",
