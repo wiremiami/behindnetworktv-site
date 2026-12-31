@@ -745,16 +745,6 @@
   "glow": "0,175,230"
  },
  {
-  "slug": "ready-player-one-ep16",
-  "series": "science",
-  "film": "Ready Player One",
-  "hook": "How close is the OASIS?",
-  "title": "Ready Player One: How Close Is the OASIS? The Real Science of VR",
-  "public": "2027-01-05T02:00:00Z",
-  "youtube": "BRUqg0BJ8G0",
-  "glow": "40,90,220"
- },
- {
   "slug": "star-lord-origins",
   "series": "origins",
   "film": "Star-Lord",
@@ -773,16 +763,6 @@
   "public": "2027-01-05T22:00:00Z",
   "youtube": "DClaGZ99yuA",
   "glow": "0,175,230"
- },
- {
-  "slug": "your-name-ep18",
-  "series": "science",
-  "film": "Your Name",
-  "hook": "Could a comet do that?",
-  "title": "Your Name: Could a Comet Really Wipe Out a Town? The Science",
-  "public": "2027-01-06T02:00:00Z",
-  "youtube": "OVO74PYq9Rc",
-  "glow": "40,90,220"
  },
  {
   "slug": "hawkeye-origins",
@@ -805,16 +785,6 @@
   "glow": "0,175,230"
  },
  {
-  "slug": "akira-ep43",
-  "series": "science",
-  "film": "Akira",
-  "hook": "Could one teen level Tokyo?",
-  "title": "Akira: Could One Body Hold That Much Power? The Science",
-  "public": "2027-01-07T02:00:00Z",
-  "youtube": "VtW7fBk15GI",
-  "glow": "40,90,220"
- },
- {
   "slug": "black-panther-origins",
   "series": "origins",
   "film": "Black Panther",
@@ -833,16 +803,6 @@
   "public": "2027-01-07T22:00:00Z",
   "youtube": "8knQWHYreOo",
   "glow": "0,175,230"
- },
- {
-  "slug": "ghost-in-the-shell-ep15",
-  "series": "science",
-  "film": "Ghost in the Shell",
-  "hook": "Can memories be hacked?",
-  "title": "Ghost in the Shell: Can Memories Be Hacked? The Real Science",
-  "public": "2027-01-08T02:00:00Z",
-  "youtube": "khpETi6HfV4",
-  "glow": "40,90,220"
  },
  {
   "slug": "namor-origins",
@@ -865,16 +825,6 @@
   "glow": "0,175,230"
  },
  {
-  "slug": "attack-on-titan-ep37",
-  "series": "science",
-  "film": "Attack on Titan",
-  "hook": "Could a Titan even stand?",
-  "title": "Attack on Titan: Could a Titan Really Stand Up? The Science",
-  "public": "2027-01-09T02:00:00Z",
-  "youtube": "BqNrINNu3Nc",
-  "glow": "40,90,220"
- },
- {
   "slug": "gambit-origins",
   "series": "origins",
   "film": "Gambit",
@@ -893,16 +843,6 @@
   "public": "2027-01-09T22:00:00Z",
   "youtube": "Z3idwKxjghc",
   "glow": "0,175,230"
- },
- {
-  "slug": "cloverfield-ep44",
-  "series": "science",
-  "film": "Cloverfield",
-  "hook": "Could a collider end the world?",
-  "title": "Cloverfield: Could a Particle Collider Break the World? The Science",
-  "public": "2027-01-10T02:00:00Z",
-  "youtube": "dPffuteYsUw",
-  "glow": "40,90,220"
  },
  {
   "slug": "shang-chi-origins",
@@ -925,16 +865,6 @@
   "glow": "0,175,230"
  },
  {
-  "slug": "the-abyss-ep53",
-  "series": "science",
-  "film": "The Abyss",
-  "hook": "Breathing liquid?",
-  "title": "The Abyss: Can You Really Breathe Liquid? The Real Science",
-  "public": "2027-01-11T02:00:00Z",
-  "youtube": "GWDGi_TbHSA",
-  "glow": "40,90,220"
- },
- {
   "slug": "black-widow-origins",
   "series": "origins",
   "film": "Black Widow",
@@ -943,16 +873,6 @@
   "public": "2027-01-11T17:00:00Z",
   "youtube": "g1lt0GHEVDQ",
   "glow": "200,45,60"
- },
- {
-  "slug": "miracle",
-  "series": "history",
-  "film": "Miracle",
-  "hook": "College kids beat the Soviets?",
-  "title": "Miracle: What Was Real? The True Story of the Miracle on Ice",
-  "public": "2027-01-11T20:00:00Z",
-  "youtube": "8GgZOIBXQXs",
-  "glow": "200,130,50"
  },
  {
   "slug": "behind-the-ads-ads-2-2-2-2-2-2-2",
@@ -975,16 +895,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "the-conjuring",
-  "series": "history",
-  "film": "The Conjuring",
-  "hook": "Is the house real?",
-  "title": "The Conjuring: What Was Real? The Perron Family and Bathsheba Sherman",
-  "public": "2027-01-12T20:00:00Z",
-  "youtube": "WXJB8jmP1AU",
-  "glow": "200,130,50"
- },
- {
   "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2",
   "series": "ads",
   "film": "Behind the Ads",
@@ -1003,16 +913,6 @@
   "public": "2027-01-13T17:00:00Z",
   "youtube": "5s06oGnI56g",
   "glow": "200,45,60"
- },
- {
-  "slug": "the-exorcist",
-  "series": "history",
-  "film": "The Exorcist",
-  "hook": "A real exorcism?",
-  "title": "The Exorcist: What Was Real? The 1949 Case That Inspired It",
-  "public": "2027-01-13T20:00:00Z",
-  "youtube": "GXO4s-aqleU",
-  "glow": "200,130,50"
  },
  {
   "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2",
@@ -1035,16 +935,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "the-texas-chain-saw-massacre",
-  "series": "history",
-  "film": "The Texas Chain Saw Massacre",
-  "hook": "A true story?",
-  "title": "The Texas Chain Saw Massacre: Was It Real? The Ed Gein Truth",
-  "public": "2027-01-14T20:00:00Z",
-  "youtube": "A46aysl58vk",
-  "glow": "200,130,50"
- },
- {
   "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2",
   "series": "ads",
   "film": "Behind the Ads",
@@ -1063,16 +953,6 @@
   "public": "2027-01-15T17:00:00Z",
   "youtube": "RySNtuWrWWc",
   "glow": "200,45,60"
- },
- {
-  "slug": "cocaine-bear",
-  "series": "history",
-  "film": "Cocaine Bear",
-  "hook": "A bear really ate cocaine?",
-  "title": "Cocaine Bear: What Was Real? The 1985 Smuggler and the Real Bear",
-  "public": "2027-01-15T20:00:00Z",
-  "youtube": "OHZNvRAFV1s",
-  "glow": "200,130,50"
  },
  {
   "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2-2",
@@ -1095,16 +975,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "narcos",
-  "series": "history",
-  "film": "Narcos",
-  "hook": "Shot down on a rooftop?",
-  "title": "Narcos: What Was Real? How Pablo Escobar Really Died",
-  "public": "2027-01-16T20:00:00Z",
-  "youtube": "LSAxrZw8ERg",
-  "glow": "200,130,50"
- },
- {
   "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2-2-2",
   "series": "ads",
   "film": "Behind the Ads",
@@ -1125,16 +995,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "peaky-blinders",
-  "series": "history",
-  "film": "Peaky Blinders",
-  "hook": "The gang was real?",
-  "title": "Peaky Blinders: What Was Real? The True Birmingham Gang",
-  "public": "2027-01-17T20:00:00Z",
-  "youtube": "jbEV64JQzWY",
-  "glow": "200,130,50"
- },
- {
   "slug": "iron-fist-origins",
   "series": "origins",
   "film": "Iron Fist",
@@ -1143,16 +1003,6 @@
   "public": "2027-01-18T17:00:00Z",
   "youtube": "AbCWVkJ-nws",
   "glow": "200,45,60"
- },
- {
-  "slug": "shogun",
-  "series": "history",
-  "film": "Shogun",
-  "hook": "An Englishman made samurai?",
-  "title": "Shogun: What Was Real? The English Pilot Who Became a Samurai",
-  "public": "2027-01-18T20:00:00Z",
-  "youtube": "KHHWbqGIUbc",
-  "glow": "200,130,50"
  },
  {
   "slug": "iron-man-origins",
@@ -1165,16 +1015,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "game-of-thrones-red-wedding",
-  "series": "history",
-  "film": "Game of Thrones the Red Wedding",
-  "hook": "A real Red Wedding?",
-  "title": "Game of Thrones: Was the Red Wedding Real? The True History",
-  "public": "2027-01-19T20:00:00Z",
-  "youtube": "m84tkAPRc00",
-  "glow": "200,130,50"
- },
- {
   "slug": "hulk-origins",
   "series": "origins",
   "film": "Hulk",
@@ -1183,16 +1023,6 @@
   "public": "2027-01-20T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
- },
- {
-  "slug": "the-greatest-showman",
-  "series": "history",
-  "film": "The Greatest Showman",
-  "hook": "Barnum sold opera?",
-  "title": "The Greatest Showman: What Was Real? Barnum and Jenny Lind",
-  "public": "2027-01-20T20:00:00Z",
-  "youtube": "4DyTj0eZMUs",
-  "glow": "200,130,50"
  },
  {
   "slug": "jean-grey-origins",
@@ -1205,16 +1035,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "i-tonya",
-  "series": "history",
-  "film": "I, Tonya",
-  "hook": "Did Tonya know?",
-  "title": "I, Tonya: What Was Real? The True Story of the Kerrigan Attack",
-  "public": "2027-01-21T20:00:00Z",
-  "youtube": "JapN32Kj7uw",
-  "glow": "200,130,50"
- },
- {
   "slug": "deadpool-origins",
   "series": "origins",
   "film": "Deadpool",
@@ -1223,16 +1043,6 @@
   "public": "2027-01-22T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
- },
- {
-  "slug": "into-the-wild",
-  "series": "history",
-  "film": "Into the Wild",
-  "hook": "Trapped by one river?",
-  "title": "Into the Wild: What Really Killed Chris McCandless? The True Story",
-  "public": "2027-01-22T20:00:00Z",
-  "youtube": "qL0lO9RnadE",
-  "glow": "200,130,50"
  },
  {
   "slug": "miles-morales-origins",
@@ -1245,16 +1055,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "everest",
-  "series": "history",
-  "film": "Everest",
-  "hook": "That last call was real?",
-  "title": "Everest: What Really Happened in 1996? The True Story of Rob Hall",
-  "public": "2027-01-23T20:00:00Z",
-  "youtube": "kfYmJStjJnY",
-  "glow": "200,130,50"
- },
- {
   "slug": "spider-gwen-origins",
   "series": "origins",
   "film": "Spider-Gwen",
@@ -1263,26 +1063,6 @@
   "public": "2027-01-24T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
- },
- {
-  "slug": "cinderella-man",
-  "series": "history",
-  "film": "Cinderella Man",
-  "hook": "He paid back his relief?",
-  "title": "Cinderella Man: What Was Real? James Braddock vs Max Baer",
-  "public": "2027-01-24T20:00:00Z",
-  "youtube": "oCx_XP8Wytw",
-  "glow": "200,130,50"
- },
- {
-  "slug": "the-tomorrow-war-ep29",
-  "series": "science",
-  "film": "The Tomorrow War",
-  "hook": "Frozen alive for centuries?",
-  "title": "The Tomorrow War: Could Life Survive Frozen in Ice? The Real Science",
-  "public": "2027-01-25T02:00:00Z",
-  "youtube": "-g52KhodIyU",
-  "glow": "40,90,220"
  },
  {
   "slug": "venom-origins",
@@ -1295,26 +1075,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "richard-jewell",
-  "series": "history",
-  "film": "Richard Jewell",
-  "hook": "From hero to suspect?",
-  "title": "Richard Jewell: What Was Real? The True Story of the Olympic Bombing",
-  "public": "2027-01-25T20:00:00Z",
-  "youtube": "ZlNAqmDu2II",
-  "glow": "200,130,50"
- },
- {
-  "slug": "the-creator-ep14",
-  "series": "science",
-  "film": "The Creator",
-  "hook": "Can a machine be conscious?",
-  "title": "The Creator: Could a Machine Really Be Conscious? The Real Science",
-  "public": "2027-01-26T02:00:00Z",
-  "youtube": "x_La_HfjFpg",
-  "glow": "40,90,220"
- },
- {
   "slug": "captain-marvel-origins",
   "series": "origins",
   "film": "Captain Marvel",
@@ -1323,26 +1083,6 @@
   "public": "2027-01-26T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
- },
- {
-  "slug": "the-offer",
-  "series": "history",
-  "film": "The Offer",
-  "hook": "One word they banned?",
-  "title": "The Offer: Did the Mob Really Make a Deal Over The Godfather? The True History",
-  "public": "2027-01-26T20:00:00Z",
-  "youtube": "xd1d72i8Jcc",
-  "glow": "200,130,50"
- },
- {
-  "slug": "predator-badlands-ep50",
-  "series": "science",
-  "film": "Predator Badlands",
-  "hook": "A head that grows back?",
-  "title": "Predator: Badlands: Could a Monster Really Regrow Its Head? The Real Science",
-  "public": "2027-01-27T02:00:00Z",
-  "youtube": "mnDwSh-KkpQ",
-  "glow": "40,90,220"
  },
  {
   "slug": "ms-marvel-origins",
@@ -1355,26 +1095,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "gran-turismo",
-  "series": "history",
-  "film": "Gran Turismo",
-  "hook": "The crash was real?",
-  "title": "Gran Turismo: Did the Crash Really Happen Before Le Mans? The True History",
-  "public": "2027-01-27T20:00:00Z",
-  "youtube": "by1Zj6MselQ",
-  "glow": "200,130,50"
- },
- {
-  "slug": "disclosure-day-ep12",
-  "series": "science",
-  "film": "Disclosure Day",
-  "hook": "Could they hide aliens?",
-  "title": "Disclosure Day: Could a UFO Cover Up Really Last 79 Years? The Real Science",
-  "public": "2027-01-28T02:00:00Z",
-  "youtube": "Z_dswheDum8",
-  "glow": "40,90,220"
- },
- {
   "slug": "she-hulk-origins",
   "series": "origins",
   "film": "She-Hulk",
@@ -1383,26 +1103,6 @@
   "public": "2027-01-28T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
- },
- {
-  "slug": "the-rookie",
-  "series": "history",
-  "film": "The Rookie",
-  "hook": "A teacher in the majors?",
-  "title": "The Rookie: Did a 35 Year Old Teacher Really Make the Majors? The True History",
-  "public": "2027-01-28T20:00:00Z",
-  "youtube": "edAmLNpcAmo",
-  "glow": "200,130,50"
- },
- {
-  "slug": "man-of-tomorrow-ep51",
-  "series": "science",
-  "film": "Man of Tomorrow",
-  "hook": "Powered by sunlight?",
-  "title": "Man of Tomorrow: Could Superman Really Run on Sunlight? The Real Science",
-  "public": "2027-01-29T02:00:00Z",
-  "youtube": "FSua45Df52I",
-  "glow": "40,90,220"
  },
  {
   "slug": "the-wasp-origins",
@@ -1415,26 +1115,6 @@
   "glow": "200,45,60"
  },
  {
-  "slug": "tombstone",
-  "series": "history",
-  "film": "Tombstone",
-  "hook": "Over in thirty seconds?",
-  "title": "Tombstone: Did Doc Holliday Really Kill Johnny Ringo? The True History",
-  "public": "2027-01-29T20:00:00Z",
-  "youtube": "PgAZa6vG7ZE",
-  "glow": "200,130,50"
- },
- {
-  "slug": "pluribus-ep7",
-  "series": "science",
-  "film": "Pluribus",
-  "hook": "One mind for everyone?",
-  "title": "Pluribus: Could a Signal From Space Really Make a Hive Mind? The Real Science",
-  "public": "2027-01-30T02:00:00Z",
-  "youtube": "4BBdZ0AGgnQ",
-  "glow": "40,90,220"
- },
- {
   "slug": "storm-origins",
   "series": "origins",
   "film": "Storm",
@@ -1443,26 +1123,6 @@
   "public": "2027-01-30T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
- },
- {
-  "slug": "the-northman",
-  "series": "history",
-  "film": "The Northman",
-  "hook": "Were the raids real?",
-  "title": "The Northman: Was Amleth a Real Viking Prince? The True History",
-  "public": "2027-01-30T20:00:00Z",
-  "youtube": "D2IYoDLephE",
-  "glow": "200,130,50"
- },
- {
-  "slug": "the-boroughs-ep24",
-  "series": "science",
-  "film": "The Boroughs",
-  "hook": "Young blood, young brain?",
-  "title": "The Boroughs: Could Young Blood Really Keep You Young? The Real Science",
-  "public": "2027-01-31T02:00:00Z",
-  "youtube": "MJRIr3Zn7YQ",
-  "glow": "40,90,220"
  },
  {
   "slug": "rogue-origins",
@@ -1475,12 +1135,352 @@
   "glow": "200,45,60"
  },
  {
+  "slug": "ready-player-one-ep16",
+  "series": "science",
+  "film": "Ready Player One",
+  "hook": "How close is the OASIS?",
+  "title": "Ready Player One: How Close Is the OASIS? The Real Science of VR",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "BRUqg0BJ8G0",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "your-name-ep18",
+  "series": "science",
+  "film": "Your Name",
+  "hook": "Could a comet do that?",
+  "title": "Your Name: Could a Comet Really Wipe Out a Town? The Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "OVO74PYq9Rc",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "akira-ep43",
+  "series": "science",
+  "film": "Akira",
+  "hook": "Could one teen level Tokyo?",
+  "title": "Akira: Could One Body Hold That Much Power? The Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "VtW7fBk15GI",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "ghost-in-the-shell-ep15",
+  "series": "science",
+  "film": "Ghost in the Shell",
+  "hook": "Can memories be hacked?",
+  "title": "Ghost in the Shell: Can Memories Be Hacked? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "khpETi6HfV4",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "attack-on-titan-ep37",
+  "series": "science",
+  "film": "Attack on Titan",
+  "hook": "Could a Titan even stand?",
+  "title": "Attack on Titan: Could a Titan Really Stand Up? The Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "BqNrINNu3Nc",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "cloverfield-ep44",
+  "series": "science",
+  "film": "Cloverfield",
+  "hook": "Could a collider end the world?",
+  "title": "Cloverfield: Could a Particle Collider Break the World? The Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "dPffuteYsUw",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "the-abyss-ep53",
+  "series": "science",
+  "film": "The Abyss",
+  "hook": "Breathing liquid?",
+  "title": "The Abyss: Can You Really Breathe Liquid? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "GWDGi_TbHSA",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "miracle",
+  "series": "history",
+  "film": "Miracle",
+  "hook": "College kids beat the Soviets?",
+  "title": "Miracle: What Was Real? The True Story of the Miracle on Ice",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "8GgZOIBXQXs",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-conjuring",
+  "series": "history",
+  "film": "The Conjuring",
+  "hook": "Is the house real?",
+  "title": "The Conjuring: What Was Real? The Perron Family and Bathsheba Sherman",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "WXJB8jmP1AU",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-exorcist",
+  "series": "history",
+  "film": "The Exorcist",
+  "hook": "A real exorcism?",
+  "title": "The Exorcist: What Was Real? The 1949 Case That Inspired It",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "GXO4s-aqleU",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-texas-chain-saw-massacre",
+  "series": "history",
+  "film": "The Texas Chain Saw Massacre",
+  "hook": "A true story?",
+  "title": "The Texas Chain Saw Massacre: Was It Real? The Ed Gein Truth",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "A46aysl58vk",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "cocaine-bear",
+  "series": "history",
+  "film": "Cocaine Bear",
+  "hook": "A bear really ate cocaine?",
+  "title": "Cocaine Bear: What Was Real? The 1985 Smuggler and the Real Bear",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "OHZNvRAFV1s",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "narcos",
+  "series": "history",
+  "film": "Narcos",
+  "hook": "Shot down on a rooftop?",
+  "title": "Narcos: What Was Real? How Pablo Escobar Really Died",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "LSAxrZw8ERg",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "peaky-blinders",
+  "series": "history",
+  "film": "Peaky Blinders",
+  "hook": "The gang was real?",
+  "title": "Peaky Blinders: What Was Real? The True Birmingham Gang",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "jbEV64JQzWY",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "shogun",
+  "series": "history",
+  "film": "Shogun",
+  "hook": "An Englishman made samurai?",
+  "title": "Shogun: What Was Real? The English Pilot Who Became a Samurai",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "KHHWbqGIUbc",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "game-of-thrones-red-wedding",
+  "series": "history",
+  "film": "Game of Thrones the Red Wedding",
+  "hook": "A real Red Wedding?",
+  "title": "Game of Thrones: Was the Red Wedding Real? The True History",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "m84tkAPRc00",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-greatest-showman",
+  "series": "history",
+  "film": "The Greatest Showman",
+  "hook": "Barnum sold opera?",
+  "title": "The Greatest Showman: What Was Real? Barnum and Jenny Lind",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "4DyTj0eZMUs",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "i-tonya",
+  "series": "history",
+  "film": "I, Tonya",
+  "hook": "Did Tonya know?",
+  "title": "I, Tonya: What Was Real? The True Story of the Kerrigan Attack",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "JapN32Kj7uw",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "into-the-wild",
+  "series": "history",
+  "film": "Into the Wild",
+  "hook": "Trapped by one river?",
+  "title": "Into the Wild: What Really Killed Chris McCandless? The True Story",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "qL0lO9RnadE",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "everest",
+  "series": "history",
+  "film": "Everest",
+  "hook": "That last call was real?",
+  "title": "Everest: What Really Happened in 1996? The True Story of Rob Hall",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "kfYmJStjJnY",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "cinderella-man",
+  "series": "history",
+  "film": "Cinderella Man",
+  "hook": "He paid back his relief?",
+  "title": "Cinderella Man: What Was Real? James Braddock vs Max Baer",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "oCx_XP8Wytw",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-tomorrow-war-ep29",
+  "series": "science",
+  "film": "The Tomorrow War",
+  "hook": "Frozen alive for centuries?",
+  "title": "The Tomorrow War: Could Life Survive Frozen in Ice? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "-g52KhodIyU",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "richard-jewell",
+  "series": "history",
+  "film": "Richard Jewell",
+  "hook": "From hero to suspect?",
+  "title": "Richard Jewell: What Was Real? The True Story of the Olympic Bombing",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "ZlNAqmDu2II",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-creator-ep14",
+  "series": "science",
+  "film": "The Creator",
+  "hook": "Can a machine be conscious?",
+  "title": "The Creator: Could a Machine Really Be Conscious? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "x_La_HfjFpg",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "the-offer",
+  "series": "history",
+  "film": "The Offer",
+  "hook": "One word they banned?",
+  "title": "The Offer: Did the Mob Really Make a Deal Over The Godfather? The True History",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "xd1d72i8Jcc",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "predator-badlands-ep50",
+  "series": "science",
+  "film": "Predator Badlands",
+  "hook": "A head that grows back?",
+  "title": "Predator: Badlands: Could a Monster Really Regrow Its Head? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "mnDwSh-KkpQ",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "gran-turismo",
+  "series": "history",
+  "film": "Gran Turismo",
+  "hook": "The crash was real?",
+  "title": "Gran Turismo: Did the Crash Really Happen Before Le Mans? The True History",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "by1Zj6MselQ",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "disclosure-day-ep12",
+  "series": "science",
+  "film": "Disclosure Day",
+  "hook": "Could they hide aliens?",
+  "title": "Disclosure Day: Could a UFO Cover Up Really Last 79 Years? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "Z_dswheDum8",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "the-rookie",
+  "series": "history",
+  "film": "The Rookie",
+  "hook": "A teacher in the majors?",
+  "title": "The Rookie: Did a 35 Year Old Teacher Really Make the Majors? The True History",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "edAmLNpcAmo",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "man-of-tomorrow-ep51",
+  "series": "science",
+  "film": "Man of Tomorrow",
+  "hook": "Powered by sunlight?",
+  "title": "Man of Tomorrow: Could Superman Really Run on Sunlight? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "FSua45Df52I",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "tombstone",
+  "series": "history",
+  "film": "Tombstone",
+  "hook": "Over in thirty seconds?",
+  "title": "Tombstone: Did Doc Holliday Really Kill Johnny Ringo? The True History",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "PgAZa6vG7ZE",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "pluribus-ep7",
+  "series": "science",
+  "film": "Pluribus",
+  "hook": "One mind for everyone?",
+  "title": "Pluribus: Could a Signal From Space Really Make a Hive Mind? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "4BBdZ0AGgnQ",
+  "glow": "40,90,220"
+ },
+ {
+  "slug": "the-northman",
+  "series": "history",
+  "film": "The Northman",
+  "hook": "Were the raids real?",
+  "title": "The Northman: Was Amleth a Real Viking Prince? The True History",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "D2IYoDLephE",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "the-boroughs-ep24",
+  "series": "science",
+  "film": "The Boroughs",
+  "hook": "Young blood, young brain?",
+  "title": "The Boroughs: Could Young Blood Really Keep You Young? The Real Science",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "MJRIr3Zn7YQ",
+  "glow": "40,90,220"
+ },
+ {
   "slug": "amadeus",
   "series": "history",
   "film": "Amadeus",
   "hook": "Did Salieri kill Mozart?",
   "title": "Amadeus: Did Salieri Really Kill Mozart? The True History",
-  "public": "2027-01-31T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "7hLctfEZ-s0",
   "glow": "200,130,50"
  },
@@ -1490,7 +1490,7 @@
   "film": "Backrooms",
   "hook": "Rooms that copy you?",
   "title": "Backrooms: Could a Building Really Copy Your Memories? The Real Science",
-  "public": "2027-02-01T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "httLsGxboC4",
   "glow": "40,90,220"
  },
@@ -1500,7 +1500,7 @@
   "film": "Immortal Beloved",
   "hook": "Who was the Beloved?",
   "title": "Immortal Beloved: Who Was Beethoven's Secret Love? The True History",
-  "public": "2027-02-01T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "ef6QZDpnVug",
   "glow": "200,130,50"
  },
@@ -1510,7 +1510,7 @@
   "film": "The OA",
   "hook": "What does a dying brain see?",
   "title": "The OA: Can Science See What Happens When We Die? The Real Science",
-  "public": "2027-02-02T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "08qxPYd5GLQ",
   "glow": "40,90,220"
  },
@@ -1520,7 +1520,7 @@
   "film": "Monster The Lizzie Borden Story",
   "hook": "She burned the dress?",
   "title": "Monster: The Lizzie Borden Story: Did Lizzie Really Do It? The True History",
-  "public": "2027-02-02T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "O37fwZL3IZo",
   "glow": "200,130,50"
  },
@@ -1530,7 +1530,7 @@
   "film": "Jacob's Ladder",
   "hook": "The Army drugged soldiers?",
   "title": "Jacob's Ladder: Did the Army Really Drug Its Own Soldiers? The True History",
-  "public": "2027-02-03T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "WirPT-6kegQ",
   "glow": "200,130,50"
  },
@@ -1540,7 +1540,7 @@
   "film": "The Iron Claw",
   "hook": "A brother left out?",
   "title": "The Iron Claw: Was the Von Erich Curse Real? The True History",
-  "public": "2027-02-03T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "_AZJoGn0kd0",
   "glow": "200,130,50"
  },
@@ -1550,7 +1550,7 @@
   "film": "Marty Supreme",
   "hook": "Beaten by a sponge paddle?",
   "title": "Marty Supreme: Who Was the Real Marty? The True History",
-  "public": "2027-02-04T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "Y5396EZKIn8",
   "glow": "200,130,50"
  },
@@ -1560,7 +1560,7 @@
   "film": "I Play Rocky",
   "hook": "He refused $350,000?",
   "title": "I Play Rocky: Did Stallone Really Turn Down the Money? The True History",
-  "public": "2027-02-04T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "zLvsuNldpzc",
   "glow": "200,130,50"
  },
@@ -1570,7 +1570,7 @@
   "film": "The Odyssey",
   "hook": "Was Troy real?",
   "title": "The Odyssey: Was Troy Real? The True History",
-  "public": "2027-02-05T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "-I3IzaJ7C3I",
   "glow": "200,130,50"
  },
@@ -1580,7 +1580,7 @@
   "film": "Project Hail Mary",
   "hook": "Something is eating the Sun?",
   "title": "Project Hail Mary: Could a Microbe Really Eat the Sun? Science",
-  "public": "2027-02-06T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "JY54WGp_-2g",
   "glow": "40,90,220"
  },
@@ -1590,7 +1590,7 @@
   "film": "Avatar Fire and Ash",
   "hook": "Mountains that float?",
   "title": "Avatar Fire and Ash: Could Mountains Really Float? The Science",
-  "public": "2027-02-07T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "C7umldgBT0E",
   "glow": "40,90,220"
  },
@@ -1600,7 +1600,7 @@
   "film": "Spider-Man Brand New Day",
   "hook": "Webs from his own body?",
   "title": "Spider-Man Brand New Day: Could a Bite Change Your DNA? The Science",
-  "public": "2027-02-08T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "lU9ZWTHHvNs",
   "glow": "40,90,220"
  },
@@ -1610,7 +1610,7 @@
   "film": "Ant-Man",
   "hook": "Can you shrink a man?",
   "title": "Ant-Man: Could You Really Shrink and Keep Your Weight? The Science",
-  "public": "2027-02-09T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "FM_kKla75nc",
   "glow": "40,90,220"
  },
@@ -1620,7 +1620,7 @@
   "film": "Platoon",
   "hook": "Bombs on his own men?",
   "title": "Platoon: What Was Real? Oliver Stone's True Vietnam Story",
-  "public": "2027-02-09T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "R89ZjwT5wIc",
   "glow": "200,130,50"
  },
@@ -1630,7 +1630,7 @@
   "film": "Apocalypse Now",
   "hook": "Was there a real Kurtz?",
   "title": "Apocalypse Now: What Was Real? The Air Cavalry and the Real Kurtz",
-  "public": "2027-02-10T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "khZ5IQREO2M",
   "glow": "200,130,50"
  },
@@ -1640,7 +1640,7 @@
   "film": "The Last Samurai",
   "hook": "Swords against Gatling guns?",
   "title": "The Last Samurai: What Was Real? Saigo Takamori and Shiroyama",
-  "public": "2027-02-11T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "vLZe8LcrNXI",
   "glow": "200,130,50"
  },
@@ -1650,7 +1650,7 @@
   "film": "Remember the Titans",
   "hook": "Never lost a game?",
   "title": "Remember the Titans: What Was Real? The True 1971 T.C. Williams Story",
-  "public": "2027-02-12T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "kswnE93f8cM",
   "glow": "200,130,50"
  },
@@ -1660,7 +1660,7 @@
   "film": "Rudy",
   "hook": "Carried off the field?",
   "title": "Rudy: What Was Real? The True Story of Rudy Ruettiger",
-  "public": "2027-02-13T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "pg8OKIlX4h4",
   "glow": "200,130,50"
  },
@@ -1670,7 +1670,7 @@
   "film": "42",
   "hook": "The taunts were real?",
   "title": "42: What Was Real? Jackie Robinson, Ben Chapman and Pee Wee Reese",
-  "public": "2027-02-14T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "eJfU_E8L1e0",
   "glow": "200,130,50"
  },
@@ -1680,7 +1680,7 @@
   "film": "Moneyball",
   "hook": "Twenty wins in a row?",
   "title": "Moneyball: What Was Real? The A's 20 Game Streak and Peter Brand",
-  "public": "2027-02-15T20:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "Kyp21mfJ_Ws",
   "glow": "200,130,50"
  },
@@ -1690,7 +1690,7 @@
   "film": "Life",
   "hook": "A cell that hunts?",
   "title": "Life (2017): Could a Single Cell From Mars Hunt Us? The Science",
-  "public": "2027-02-17T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "uior0KaoA6w",
   "glow": "40,90,220"
  },
@@ -1700,7 +1700,7 @@
   "film": "Annihilation",
   "hook": "Genes that jump species?",
   "title": "Annihilation: Can Genes Really Jump Between Species? The Science",
-  "public": "2027-02-18T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "H7ZEL1n2aB8",
   "glow": "40,90,220"
  },
@@ -1710,7 +1710,7 @@
   "film": "Bird Box",
   "hook": "Can a picture hurt you?",
   "title": "Bird Box: Can a Picture Really Hurt Your Brain? The Real Science",
-  "public": "2027-02-19T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "rPdKdSii2qY",
   "glow": "40,90,220"
  },
@@ -1720,7 +1720,7 @@
   "film": "3 Body Problem",
   "hook": "Three suns, no formula?",
   "title": "3 Body Problem: Could Sophons Really Spy on Us? The Real Science",
-  "public": "2027-02-20T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "50S_6BR0mhQ",
   "glow": "40,90,220"
  },
@@ -1730,7 +1730,7 @@
   "film": "Severance",
   "hook": "Can work wipe your memory?",
   "title": "Severance: Can Your Memory Really Be Split in Two? The Real Science",
-  "public": "2027-02-21T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "JQwnavtCmcc",
   "glow": "40,90,220"
  },
@@ -1740,7 +1740,7 @@
   "film": "Silo",
   "hook": "Generations underground?",
   "title": "Silo: Could People Really Live Sealed Underground? The Real Science",
-  "public": "2027-02-22T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "J314iySQPaY",
   "glow": "40,90,220"
  },
@@ -1750,7 +1750,7 @@
   "film": "Dark",
   "hook": "Can time loop?",
   "title": "Dark: Could a Time Loop Really Work? The Real Science",
-  "public": "2027-02-23T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "u9lgkvvaOaA",
   "glow": "40,90,220"
  },
@@ -1760,7 +1760,7 @@
   "film": "Dark Matter",
   "hook": "Doors to other worlds?",
   "title": "Dark Matter: Could You Really Walk Into Another World? The Real Science",
-  "public": "2027-02-24T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "uzIQg5_95lU",
   "glow": "40,90,220"
  },
@@ -1770,7 +1770,7 @@
   "film": "Fallout",
   "hook": "Alive 219 years later?",
   "title": "Fallout: Could a Ghoul Really Survive Radiation? The Real Science",
-  "public": "2027-02-25T02:00:00Z",
+  "public": "2027-12-31T20:00:00Z",
   "youtube": "K4PZGVMR95I",
   "glow": "40,90,220"
  }
