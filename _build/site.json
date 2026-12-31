@@ -66,6 +66,15 @@
  ],
  "episodes": [
   {
+   "slug": "invisible-woman-origins",
+   "series": "origins",
+   "film": "Invisible Woman",
+   "hook": "Every comic book origin of Invisible Woman",
+   "glow": "200,45,60",
+   "public": "2026-12-31T17:00:00Z",
+   "youtube": "hBPPmAaq_y8"
+  },
+  {
    "slug": "the-last-of-us-ep11",
    "series": "science",
    "film": "The Last of Us",
