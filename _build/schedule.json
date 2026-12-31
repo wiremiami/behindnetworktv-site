@@ -572,16 +572,6 @@
   ]
  },
  {
-  "slug": "the-revenant",
-  "series": "history",
-  "film": "The Revenant",
-  "hook": "Mauled and left to die?",
-  "title": "The Revenant: What Was Real? The True Story of Hugh Glass",
-  "public": "2026-12-31T20:00:00Z",
-  "youtube": "Eyh5SdJPtaE",
-  "glow": "200,130,50"
- },
- {
   "slug": "fake-behind-the-scenes-of-a-100-ai-music-video-parody-bloope-music",
   "series": "music",
   "film": "Fake Behind the Scenes of a 100% AI Music Video (Parody & Bloopers)",
@@ -610,16 +600,6 @@
   "public": "2027-01-01T17:00:00Z",
   "youtube": "dN_w9a1yGe8",
   "glow": "200,45,60"
- },
- {
-  "slug": "scarface",
-  "series": "history",
-  "film": "Scarface",
-  "hook": "Was Tony Montana real?",
-  "title": "Scarface: What Was Real? The True Story of the Mariel Boatlift",
-  "public": "2027-01-01T20:00:00Z",
-  "youtube": "4YlU_Y6IBbY",
-  "glow": "200,130,50"
  },
  {
   "slug": "the-slender-man-case-behind2020",
@@ -1035,6 +1015,16 @@
   "glow": "200,45,60"
  },
  {
+  "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+  "series": "ads",
+  "film": "Behind the Ads",
+  "hook": "Victoria's Secret - From 'The Perfect Body' to the Wings Comeback",
+  "title": "Behind the Ads: Victoria's Secret - From 'The Perfect Body' to the Wings Comeback",
+  "public": "2027-01-19T22:00:00Z",
+  "youtube": "GRPWxexsyCc",
+  "glow": "0,175,230"
+ },
+ {
   "slug": "hulk-origins",
   "series": "origins",
   "film": "Hulk",
@@ -1045,6 +1035,16 @@
   "glow": "200,45,60"
  },
  {
+  "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+  "series": "ads",
+  "film": "Behind the Ads",
+  "hook": "Fiat 500 Abarth 'Seduction' (What Did She Actually Say?)",
+  "title": "Behind the Ads: Fiat 500 Abarth 'Seduction' (What Did She Actually Say?)",
+  "public": "2027-01-20T22:00:00Z",
+  "youtube": "Igyk7G-XA2g",
+  "glow": "0,175,230"
+ },
+ {
   "slug": "jean-grey-origins",
   "series": "origins",
   "film": "Jean Grey",
@@ -1053,6 +1053,16 @@
   "public": "2027-01-21T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
+ },
+ {
+  "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+  "series": "ads",
+  "film": "Behind the Ads",
+  "hook": "GoDaddy's Ten-Year War With the Super Bowl Censors",
+  "title": "Behind the Ads: GoDaddy's Ten-Year War With the Super Bowl Censors",
+  "public": "2027-01-21T22:00:00Z",
+  "youtube": "Htn7lGD_ibA",
+  "glow": "0,175,230"
  },
  {
   "slug": "deadpool-origins",
@@ -1153,6 +1163,26 @@
   "public": "2027-01-31T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
+ },
+ {
+  "slug": "the-revenant",
+  "series": "history",
+  "film": "The Revenant",
+  "hook": "Mauled and left to die?",
+  "title": "The Revenant: What Was Real? The True Story of Hugh Glass",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "Eyh5SdJPtaE",
+  "glow": "200,130,50"
+ },
+ {
+  "slug": "scarface",
+  "series": "history",
+  "film": "Scarface",
+  "hook": "Was Tony Montana real?",
+  "title": "Scarface: What Was Real? The True Story of the Mariel Boatlift",
+  "public": "2027-12-31T20:00:00Z",
+  "youtube": "4YlU_Y6IBbY",
+  "glow": "200,130,50"
  },
  {
   "slug": "ready-player-one-ep16",
