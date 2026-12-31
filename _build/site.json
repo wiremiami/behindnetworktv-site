@@ -66,6 +66,15 @@
  ],
  "episodes": [
   {
+   "slug": "the-last-of-us-ep11",
+   "series": "science",
+   "film": "The Last of Us",
+   "hook": "Could a fungus take us?",
+   "glow": "40,90,220",
+   "public": "2026-12-31T02:00:00Z",
+   "youtube": "YsTYYKHgr1o"
+  },
+  {
    "slug": "what-happened-to-david-after-dentist-cash-me-outside-and-haw-memes",
    "series": "memes",
    "film": "What Happened to David After Dentist, Cash Me Outside and Hawk Tuah Girl?",
