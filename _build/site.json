@@ -56,6 +56,22 @@
    "glow": "0,175,230"
   },
   {
+   "id": "trends",
+   "name": "Behind the Trends",
+   "short": "Trends",
+   "line": "The real story behind what everyone is talking about today.",
+   "playlist": "https://www.youtube.com/playlist?list=PLMwJL0lf8O0o",
+   "glow": "255,170,40"
+  },
+  {
+   "id": "doomsday",
+   "name": "Doomsday",
+   "short": "Doomsday",
+   "line": "Avengers: Doomsday and Doctor Doom, checked against the comics.",
+   "playlist": "https://www.youtube.com/playlist?list=PLDXxD1DJgXTQ",
+   "glow": "60,200,110"
+  },
+  {
    "id": "music",
    "name": "Behind Network Music",
    "short": "Music",
