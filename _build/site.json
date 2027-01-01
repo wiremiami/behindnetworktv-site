@@ -66,6 +66,15 @@
  ],
  "episodes": [
   {
+   "slug": "fake-behind-the-scenes-of-a-100-ai-music-video-parody-bloope-music",
+   "series": "music",
+   "film": "Fake Behind the Scenes of a 100% AI Music Video (Parody & Bloopers)",
+   "hook": "Fake Behind the Scenes of a 100% AI Music Video (Parody & Bloopers)",
+   "glow": "255,180,40",
+   "public": "2026-12-31T22:00:00Z",
+   "youtube": "GJS5L-uMB4M"
+  },
+  {
    "slug": "invisible-woman-origins",
    "series": "origins",
    "film": "Invisible Woman",
