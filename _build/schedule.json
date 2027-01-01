@@ -1085,6 +1085,16 @@
   "glow": "200,45,60"
  },
  {
+  "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+  "series": "ads",
+  "film": "Behind the Ads",
+  "hook": "Three Real Ads Nobody Caught Before Launch (Pepsi, Swatch, Converse)",
+  "title": "Behind the Ads: Three Real Ads Nobody Caught Before Launch (Pepsi, Swatch, Converse)",
+  "public": "2027-01-22T22:00:00Z",
+  "youtube": "IeLruhHgc58",
+  "glow": "0,175,230"
+ },
+ {
   "slug": "miles-morales-origins",
   "series": "origins",
   "film": "Miles Morales",
@@ -1093,6 +1103,16 @@
   "public": "2027-01-23T17:00:00Z",
   "youtube": "",
   "glow": "200,45,60"
+ },
+ {
+  "slug": "behind-the-ads-ads-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2-2",
+  "series": "ads",
+  "film": "Behind the Ads",
+  "hook": "Axe Body Spray - From 'The Axe Effect' to 'Find Your Magic'",
+  "title": "Behind the Ads: Axe Body Spray - From 'The Axe Effect' to 'Find Your Magic'",
+  "public": "2027-01-23T22:00:00Z",
+  "youtube": "_gxQZcd14K8",
+  "glow": "0,175,230"
  },
  {
   "slug": "spider-gwen-origins",
