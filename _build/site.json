@@ -66,6 +66,15 @@
  ],
  "episodes": [
   {
+   "slug": "human-torch-origins",
+   "series": "origins",
+   "film": "Human Torch",
+   "hook": "Every comic book origin of Human Torch",
+   "glow": "200,45,60",
+   "public": "2027-01-01T17:00:00Z",
+   "youtube": "dN_w9a1yGe8"
+  },
+  {
    "slug": "wall-e-ep17",
    "series": "science",
    "film": "WALL-E",
