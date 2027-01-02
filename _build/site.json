@@ -66,6 +66,24 @@
  ],
  "episodes": [
   {
+   "slug": "ex-machina-ep32",
+   "series": "science",
+   "film": "Ex Machina",
+   "hook": "Does Ava have a mind?",
+   "glow": "40,90,220",
+   "public": "2027-01-02T02:00:00Z",
+   "youtube": "jZiaeHbgxyg"
+  },
+  {
+   "slug": "the-slender-man-case-behind2020",
+   "series": "behind2020",
+   "film": "The Slender Man Case",
+   "hook": "What Happened After 20/20 Left",
+   "glow": "150,90,255",
+   "public": "2027-01-01T22:00:00Z",
+   "youtube": "iCvEZiZPvyU"
+  },
+  {
    "slug": "human-torch-origins",
    "series": "origins",
    "film": "Human Torch",
